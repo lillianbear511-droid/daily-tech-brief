@@ -1,0 +1,189 @@
+{
+ "id": "2026-11-28-pm",
+ "date": "2026-11-28",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+ "headline": "Sakana AI to build Japan's own foundation model",
+ "audio": "audio/2026-11-28-pm-full.mp3",
+ "duration": 84.0,
+ "wpm": 127.9,
+ "script": "Sakana AI plans to build its own foundation model, a base AI system trained on large amounts of data. The Japanese startup's CEO says the project is about more than national security. David Ha told TechCrunch the model, called Sawara, aims to strengthen Japan's industry and manufacturing. He also pointed to rising cybersecurity threats and the need for domestic AI options. That need grows if access to foreign models becomes limited. Sakana will start work on Sawara this month. It aims to train and release a smaller model in early 2027, then a larger one. The project follows Fugu, an orchestration system that assembles AI agents for each task. Sakana also built Namazu, which fine-tunes open-weight models to better understand Japanese language and culture. Ha said open-weight models are usually biased toward their creators and may refuse questions about Japan. He admitted a domestic model alone will not end reliance on foreign AI. Sakana signed a research contract with Japan's Ministry of Defense in July. It has also worked with the government on systems to detect disinformation.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Sakana AI plans to build its own foundation model, a base AI system trained on large amounts of data.",
+   "zh": "Sakana AI计划打造自己的基础模型，也就是一种用大量数据训练出来的底层人工智能系统。",
+   "audio": "audio/2026-11-28-pm-s1.mp3",
+   "duration": 8.2,
+   "focus": "plans to 连读，s 不发音"
+  },
+  {
+   "id": 2,
+   "text": "The Japanese startup's CEO says the project is about more than national security.",
+   "zh": "这家日本初创公司的首席执行官表示，这个项目不只是为了国家安全。",
+   "audio": "audio/2026-11-28-pm-s2.mp3",
+   "duration": 6.2,
+   "focus": "startup's 结尾的 s 要发出来"
+  },
+  {
+   "id": 3,
+   "text": "David Ha told TechCrunch the model, called Sawara, aims to strengthen Japan's industry and manufacturing.",
+   "zh": "大卫·哈告诉TechCrunch，这款名为Sawara的模型旨在增强日本的工业和制造业。",
+   "audio": "audio/2026-11-28-pm-s3.mp3",
+   "duration": 8.0,
+   "focus": "called 结尾的 d 别丢掉"
+  },
+  {
+   "id": 4,
+   "text": "He also pointed to rising cybersecurity threats and the need for domestic AI options.",
+   "zh": "他还提到网络安全威胁不断上升，日本需要本国的AI方案。",
+   "audio": "audio/2026-11-28-pm-s4.mp3",
+   "duration": 6.4,
+   "focus": "pointed 结尾的 ed 发 /t/"
+  },
+  {
+   "id": 5,
+   "text": "That need grows if access to foreign models becomes limited.",
+   "zh": "一旦获取外国模型受限，这种需求就会更加迫切。",
+   "audio": "audio/2026-11-28-pm-s5.mp3",
+   "duration": 4.5,
+   "focus": "access to 连读"
+  },
+  {
+   "id": 6,
+   "text": "Sakana will start work on Sawara this month.",
+   "zh": "Sakana本月将启动Sawara的研发工作。",
+   "audio": "audio/2026-11-28-pm-s6.mp3",
+   "duration": 3.7,
+   "focus": "start work 连读"
+  },
+  {
+   "id": 7,
+   "text": "It aims to train and release a smaller model in early 2027, then a larger one.",
+   "zh": "公司计划在2027年初训练并发布一个较小规模的模型，之后再推出更大的版本。",
+   "audio": "audio/2026-11-28-pm-s7.mp3",
+   "duration": 6.5,
+   "focus": "aims 结尾的 s 要发出来"
+  },
+  {
+   "id": 8,
+   "text": "The project follows Fugu, an orchestration system that assembles AI agents for each task.",
+   "zh": "此前公司已推出Fugu，这是一个调度系统，能按任务组装智能体。",
+   "audio": "audio/2026-11-28-pm-s8.mp3",
+   "duration": 7.0,
+   "focus": "agents 结尾的 ts 要发出来"
+  },
+  {
+   "id": 9,
+   "text": "Sakana also built Namazu, which fine-tunes open-weight models to better understand Japanese language and culture.",
+   "zh": "Sakana还开发了Namazu，它对开放权重模型进行微调，使其更好地理解日本语言和文化。",
+   "audio": "audio/2026-11-28-pm-s9.mp3",
+   "duration": 8.2,
+   "focus": "built 结尾的 t 别丢掉"
+  },
+  {
+   "id": 10,
+   "text": "Ha said open-weight models are usually biased toward their creators and may refuse questions about Japan.",
+   "zh": "哈表示，开放权重模型通常偏向其创造者，可能拒绝回答关于日本的问题。",
+   "audio": "audio/2026-11-28-pm-s10.mp3",
+   "duration": 7.1,
+   "focus": "biased 结尾的 d 要发出来"
+  },
+  {
+   "id": 11,
+   "text": "He admitted a domestic model alone will not end reliance on foreign AI.",
+   "zh": "他承认，仅靠一个本国模型并不能完全摆脱对外国AI的依赖。",
+   "audio": "audio/2026-11-28-pm-s11.mp3",
+   "duration": 5.2,
+   "focus": "admitted 结尾的 ed 发 /ɪd/"
+  },
+  {
+   "id": 12,
+   "text": "Sakana signed a research contract with Japan's Ministry of Defense in July.",
+   "zh": "Sakana在7月与日本防卫省签署了一份研究合同。",
+   "audio": "audio/2026-11-28-pm-s12.mp3",
+   "duration": 5.5,
+   "focus": "signed 结尾的 d 别丢掉"
+  },
+  {
+   "id": 13,
+   "text": "It has also worked with the government on systems to detect disinformation.",
+   "zh": "该公司还与政府合作开发检测虚假信息的系统。",
+   "audio": "audio/2026-11-28-pm-s13.mp3",
+   "duration": 4.9,
+   "focus": "worked 结尾的 ed 发 /t/"
+  }
+ ],
+ "terms": [
+  {
+   "word": "foundation model",
+   "zh": "基础模型",
+   "note": "指用海量数据预先训练、可再用于多种任务的底层AI模型。"
+  },
+  {
+   "word": "open-weight models",
+   "zh": "开放权重模型",
+   "note": "指模型参数公开、可下载后自行调整的AI模型。"
+  },
+  {
+   "word": "AI agents",
+   "zh": "智能体",
+   "note": "指能自主执行任务、调用工具的AI程序。"
+  },
+  {
+   "word": "on-premises",
+   "zh": "本地部署",
+   "note": "指把系统装在自己单位的服务器上，而不是放在云端。"
+  },
+  {
+   "word": "fine-tunes",
+   "zh": "微调",
+   "note": "指在已有模型基础上用特定数据再训练，使其更贴合某类需求。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "过去分词短语 called Sawara 作后置定语",
+   "note": "英语用分词短语放在名词后修饰，中文习惯说“名为Sawara的模型”，语序相反，容易漏掉 called。"
+  },
+  {
+   "line": 8,
+   "point": "同位语 an orchestration system",
+   "note": "用名词短语直接解释前面的 Fugu，中文常加“也就是”来衔接，英语靠逗号并列。"
+  },
+  {
+   "line": 11,
+   "point": "一般将来时 will not end",
+   "note": "表示对未来的判断，中文说“不会结束”即可，但容易漏掉 will 或误用 won't 的缩写形式。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is Sawara?",
+   "options": [
+    "A cybersecurity tool",
+    "Sakana's own foundation model",
+    "A U.S. AI lab"
+   ],
+   "answer": 1,
+   "explain": "第一句就点明Sakana计划打造自己的基础模型，第三句给出名字Sawara。"
+  },
+  {
+   "q": "Why does Ha say Japan needs domestic AI?",
+   "options": [
+    "Foreign models are too expensive",
+    "Japan wants to stop using U.S. systems",
+    "Foreign models may be biased and access may become limited"
+   ],
+   "answer": 2,
+   "explain": "第四、五句提到网络安全威胁和外国模型受限，第十句说明开放权重模型有偏向。"
+  }
+ ],
+ "recall_prompts": [
+  "What is Sakana building?",
+  "Why does Japan want its own AI?",
+  "When will the smaller model be released?"
+ ]
+}

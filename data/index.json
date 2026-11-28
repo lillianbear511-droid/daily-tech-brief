@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-28T07:24:35",
+ "updated": "2026-11-29T04:19:21",
  "days": [
+  {
+   "id": "2026-11-28-pm",
+   "date": "2026-11-28",
+   "slot": "pm",
+   "headline": "Sakana AI to build Japan's own foundation model",
+   "source": "TECHCRUNCH",
+   "duration": 84.0,
+   "sentences": 13
+  },
   {
    "id": "2026-11-28-am",
    "date": "2026-11-28",
