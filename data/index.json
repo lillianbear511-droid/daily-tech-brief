@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T11:48:50",
+ "updated": "2026-11-30T04:43:15",
  "days": [
+  {
+   "id": "2026-11-29-pm",
+   "date": "2026-11-29",
+   "slot": "pm",
+   "headline": "Uber and Nuro begin driverless testing in San Francisco",
+   "source": "TECHCRUNCH",
+   "duration": 82.1,
+   "sentences": 12
+  },
   {
    "id": "2026-11-29-am",
    "date": "2026-11-29",

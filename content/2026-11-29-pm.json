@@ -1,0 +1,141 @@
+{
+ "headline": "Uber and Nuro begin driverless testing in San Francisco",
+ "lines": [
+  {
+   "en": "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public roads in San Francisco.",
+   "zh": "优步和Nuro已开始在旧金山公共道路上测试无人驾驶的Lucid Gravity运动型多用途车。",
+   "focus": ""
+  },
+  {
+   "en": "The first fleet will have a couple dozen vehicles.",
+   "zh": "首批车队将有二十多辆车。",
+   "focus": "final -s in \"vehicles\""
+  },
+  {
+   "en": "It will grow to hundreds once the commercial service launches next year.",
+   "zh": "等明年商业服务上线后，车队将扩大到数百辆。",
+   "focus": "final -s in \"launches\""
+  },
+  {
+   "en": "San Francisco already has many autonomous vehicles, so more cars could test public acceptance.",
+   "zh": "旧金山已经有很多自动驾驶汽车，因此更多车辆可能会考验公众的接受度。",
+   "focus": ""
+  },
+  {
+   "en": "Waymo has had setbacks this month, including a software recall affecting more than four thousand four hundred vehicles.",
+   "zh": "Waymo本月遇到了一些挫折，包括一次影响超过四千四百辆车的软件召回。",
+   "focus": "final -s in \"vehicles\""
+  },
+  {
+   "en": "Waymo is trying to get ahead of one operational problem: robotaxis stranded during storms.",
+   "zh": "Waymo正试图提前解决一个运营问题：自动驾驶出租车在暴风雨中抛锚滞留。",
+   "focus": "final -d in \"stranded\""
+  },
+  {
+   "en": "San Francisco mayor Daniel Lurie said Waymo paused its service on Monday.",
+   "zh": "旧金山市长丹尼尔·卢里表示，Waymo周一暂停了服务。",
+   "focus": "final -d in \"paused\""
+  },
+  {
+   "en": "The pause came after talks with the city ahead of major storms and expected flooding.",
+   "zh": "此次暂停是在与市政府沟通后做出的，为的是应对即将到来的强风暴和预计的洪水。",
+   "focus": ""
+  },
+  {
+   "en": "Ford is investing an undisclosed amount in Revolution Space, an aerospace startup that makes satellite propulsion systems.",
+   "zh": "福特正在向Revolution Space投资一笔未披露金额的资金，这是一家制造卫星推进系统的航空航天初创公司。",
+   "focus": "v sound in \"Revolution\""
+  },
+  {
+   "en": "Revolution Space was formerly called Accion Systems and was founded by MIT engineers in twenty fourteen.",
+   "zh": "Revolution Space原名Accion Systems，由麻省理工学院的工程师于2014年创立。",
+   "focus": "final -d in \"founded\""
+  },
+  {
+   "en": "Electric truck startup Harbinger secured more than one hundred million dollars in financing.",
+   "zh": "电动卡车初创公司Harbinger获得了超过一亿美元的融资。",
+   "focus": "final -d in \"secured\""
+  },
+  {
+   "en": "China's Xpeng said it has started driverless passenger tests of its robotaxis in Guangzhou.",
+   "zh": "中国的小鹏汽车表示，已在广州开始其自动驾驶出租车的无人载客测试。",
+   "focus": "final -s in \"tests\""
+  }
+ ],
+ "terms": [
+  {
+   "word": "autonomous vehicle",
+   "zh": "自动驾驶汽车",
+   "note": "指不需要人类驾驶、靠传感器和软件自行行驶的汽车。"
+  },
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指无人驾驶、可像出租车一样接客运营的车辆。"
+  },
+  {
+   "word": "software recall",
+   "zh": "软件召回",
+   "note": "指厂商因软件问题要求车辆回厂或远程更新修复。"
+  },
+  {
+   "word": "propulsion system",
+   "zh": "推进系统",
+   "note": "指让卫星在太空中移动和调整位置的动力装置。"
+  },
+  {
+   "word": "convertible note",
+   "zh": "可转换票据",
+   "note": "指一种借款，日后可按约定条件转成公司股份。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 have started",
+   "note": "强调测试已经开始并持续到现在，中文常只说“已开始”而漏掉 have。"
+  },
+  {
+   "line": 3,
+   "point": "once 引导的时间状语从句用一般现在时表将来",
+   "note": "once 从句里用 launches 而不是 will launch，中文学习者容易误加 will。"
+  },
+  {
+   "line": 9,
+   "point": "同位语 an aerospace startup",
+   "note": "用名词短语直接解释前面的公司，中文习惯另起一句，容易漏掉这种紧凑结构。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What are Uber and Nuro testing in San Francisco?",
+   "options": [
+    "Driverless Lucid Gravity SUVs",
+    "Electric boats",
+    "Satellite propulsion systems"
+   ],
+   "answer": 0,
+   "explain": "答案在第一句。"
+  },
+  {
+   "q": "Why did Waymo pause its service?",
+   "options": [
+    "A software recall",
+    "Major storms and expected flooding",
+    "A driver strike"
+   ],
+   "answer": 1,
+   "explain": "答案在第七、八句。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public roads in San Francisco. The first fleet will have a couple dozen vehicles. It will grow to hundreds once the commercial service launches next year. San Francisco already has many autonomous vehicles, so more cars could test public acceptance. Waymo has had setbacks this month, including a software recall affecting more than four thousand four hundred vehicles. Waymo is trying to get ahead of one operational problem: robotaxis stranded during storms. San Francisco mayor Daniel Lurie said Waymo paused its service on Monday. The pause came after talks with the city ahead of major storms and expected flooding. Ford is investing an undisclosed amount in Revolution Space, an aerospace startup that makes satellite propulsion systems. Revolution Space was formerly called Accion Systems and was founded by MIT engineers in twenty fourteen. Electric truck startup Harbinger secured more than one hundred million dollars in financing. China's Xpeng said it has started driverless passenger tests of its robotaxis in Guangzhou.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+ "date": "2026-11-29",
+ "slot": "pm"
+}
