@@ -118,12 +118,15 @@ async function repairAudio(message) {
   toast(message);
 }
 audio.addEventListener('error', () => {
-  if (audio.src) repairAudio('Audio cache reset — tap play again');
+  if (!audio.src) return;
+  const code = audio.error ? audio.error.code : 0;
+  repairAudio(code ? `Audio error ${code} — cache cleared, tap play again`
+                   : 'Audio cache reset — tap play again');
 });
 audio.addEventListener('ended', () => {
   const expected = expectedDuration(audio.src);
   if (expected > 10 && audio.duration && audio.duration < expected * 0.8) {
-    repairAudio('Audio stopped early — cache cleared, tap play again');
+    repairAudio(`Stopped at ${audio.duration.toFixed(1)}s of ${expected.toFixed(0)}s — cache cleared, tap play again`);
   }
   document.querySelectorAll('.play').forEach(b => b.dataset.playing = '');
   if (typeof audio.onDone === 'function') { const f = audio.onDone; audio.onDone = null; f(); }
@@ -134,7 +137,14 @@ function togglePlay(src, btn) {
   if (playing) { audio.pause(); return false; }
   if (!audio.src.endsWith(src)) audio.src = src;
   audio.playbackRate = speed;
-  audio.play().catch(() => toast('Tap once more to start audio'));
+  // Report the real reason. "Tap once more" used to mask NotSupportedError
+  // (a broken response) behind what looked like an autoplay gesture issue.
+  audio.play().catch(e => {
+    const name = (e && e.name) || 'Error';
+    toast(name === 'NotAllowedError'
+      ? 'Tap once more to start audio'
+      : `Could not start audio (${name}) — tap again, or fully quit and reopen the app`);
+  });
   document.querySelectorAll('.play').forEach(b => b.dataset.playing = '');
   if (btn) btn.dataset.playing = '1';
   return true;

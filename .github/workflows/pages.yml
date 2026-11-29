@@ -20,14 +20,16 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # Queue, never cancel. Killing a deploy mid-flight leaves Pages serving a
+  # half-old snapshot while the daily job thinks it published successfully.
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -43,4 +45,16 @@ jobs:
         with:
           path: _site
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # GitHub's artifact metadata API has repeatedly answered "Found 0
+      # artifact(s)" immediately after a successful 100 MB upload. One short
+      # wait + retry clears it. If both attempts fail, the job fails loudly so
+      # the daily job's live-check refuses to send a card with a dead link.
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

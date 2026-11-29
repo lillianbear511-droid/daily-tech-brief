@@ -1,19 +1,18 @@
 /* Service worker.
    - Shell (html/css/js/data): network-first, so a new build shows up on the
      first open.
-   - Media (audio/icons): cache COMPLETE 200 responses only. While online,
-     byte-range requests go straight to the network and the server's own 206
-     is handed back untouched. Only a genuine network failure falls back to
-     slicing a cached copy.
+   - Media (audio/icons): while online, EVERY request is forwarded to the
+     network and the browser receives the server's own Response object,
+     untouched. The cache is updated in the background for offline use only.
+     A cached copy is never used to answer a live media request.
 
-   Why we stopped synthesising 206s: iOS Safari's media loader is picky about
-   responses a service worker builds by hand (streaming, header set, timing
-   against a cache that is still being written). It has cut playback short
-   after a few seconds twice, while the identical mp3 played fine through the
-   server's own 206. Chrome never reproduces it. So the rule is simple: do
-   not get between Safari and the server while online. Slicing is an offline
-   fallback, not the normal path. */
-const V = 'dtb-v13';
+   Why this is absolute: iOS Safari's media loader is picky about responses a
+   service worker constructs by hand. It has cut playback short after a few
+   seconds twice. v13 fixed only the ranged branch — the plain GET branch still
+   answered from a Response we built ourselves, which is the same class of
+   risk. v14 removes that last path. Slicing a cached file is an OFFLINE
+   fallback, never the normal path. */
+const V = 'dtb-v14';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './assess.js', './coach.js', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
@@ -100,51 +99,47 @@ function complete(res) {
   return n > 0 && (!len || n === len);
 }
 
+/* Buffer the entire body BEFORE writing, off the playback path. Writing a
+   live stream means a client that drops the response can leave a truncated
+   row behind; a byte array is atomic and always complete. */
+async function remember(fresh, key, cache) {
+  try {
+    const buf = await fresh.arrayBuffer();
+    const headers = new Headers(fresh.headers);
+    // The bytes are decoded already; keeping an encoding header would make
+    // the next reader try to decode them a second time.
+    headers.delete('Content-Encoding');
+    headers.delete('Transfer-Encoding');
+    headers.set('Content-Length', String(buf.byteLength));
+    headers.set('X-DTB-Size', String(buf.byteLength));
+    await cache.put(key, new Response(buf, { status: 200, headers }));
+  } catch { /* quota or aborted body */ }
+}
+
 async function media(request, cache) {
   const key = new Request(request.url);
   const range = request.headers.get('range');
+  const idle = Promise.resolve();
 
-  // ONLINE PLAYBACK. Hand Safari the server's own 206 untouched. Do not read
-  // the cache here — a cache entry can still be mid-write when the user taps
-  // play on a freshly pushed issue, and any synthesised response risks
-  // truncating playback. This is the path that broke twice before.
-  if (range) {
-    const fresh = await fetch(request).catch(() => null);
-    // 206 is the normal ranged answer; some servers ignore Range and send the
-    // whole 200, which is fine too. Anything else (404, 5xx) is not an audio
-    // response — fall through to the cached copy instead of handing the
-    // player an error page.
-    if (fresh && (fresh.status === 206 || fresh.status === 200)) return fresh;
-    const hit = await cache.match(key, { ignoreVary: true });
-    if (hit && hit.status === 200 && complete(hit)) return slice(hit, range);
-    return Response.error();
-  }
-
-  // ignoreVary: GitHub Pages sends Vary: Accept-Encoding, which would
-  // otherwise stop a plain fetch() from ever matching the media request.
-  const hit = await cache.match(key, { ignoreVary: true });
-  if (hit && hit.status === 200 && complete(hit)) return hit;
-
+  // ONLINE, ranged or not: return the server's own response. Never consult
+  // the cache here — even a complete cached 200 is a Response we built by
+  // hand, and Safari has mishandled exactly that. 206 is the normal ranged
+  // answer; some servers ignore Range and return the whole 200, also fine.
   const fresh = await fetch(request).catch(() => null);
-  if (!fresh) return hit || Response.error();
-
-  // Buffer the entire body BEFORE writing. Remembering a live stream means a
-  // client that drops the response (prefetch never reads it) can leave a
-  // truncated row behind. A byte array is atomic and always complete.
-  if (fresh.status === 200) {
-    try {
-      const buf = await fresh.clone().arrayBuffer();
-      const headers = new Headers(fresh.headers);
-      // The bytes are decoded already; keeping an encoding header would make
-      // the next reader try to decode them a second time.
-      headers.delete('Content-Encoding');
-      headers.delete('Transfer-Encoding');
-      headers.set('Content-Length', String(buf.byteLength));
-      headers.set('X-DTB-Size', String(buf.byteLength));
-      await cache.put(key, new Response(buf, { status: 200, headers }));
-    } catch { /* quota or aborted body */ }
+  if (fresh && (fresh.status === 200 || fresh.status === 206)) {
+    const background = (!range && fresh.status === 200)
+      ? remember(fresh.clone(), key, cache)
+      : idle;
+    return { resp: fresh, background };
   }
-  return fresh;
+
+  // Network down, or the file vanished (404/5xx). Only now is a cached copy
+  // safe to serve. ignoreVary because Pages sends Vary: Accept-Encoding.
+  const hit = await cache.match(key, { ignoreVary: true });
+  if (hit && hit.status === 200 && complete(hit)) {
+    return { resp: range ? await slice(hit, range) : hit, background: idle };
+  }
+  return { resp: Response.error(), background: idle };
 }
 
 self.addEventListener('fetch', e => {
@@ -154,7 +149,10 @@ self.addEventListener('fetch', e => {
   if (url.origin !== location.origin) return;
 
   if (isMedia(url.pathname)) {
-    e.respondWith(caches.open(V).then(c => media(request, c)));
+    const task = caches.open(V).then(c => media(request, c));
+    e.respondWith(task.then(x => x.resp));
+    // Keep the worker alive until the offline copy is fully written.
+    e.waitUntil(task.then(x => x.background).catch(() => {}));
     return;
   }
 

@@ -176,6 +176,7 @@ jobs:
           fi
 
       - name: Wait for the issue to be live
+        id: live
         if: inputs.dry_run != true && steps.check.outputs.skip != 'true' && steps.build.outputs.built != 'false'
         env:
           SLUG: ${{ steps.build.outputs.slug || steps.check.outputs.slug }}
@@ -188,6 +189,7 @@ jobs:
           slug = os.environ["SLUG"]
           targets = [f"data/{slug}.json", f"audio/{slug}-full.mp3"]
           deadline = time.time() + 600
+          live = False
           while time.time() < deadline:
               ok = True
               for t in targets:
@@ -199,15 +201,20 @@ jobs:
                   except Exception:
                       ok = False
               if ok:
+                  live = True
                   print(f"live: {slug}")
                   break
               time.sleep(15)
-          else:
-              print(f"WARNING: {slug} not live after 10 min; sending the card anyway")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"live={'true' if live else 'false'}\n")
+          if not live:
+              raise SystemExit(
+                  f"FATAL: {slug} never went live — refusing to send a card "
+                  f"whose audio link would be dead")
           PY
 
       - name: Push to Feishu
-        if: inputs.dry_run != true && steps.check.outputs.skip != 'true' && steps.build.outputs.built != 'false'
+        if: inputs.dry_run != true && steps.check.outputs.skip != 'true' && steps.build.outputs.built != 'false' && steps.live.outputs.live == 'true'
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           APP_URL: ${{ secrets.APP_URL }}
