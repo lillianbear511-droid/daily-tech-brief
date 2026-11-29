@@ -1272,11 +1272,27 @@ function sProgress() {
       <div class="eyebrow">How this is measured</div>
       <div class="sub">跟读分是本机把你的录音和原音做声学比对得出的，不上传。总结分看你覆盖了几个要点、有没有逻辑连接、有没有中式直译——先打分，再给具体改法。</div>
     </div>
+
+    <div class="stack gap-8" style="margin-top:22px">
+      <div class="eyebrow">Loaded build</div>
+      <div class="sub" id="buildTag">checking…</div>
+    </div>
   </div>`;
 
   document.getElementById('toWords').onclick = () => go('words');
   document.querySelectorAll('[data-open]').forEach(b =>
     b.onclick = () => switchIssue(b.dataset.open, 'today'));
+  // The service worker names its cache after the build. Showing the ACTIVE
+  // cache (not the file on the server) tells us whether the phone actually
+  // picked up the fix — this has been the blocker in two earlier incidents.
+  const tag = document.getElementById('buildTag');
+  if (tag && window.caches) {
+    caches.keys().then(ks => {
+      tag.textContent = ks.length
+        ? `${ks[0]} — 若不是最新版，完全退出 App 再重新打开`
+        : '未安装离线缓存 — 完全退出 App 再重新打开以加载最新版本';
+    }).catch(() => { tag.textContent = 'unavailable'; });
+  }
 }
 /* -------- WORDS -------- */
 let wordFilter = 'all';
