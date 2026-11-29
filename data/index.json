@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T04:19:21",
+ "updated": "2026-11-29T11:48:50",
  "days": [
+  {
+   "id": "2026-11-29-am",
+   "date": "2026-11-29",
+   "slot": "am",
+   "headline": "Anthropic denies Claude sabotages work",
+   "source": "TECHCRUNCH",
+   "duration": 76.5,
+   "sentences": 13
+  },
   {
    "id": "2026-11-28-pm",
    "date": "2026-11-28",
