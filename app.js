@@ -77,9 +77,23 @@ audio.addEventListener('timeupdate', () => {
   }
   if (timeHost) timeHost.textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
 });
-audio.addEventListener('pause', () => {
-  document.querySelectorAll('.play').forEach(b => b.dataset.playing = '');
-});
+/* One button, two glyphs. The visible icon is driven by the real playback
+   state — never by the click — so the control always says what it will do. */
+const icoPlay = s => `<span class="ico ico-play"><svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 4.9 18.9 12 8.2 19.1Z" fill="currentColor" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg></span>`;
+const icoPause = s => `<span class="ico ico-pause"><svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="4.5" width="4.2" height="15" rx="1.5" fill="currentColor"/><rect x="13.5" y="4.5" width="4.2" height="15" rx="1.5" fill="currentColor"/></svg></span>`;
+const playIcons = s => icoPlay(s) + icoPause(s);
+
+function paintPlayState() {
+  document.querySelectorAll('.play').forEach(b => {
+    const src = b.dataset.src;
+    const on = !!src && !audio.paused && !audio.ended && audio.src.endsWith(src);
+    b.dataset.playing = on ? '1' : '';
+    b.setAttribute('aria-label', on ? 'Pause' : 'Play');
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+['play', 'playing', 'pause', 'ended', 'waiting'].forEach(ev =>
+  audio.addEventListener(ev, paintPlayState));
 
 /* A truncated range response does NOT fire `error`: the player simply decides
    the file is shorter than it is and reports `ended` after a few seconds.
@@ -128,13 +142,14 @@ audio.addEventListener('ended', () => {
   if (expected > 10 && audio.duration && audio.duration < expected * 0.8) {
     repairAudio(`Stopped at ${audio.duration.toFixed(1)}s of ${expected.toFixed(0)}s — cache cleared, tap play again`);
   }
-  document.querySelectorAll('.play').forEach(b => b.dataset.playing = '');
+  paintPlayState();
   if (typeof audio.onDone === 'function') { const f = audio.onDone; audio.onDone = null; f(); }
 });
 
 function togglePlay(src, btn) {
   const playing = !audio.paused && audio.src.endsWith(src);
-  if (playing) { audio.pause(); return false; }
+  if (playing) { audio.pause(); paintPlayState(); return false; }
+  if (btn) btn.dataset.src = src;
   if (!audio.src.endsWith(src)) audio.src = src;
   audio.playbackRate = speed;
   // Report the real reason. "Tap once more" used to mask NotSupportedError
@@ -144,9 +159,9 @@ function togglePlay(src, btn) {
     toast(name === 'NotAllowedError'
       ? 'Tap once more to start audio'
       : `Could not start audio (${name}) — tap again, or fully quit and reopen the app`);
+    paintPlayState();
   });
-  document.querySelectorAll('.play').forEach(b => b.dataset.playing = '');
-  if (btn) btn.dataset.playing = '1';
+  paintPlayState();
   return true;
 }
 
@@ -368,10 +383,14 @@ tabsEl.querySelectorAll('.tab').forEach(t =>
 /* ---------------------------------------------------------------- screens */
 function render(name, arg) {
   audio.onDone = null;
+  // A new screen never inherits the previous screen's audio: otherwise the
+  // fresh play button would show "play" while something is still sounding.
+  if (!audio.paused) audio.pause();
   waveHost = null; waveBars = []; timeHost = null;
   setTab(name);
   const map = { today: sToday, listen: sListen, shadow: sShadow, recall: sRecall, progress: sProgress, words: sWords, notes: sNotes };
   (map[name] || sToday)(arg);
+  paintPlayState();
 }
 
 function dateLabel(iso) {
@@ -435,8 +454,8 @@ function sToday() {
       <h2 class="h2">${d.headline}</h2>
       <div class="wave" id="wave1"></div>
       <div class="row">
-        <button class="play" id="bigplay" aria-label="Play">
-          <svg width="15" height="17" viewBox="0 0 15 17"><path d="M1.5 1.6a1 1 0 0 1 1.5-.86l11 6.9a1 1 0 0 1 0 1.72l-11 6.9a1 1 0 0 1-1.5-.86V1.6z" fill="#fff"/></svg>
+        <button class="play" id="bigplay" data-src="${d.audio}" aria-label="Play" aria-pressed="false">
+          ${playIcons(23)}
         </button>
         <span class="timecode" id="tc">0:00 / ${fmt(d.duration)}</span>
         <button class="pill" id="spd">1.0x</button>
@@ -540,8 +559,8 @@ function sListen() {
 
     <div class="card stack gap-12 center" style="margin-top:18px;align-items:center;padding:20px 18px">
       <div class="eyebrow">Blind listen · no text</div>
-      <button class="play" id="lplay" style="width:64px;height:64px;border-radius:32px">
-        <svg width="18" height="21" viewBox="0 0 20 23"><path d="M2 2.1a1.3 1.3 0 0 1 2-1.1l14.3 9a1.3 1.3 0 0 1 0 2.2L4 21.2a1.3 1.3 0 0 1-2-1.1V2.1z" fill="#fff"/></svg>
+      <button class="play" id="lplay" data-src="${d.audio}" style="width:64px;height:64px;border-radius:32px" aria-label="Play" aria-pressed="false">
+        ${playIcons(28)}
       </button>
       <div class="wave" id="wave2" style="width:100%;max-width:260px"></div>
       <div class="timecode" id="tc2">0:00 / ${fmt(d.duration)}</div>
@@ -734,8 +753,8 @@ function sShadow(arg) {
     </div>
 
     <div class="row" style="margin-top:14px;justify-content:flex-start;gap:10px">
-      <button class="play sm" id="splay">
-        <svg width="12" height="14" viewBox="0 0 12 14"><path d="M1.2 1.4a.8.8 0 0 1 1.2-.7l9 5.3a.8.8 0 0 1 0 1.4l-9 5.3a.8.8 0 0 1-1.2-.7V1.4z" fill="#fff"/></svg>
+      <button class="play sm" id="splay" data-src="${s.audio}" aria-label="Play" aria-pressed="false">
+        ${playIcons(19)}
       </button>
       <div class="wave small" id="wave3" style="flex:1"></div>
       <span class="timecode" id="tc3">0:00</span>
@@ -743,11 +762,12 @@ function sShadow(arg) {
 
     <div class="rec-wrap" style="margin-top:18px">
       <div class="live-wave" id="live">${'<i></i>'.repeat(24)}</div>
-      <button class="rec-btn" id="rec">
-        <svg width="24" height="24" viewBox="0 0 24 24" id="recIcon">
+      <button class="rec-btn" id="rec" aria-label="Record">
+        <span class="ico ico-mic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
           <rect x="9" y="2.5" width="6" height="11" rx="3" fill="#fff"/>
           <path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17.5v3" stroke="#fff" stroke-width="1.9" stroke-linecap="round" fill="none"/>
-        </svg>
+        </svg></span>
+        <span class="ico ico-stop"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3" fill="#fff"/></svg></span>
       </button>
       <div class="timer" id="timer">0:00</div>
       <div class="rec-hint" id="hint">Tap to record · stay on this screen</div>
@@ -788,6 +808,7 @@ function sShadow(arg) {
       t0 = Date.now();
       recording = true;
       recBtn.classList.add('live');
+      recBtn.setAttribute('aria-label', 'Stop recording');
       document.getElementById('live').classList.add('on');
       hintEl.textContent = 'Recording · tap to stop';
       buzz();
@@ -795,6 +816,7 @@ function sShadow(arg) {
       recording = false;
       clearInterval(tickTimer);
       recBtn.classList.remove('live');
+      recBtn.setAttribute('aria-label', 'Record');
       liveBars.forEach(b => b.style.height = '2px');
       document.getElementById('live').classList.remove('on');
       hintEl.textContent = 'Compare your version with the original';
@@ -973,8 +995,9 @@ function sRecall() {
 
     <div class="rec-wrap" style="margin-top:18px">
       <div class="live-wave" id="live">${'<i></i>'.repeat(24)}</div>
-      <button class="rec-btn" id="rec">
-        <svg width="24" height="24" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3" fill="#fff"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17.5v3" stroke="#fff" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>
+      <button class="rec-btn" id="rec" aria-label="Record">
+        <span class="ico ico-mic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3" fill="#fff"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17.5v3" stroke="#fff" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg></span>
+        <span class="ico ico-stop"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3" fill="#fff"/></svg></span>
       </button>
       <div class="timer"><span id="timer">0:00</span> <span style="font-size:10px;color:var(--faint);font-weight:400">/ 0:30</span></div>
       <div class="rec-hint" id="hint">Tap to record · stay on this screen</div>
@@ -1135,6 +1158,7 @@ function sRecall() {
       t0 = Date.now();
       recording = true;
       recBtn.classList.add('live');
+      recBtn.setAttribute('aria-label', 'Stop recording');
       hintEl.textContent = 'Recording · tap to stop';
       autoStop = setTimeout(() => recBtn.click(), 31000);
       document.getElementById('live').classList.add('on');
@@ -1143,6 +1167,7 @@ function sRecall() {
       clearTimeout(autoStop);
       recording = false;
       recBtn.classList.remove('live');
+      recBtn.setAttribute('aria-label', 'Record');
       document.getElementById('live').classList.remove('on');
       liveBars.forEach(b => b.style.height = '2px');
       const secs = (Date.now() - t0) / 1000;

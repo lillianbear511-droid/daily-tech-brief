@@ -12,7 +12,7 @@
    answered from a Response we built ourselves, which is the same class of
    risk. v14 removes that last path. Slicing a cached file is an OFFLINE
    fallback, never the normal path. */
-const V = 'dtb-v14';
+const V = 'dtb-v15';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './assess.js', './coach.js', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',

@@ -76,7 +76,34 @@ button{font-family:inherit;border:0;background:none;color:inherit;padding:0;curs
   width:52px;height:52px;border-radius:26px;background:var(--accent);
   display:flex;align-items:center;justify-content:center;flex:none;
   box-shadow:0 8px 18px -4px rgba(255,90,54,.45);
+  position:relative;color:#fff;
+  transition:transform .12s ease,box-shadow .18s ease;
 }
+.play .ico{display:none;align-items:center;justify-content:center;line-height:0}
+.play .ico-play{display:flex}
+.play[data-playing="1"] .ico-play{display:none}
+.play[data-playing="1"] .ico-pause{display:flex}
+.play[data-playing="1"]{
+  transform:scale(.96);
+  box-shadow:0 4px 12px -4px rgba(255,90,54,.5);
+}
+/* A quiet ring is the "it is running right now" cue — the glyph alone can read
+   as a static label on a small phone screen. */
+.play[data-playing="1"]::after{
+  content:'';position:absolute;inset:0;border-radius:inherit;
+  border:2px solid rgba(255,90,54,.55);
+  animation:playRing 1.7s cubic-bezier(.22,.61,.36,1) infinite;
+  pointer-events:none;
+}
+@keyframes playRing{
+  0%{transform:scale(1);opacity:.75}
+  70%{transform:scale(1.28);opacity:0}
+  100%{transform:scale(1.28);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .play[data-playing="1"]::after{animation:none;opacity:.35}
+}
+.play:active{transform:scale(.93)}
 .play.sm{width:42px;height:42px;border-radius:21px}
 .timecode{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .pill{
@@ -161,6 +188,10 @@ button{font-family:inherit;border:0;background:none;color:inherit;padding:0;curs
   display:flex;align-items:center;justify-content:center;
   box-shadow:0 8px 20px -2px rgba(255,90,54,.4);transition:transform .15s;
 }
+.rec-btn .ico{display:none;align-items:center;justify-content:center;line-height:0}
+.rec-btn .ico-mic{display:flex}
+.rec-btn.live .ico-mic{display:none}
+.rec-btn.live .ico-stop{display:flex}
 .rec-btn.live{transform:scale(1.06);box-shadow:0 0 0 8px rgba(255,90,54,.12)}
 .rec-btn:active{transform:scale(.96)}
 .rec-hint{font-size:10px;color:var(--faint)}
