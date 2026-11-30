@@ -1,0 +1,189 @@
+{
+ "id": "2026-11-30-am",
+ "date": "2026-11-30",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+ "headline": "Man secretly recorded dates for AI feedback",
+ "audio": "audio/2026-11-30-am-full.mp3",
+ "duration": 78.1,
+ "wpm": 152.1,
+ "script": "A hedge fund manager in his late twenties secretly recorded his dates so he could ask an AI chatbot for feedback. The New York Times profile only refers to him by his middle name, Kyle. Kyle first used AI to improve his photos on Hinge, a dating app. He credited those photos with helping him get lots of matches. But he still struggled with getting ghosted after a date or two. That is where the secret recordings came in. Before the dates he was most excited about, he placed his phone face down on the table. That hid the fact that he was recording the conversation with an AI transcription app called Granola. He then uploaded the transcript to Claude, Anthropic's chatbot, and asked for a post-date intelligence report. In New York, a one-party consent state, he did not legally need his date's consent to record. Still, one of his dates was shocked and said it is not OK to record someone without permission. Another called the recordings bizarre, though she was more bothered by his obsession with AI. In October, Hinge banned him, and the ban also applied to other Match-owned apps like Tinder.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "A hedge fund manager in his late twenties secretly recorded his dates so he could ask an AI chatbot for feedback.",
+   "zh": "一位二十多岁的对冲基金经理偷偷录下自己的约会过程，以便之后向AI聊天机器人寻求反馈。",
+   "audio": "audio/2026-11-30-am-s1.mp3",
+   "duration": 7.9,
+   "focus": "final -s in dates"
+  },
+  {
+   "id": 2,
+   "text": "The New York Times profile only refers to him by his middle name, Kyle.",
+   "zh": "《纽约时报》的这篇人物报道只用了他的中间名凯尔来称呼他。",
+   "audio": "audio/2026-11-30-am-s2.mp3",
+   "duration": 5.4,
+   "focus": "linked: refers to him"
+  },
+  {
+   "id": 3,
+   "text": "Kyle first used AI to improve his photos on Hinge, a dating app.",
+   "zh": "凯尔最初用AI来优化自己在约会应用Hinge上的照片。",
+   "audio": "audio/2026-11-30-am-s3.mp3",
+   "duration": 5.0,
+   "focus": "final -s in photos"
+  },
+  {
+   "id": 4,
+   "text": "He credited those photos with helping him get lots of matches.",
+   "zh": "他认为这些照片帮他获得了大量配对。",
+   "audio": "audio/2026-11-30-am-s4.mp3",
+   "duration": 4.4,
+   "focus": "th in those"
+  },
+  {
+   "id": 5,
+   "text": "But he still struggled with getting ghosted after a date or two.",
+   "zh": "但他仍然常常在一两次约会之后就被对方突然断联。",
+   "audio": "audio/2026-11-30-am-s5.mp3",
+   "duration": 4.1,
+   "focus": "final -d in ghosted"
+  },
+  {
+   "id": 6,
+   "text": "That is where the secret recordings came in.",
+   "zh": "秘密录音就是从这里开始的。",
+   "audio": "audio/2026-11-30-am-s6.mp3",
+   "duration": 3.0,
+   "focus": "linked: where the"
+  },
+  {
+   "id": 7,
+   "text": "Before the dates he was most excited about, he placed his phone face down on the table.",
+   "zh": "在他最期待的约会之前，他会把手机屏幕朝下放在桌上。",
+   "audio": "audio/2026-11-30-am-s7.mp3",
+   "duration": 5.8,
+   "focus": "final -d in placed"
+  },
+  {
+   "id": 8,
+   "text": "That hid the fact that he was recording the conversation with an AI transcription app called Granola.",
+   "zh": "这样就掩盖了他正在用一款叫Granola的AI转写应用录制对话的事实。",
+   "audio": "audio/2026-11-30-am-s8.mp3",
+   "duration": 6.7,
+   "focus": "th in that"
+  },
+  {
+   "id": 9,
+   "text": "He then uploaded the transcript to Claude, Anthropic's chatbot, and asked for a post-date intelligence report.",
+   "zh": "然后他把转写文本上传给Anthropic的聊天机器人Claude，并要求它生成一份约会后情报报告。",
+   "audio": "audio/2026-11-30-am-s9.mp3",
+   "duration": 7.9,
+   "focus": "linked: asked for"
+  },
+  {
+   "id": 10,
+   "text": "In New York, a one-party consent state, he did not legally need his date's consent to record.",
+   "zh": "纽约是单方同意州，所以从法律上讲，他录音并不需要约会对象的同意。",
+   "audio": "audio/2026-11-30-am-s10.mp3",
+   "duration": 6.7,
+   "focus": "final -t in consent"
+  },
+  {
+   "id": 11,
+   "text": "Still, one of his dates was shocked and said it is not OK to record someone without permission.",
+   "zh": "尽管如此，他的一位约会对象还是感到震惊，并说未经允许录音是不对的。",
+   "audio": "audio/2026-11-30-am-s11.mp3",
+   "duration": 6.3,
+   "focus": "final -d in shocked"
+  },
+  {
+   "id": 12,
+   "text": "Another called the recordings bizarre, though she was more bothered by his obsession with AI.",
+   "zh": "另一位则称这些录音很怪异，不过她更在意的是他对AI的痴迷。",
+   "audio": "audio/2026-11-30-am-s12.mp3",
+   "duration": 6.0,
+   "focus": "final -d in bothered"
+  },
+  {
+   "id": 13,
+   "text": "In October, Hinge banned him, and the ban also applied to other Match-owned apps like Tinder.",
+   "zh": "十月，Hinge封禁了他，这一封禁也适用于Tinder等其他Match旗下的应用。",
+   "audio": "audio/2026-11-30-am-s13.mp3",
+   "duration": 6.4,
+   "focus": "final -d in banned"
+  }
+ ],
+ "terms": [
+  {
+   "word": "AI transcription app",
+   "zh": "AI转写应用",
+   "note": "指能把说话自动变成文字的软件。"
+  },
+  {
+   "word": "one-party consent state",
+   "zh": "单方同意州",
+   "note": "指录音时只要对话一方同意就合法的州。"
+  },
+  {
+   "word": "ghosted",
+   "zh": "被突然断联",
+   "note": "指对方不再回复消息、直接消失。"
+  },
+  {
+   "word": "matches",
+   "zh": "配对",
+   "note": "指约会应用上双方互相表示感兴趣。"
+  },
+  {
+   "word": "post-date intelligence report",
+   "zh": "约会后情报报告",
+   "note": "指约会结束后让AI整理出的分析总结。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "so he could ask",
+   "note": "could 表示过去的目的或能力，中文常直接说“可以”而漏掉情态动词的过去式。"
+  },
+  {
+   "line": 5,
+   "point": "getting ghosted",
+   "note": "get 加过去分词表示被动，中文没有这种结构，容易误写成 be ghosted。"
+  },
+  {
+   "line": 8,
+   "point": "the fact that he was recording",
+   "note": "that 引导同位语从句解释 fact 的内容，中文习惯省略 that，这里不能省。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why did Kyle secretly record his dates?",
+   "options": [
+    "To share them with friends",
+    "To get AI feedback afterward",
+    "To prove he was in New York"
+   ],
+   "answer": 1,
+   "explain": "答案在第一条：他录音是为了之后向AI聊天机器人寻求反馈。"
+  },
+  {
+   "q": "What happened to Kyle in October?",
+   "options": [
+    "He was banned from Hinge",
+    "He moved to another state",
+    "He stopped using Claude"
+   ],
+   "answer": 0,
+   "explain": "答案在最后一条：十月Hinge封禁了他，封禁也适用于其他Match旗下应用。"
+  }
+ ],
+ "recall_prompts": [
+  "What did Kyle do with the recordings?",
+  "Why was the recording legal in New York?",
+  "How did his dates react?"
+ ]
+}

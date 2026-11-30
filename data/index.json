@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-30T04:43:15",
+ "updated": "2026-11-30T12:19:32",
  "days": [
+  {
+   "id": "2026-11-30-am",
+   "date": "2026-11-30",
+   "slot": "am",
+   "headline": "Man secretly recorded dates for AI feedback",
+   "source": "TECHCRUNCH",
+   "duration": 78.1,
+   "sentences": 13
+  },
   {
    "id": "2026-11-29-pm",
    "date": "2026-11-29",
