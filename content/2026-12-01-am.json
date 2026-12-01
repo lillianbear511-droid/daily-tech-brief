@@ -1,0 +1,141 @@
+{
+ "headline": "Anthropic delays next AI model training by six weeks",
+ "lines": [
+  {
+   "en": "Anthropic is delaying pretraining of its next AI model by six weeks.",
+   "zh": "Anthropic 将其下一代人工智能模型的预训练推迟了六周。",
+   "focus": "final -x in six links to weeks"
+  },
+  {
+   "en": "The training cycle now moves from November to January.",
+   "zh": "训练周期因此从十一月推迟到一月。",
+   "focus": "final -v in November, keep it voiced"
+  },
+  {
+   "en": "CEO Dario Amodei said the delay is not a response to any specific security incident.",
+   "zh": "首席执行官达里奥·阿莫代伊表示，这次推迟并非针对任何具体的安全事件。",
+   "focus": "th sound in the word the"
+  },
+  {
+   "en": "Instead, he called it a proactive move to fix newly found security concerns in internal systems.",
+   "zh": "他说，这是一项主动举措，目的是修复内部系统中新发现的安全隐患。",
+   "focus": "final -d in found before security"
+  },
+  {
+   "en": "The extra time also lets the company replace third-party dependencies with its own code.",
+   "zh": "多出的时间也让公司能用自研代码替换第三方依赖。",
+   "focus": "final -s in lets, keep the hiss"
+  },
+  {
+   "en": "Dozens of technical employees have moved from pretraining to alignment, security, monitoring and safeguards work.",
+   "zh": "数十名技术员工已从预训练转向对齐、安全、监控和防护工作。",
+   "focus": "final -d in moved before to"
+  },
+  {
+   "en": "More than one hundred additional employees are making a similar internal move now.",
+   "zh": "还有一百多名员工目前也在进行类似的内部调动。",
+   "focus": "th in than and hundred"
+  },
+  {
+   "en": "If the safety goals are not met by January, the model's release will be delayed further.",
+   "zh": "如果到一月安全目标仍未达成，该模型的发布将进一步推迟。",
+   "focus": "final -t in met before by"
+  },
+  {
+   "en": "Amodei admitted that a delay like this is substantial in a fast-moving AI market.",
+   "zh": "阿莫代伊承认，在快速变化的人工智能市场里，这样的推迟影响很大。",
+   "focus": "final -d in admitted, keep it clear"
+  },
+  {
+   "en": "He also said the pause gives time to build highly restricted computing clusters that make model weights harder to steal.",
+   "zh": "他还说，这段暂停期可用于搭建高度受限的计算集群，让模型权重更难被窃取。",
+   "focus": "final -s in clusters before that"
+  },
+  {
+   "en": "He said this helps prevent autocracies like China from distilling Anthropic's models into versions that mimic frontier capabilities without the same safeguards.",
+   "zh": "他说，这有助于防止像中国这样的专制国家把 Anthropic 的模型蒸馏成模仿前沿能力、却没有同等安全防护的版本。",
+   "focus": "v versus w in versions and without"
+  },
+  {
+   "en": "Amodei also wrote that the company is adding a voluntary speed limit to slow runaway recursive self-improvement.",
+   "zh": "阿莫代伊还写道，公司正在设置一道自愿性的速度限制，以减缓失控的递归式自我改进。",
+   "focus": "final -d in wrote, keep it voiced"
+  }
+ ],
+ "terms": [
+  {
+   "word": "pretraining",
+   "zh": "预训练",
+   "note": "指模型正式发布前，用大量数据做的基础训练阶段。"
+  },
+  {
+   "word": "alignment",
+   "zh": "对齐",
+   "note": "指让模型的行为符合人类意图和安全要求。"
+  },
+  {
+   "word": "model weights",
+   "zh": "模型权重",
+   "note": "指训练后保存下来的参数，是模型能力的核心文件。"
+  },
+  {
+   "word": "distilling",
+   "zh": "蒸馏",
+   "note": "指用强模型的输出训练出能力接近但更小的模型。"
+  },
+  {
+   "word": "recursive self-improvement",
+   "zh": "递归式自我改进",
+   "note": "指模型能改进自身，改进后的版本又能继续改进自己。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 6,
+   "point": "现在完成时 have moved",
+   "note": "强调调动已经完成、结果延续到现在；中文常说“已”，容易漏掉 have。"
+  },
+  {
+   "line": 8,
+   "point": "被动语态 are not met",
+   "note": "目标是“被达成”，中文习惯说“达成目标”而漏掉被动结构。"
+  },
+  {
+   "line": 10,
+   "point": "定语从句 that make model weights harder",
+   "note": "that 引导从句修饰 clusters，中文习惯把修饰语放在名词前，容易语序出错。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why is Anthropic delaying the training?",
+   "options": [
+    "To respond to a specific security incident",
+    "To fix internal security concerns and meet higher safety standards",
+    "To wait for a competitor's model release"
+   ],
+   "answer": 1,
+   "explain": "答案在第三、四句，明确说不是针对具体事件，而是主动修复内部安全问题。"
+  },
+  {
+   "q": "What happens if the safety goals are not met by January?",
+   "options": [
+    "The model will be released anyway",
+    "The company will cancel the model entirely",
+    "The model's release will be delayed further"
+   ],
+   "answer": 2,
+   "explain": "答案在第八句，明确说若目标未达成，发布将进一步推迟。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Anthropic is delaying pretraining of its next AI model by six weeks. The training cycle now moves from November to January. CEO Dario Amodei said the delay is not a response to any specific security incident. Instead, he called it a proactive move to fix newly found security concerns in internal systems. The extra time also lets the company replace third-party dependencies with its own code. Dozens of technical employees have moved from pretraining to alignment, security, monitoring and safeguards work. More than one hundred additional employees are making a similar internal move now. If the safety goals are not met by January, the model's release will be delayed further. Amodei admitted that a delay like this is substantial in a fast-moving AI market. He also said the pause gives time to build highly restricted computing clusters that make model weights harder to steal. He said this helps prevent autocracies like China from distilling Anthropic's models into versions that mimic frontier capabilities without the same safeguards. Amodei also wrote that the company is adding a voluntary speed limit to slow runaway recursive self-improvement.",
+ "source": "ARS TECHNICA",
+ "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+ "date": "2026-12-01",
+ "slot": "am"
+}
