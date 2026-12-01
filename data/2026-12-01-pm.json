@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-01-pm",
+ "date": "2026-12-01",
+ "slot": "pm",
+ "source": "THE VERGE",
+ "source_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+ "headline": "Nvidia and SpaceX design AI servers for space",
+ "audio": "audio/2026-12-01-pm-full.mp3",
+ "duration": 77.8,
+ "wpm": 127.2,
+ "script": "Nvidia has revealed a new AI server setup built together with SpaceX for satellites. The system is called Kyber Galaxy. It can connect seventy-two Nvidia Rubin GPUs and thirty-six Vera CPUs in space. A GPU is a chip that handles heavy computing, and a CPU is a general-purpose processor. The setup packs the same computing density as ground servers into one-third of the space. It is built for satellite data centers that use no cables and resist radiation. Liquid-cooling loops and deployable radiators release heat into the vacuum of space. The system will be part of SpaceX's Starmind initiative. Starmind aims to launch up to one million AI data center satellites. SpaceX now has approval from the Federal Communications Commission to move forward. The plan is to use solar energy in space to power AI on Earth. Google's Project Suncatcher has already deployed one AI server satellite. Nvidia and SpaceX plan to launch the first Kyber Galaxy system next year.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Nvidia has revealed a new AI server setup built together with SpaceX for satellites.",
+   "zh": "英伟达公布了一套与SpaceX共同打造、用于卫星的新型AI服务器方案。",
+   "audio": "audio/2026-12-01-pm-s1.mp3",
+   "duration": 6.7,
+   "focus": "final -d in revealed"
+  },
+  {
+   "id": 2,
+   "text": "The system is called Kyber Galaxy.",
+   "zh": "这套系统名为Kyber Galaxy。",
+   "audio": "audio/2026-12-01-pm-s2.mp3",
+   "duration": 3.2,
+   "focus": ""
+  },
+  {
+   "id": 3,
+   "text": "It can connect seventy-two Nvidia Rubin GPUs and thirty-six Vera CPUs in space.",
+   "zh": "它能在太空中连接七十二块英伟达Rubin GPU和三十六块Vera CPU。",
+   "audio": "audio/2026-12-01-pm-s3.mp3",
+   "duration": 7.3,
+   "focus": "link connect seventy-two"
+  },
+  {
+   "id": 4,
+   "text": "A GPU is a chip that handles heavy computing, and a CPU is a general-purpose processor.",
+   "zh": "GPU是处理繁重计算的芯片，CPU则是通用处理器。",
+   "audio": "audio/2026-12-01-pm-s4.mp3",
+   "duration": 7.6,
+   "focus": "final -s in chips"
+  },
+  {
+   "id": 5,
+   "text": "The setup packs the same computing density as ground servers into one-third of the space.",
+   "zh": "这套方案把与地面服务器相同的算力密度压缩到三分之一的空间里。",
+   "audio": "audio/2026-12-01-pm-s5.mp3",
+   "duration": 6.2,
+   "focus": "th in third"
+  },
+  {
+   "id": 6,
+   "text": "It is built for satellite data centers that use no cables and resist radiation.",
+   "zh": "它是为无电缆、抗辐射的卫星数据中心设计的。",
+   "audio": "audio/2026-12-01-pm-s6.mp3",
+   "duration": 6.0,
+   "focus": "final -s in cables"
+  },
+  {
+   "id": 7,
+   "text": "Liquid-cooling loops and deployable radiators release heat into the vacuum of space.",
+   "zh": "液冷回路和可展开的散热器把热量释放到太空真空中。",
+   "audio": "audio/2026-12-01-pm-s7.mp3",
+   "duration": 6.1,
+   "focus": "v in vacuum"
+  },
+  {
+   "id": 8,
+   "text": "The system will be part of SpaceX's Starmind initiative.",
+   "zh": "该系统将纳入SpaceX的Starmind计划。",
+   "audio": "audio/2026-12-01-pm-s8.mp3",
+   "duration": 4.4,
+   "focus": ""
+  },
+  {
+   "id": 9,
+   "text": "Starmind aims to launch up to one million AI data center satellites.",
+   "zh": "Starmind计划最多发射一百万颗AI数据中心卫星。",
+   "audio": "audio/2026-12-01-pm-s9.mp3",
+   "duration": 5.2,
+   "focus": "link up to"
+  },
+  {
+   "id": 10,
+   "text": "SpaceX now has approval from the Federal Communications Commission to move forward.",
+   "zh": "SpaceX现已获得美国联邦通信委员会的批准，可以继续推进。",
+   "audio": "audio/2026-12-01-pm-s10.mp3",
+   "duration": 5.7,
+   "focus": "th in the"
+  },
+  {
+   "id": 11,
+   "text": "The plan is to use solar energy in space to power AI on Earth.",
+   "zh": "该计划是利用太空中的太阳能为地球上的AI提供算力。",
+   "audio": "audio/2026-12-01-pm-s11.mp3",
+   "duration": 5.1,
+   "focus": ""
+  },
+  {
+   "id": 12,
+   "text": "Google's Project Suncatcher has already deployed one AI server satellite.",
+   "zh": "谷歌的Project Suncatcher已经部署了一颗AI服务器卫星。",
+   "audio": "audio/2026-12-01-pm-s12.mp3",
+   "duration": 5.8,
+   "focus": "final -d in deployed"
+  },
+  {
+   "id": 13,
+   "text": "Nvidia and SpaceX plan to launch the first Kyber Galaxy system next year.",
+   "zh": "英伟达和SpaceX计划明年发射首套Kyber Galaxy系统。",
+   "audio": "audio/2026-12-01-pm-s13.mp3",
+   "duration": 5.9,
+   "focus": "link launch the"
+  }
+ ],
+ "terms": [
+  {
+   "word": "GPU",
+   "zh": "图形处理器",
+   "note": "这里指负责大规模并行计算的芯片。"
+  },
+  {
+   "word": "CPU",
+   "zh": "中央处理器",
+   "note": "通用处理器，负责一般性运算和控制。"
+  },
+  {
+   "word": "computing density",
+   "zh": "算力密度",
+   "note": "指单位空间内能提供的计算能力。"
+  },
+  {
+   "word": "radiation-tolerant",
+   "zh": "抗辐射的",
+   "note": "指能在太空辐射环境下正常工作而不易损坏。"
+  },
+  {
+   "word": "constellation",
+   "zh": "星座（卫星群）",
+   "note": "指一组协同工作的卫星。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has revealed",
+   "note": "强调“已经公布”这一结果，中文常漏掉 has，直接说“公布了”。"
+  },
+  {
+   "line": 5,
+   "point": "the same ... as 比较结构",
+   "note": "the same density as 表示“和……相同”，中文容易误用 with 或漏掉 as。"
+  },
+  {
+   "line": 6,
+   "point": "定语从句 that use no cables",
+   "note": "that 引导从句修饰 data centers，中文习惯前置成“……的数据中心”，英文从句要放在名词后。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many Nvidia Rubin GPUs can the Kyber Galaxy setup connect in space?",
+   "options": [
+    "Thirty-six",
+    "Seventy-two",
+    "One million"
+   ],
+   "answer": 1,
+   "explain": "答案在第三句，明确说可以连接七十二块Rubin GPU。"
+  },
+  {
+   "q": "What does SpaceX now have permission to do?",
+   "options": [
+    "Launch the first Kyber Galaxy system next year",
+    "Move forward with Starmind",
+    "Deploy Project Suncatcher"
+   ],
+   "answer": 1,
+   "explain": "答案在第十句，说SpaceX已获批准推进Starmind计划。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

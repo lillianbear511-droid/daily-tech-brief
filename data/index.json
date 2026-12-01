@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-01T10:34:50",
+ "updated": "2026-12-02T00:42:33",
  "days": [
+  {
+   "id": "2026-12-01-pm",
+   "date": "2026-12-01",
+   "slot": "pm",
+   "headline": "Nvidia and SpaceX design AI servers for space",
+   "source": "THE VERGE",
+   "duration": 77.8,
+   "sentences": 13
+  },
   {
    "id": "2026-12-01-am",
    "date": "2026-12-01",
