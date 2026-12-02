@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-02-am",
+ "date": "2026-12-02",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+ "headline": "Battery prices rose in 2026 but long-term trend still falls",
+ "audio": "audio/2026-12-02-am-full.mp3",
+ "duration": 95.7,
+ "wpm": 121.0,
+ "script": "Lithium-ion battery pack prices rose last year for only the second time since 2010. BloombergNEF reports that pack costs went from one hundred eleven dollars per kilowatt-hour in 2025 to one hundred seventeen dollars this year. That five percent increase echoes the price bump the industry saw in 2022. Rising raw material costs contributed to inflation both then and now. This year, the U.S. battery market was also hit by tariffs. In China, policy changes also had an effect. The country lowered tax rebates for exported batteries and added a consumption tax on new cells. Demand for stationary storage in China was also unexpectedly strong. Still, pack prices have dropped ninety-two percent in real dollars since 2010. Today, lithium-ion batteries power electric vehicles, e-bikes, grid storage, and data center backup systems. One study found that each megawatt-hour of battery storage in California lowered evening peak prices by one dollar eleven cents per megawatt-hour. BloombergNEF forecasts that pack prices will fall to eighty-eight dollars per kilowatt-hour by 2030 and seventy-one dollars by 2035. Lithium-iron-phosphate cells, which use cheaper materials, already average eighty-eight dollars per kilowatt-hour.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Lithium-ion battery pack prices rose last year for only the second time since 2010.",
+   "zh": "锂离子电池组价格去年上涨，这是自2010年以来仅有的第二次上涨。",
+   "audio": "audio/2026-12-02-am-s1.mp3",
+   "duration": 6.9,
+   "focus": "final -s in packs links to prices"
+  },
+  {
+   "id": 2,
+   "text": "BloombergNEF reports that pack costs went from one hundred eleven dollars per kilowatt-hour in 2025 to one hundred seventeen dollars this year.",
+   "zh": "彭博新能源财经报告称，电池组成本从2025年的每千瓦时111美元涨到今年的117美元。",
+   "audio": "audio/2026-12-02-am-s2.mp3",
+   "duration": 10.2,
+   "focus": "th in hundred and thousand"
+  },
+  {
+   "id": 3,
+   "text": "That five percent increase echoes the price bump the industry saw in 2022.",
+   "zh": "这5%的涨幅与2022年行业经历的价格上涨如出一辙。",
+   "audio": "audio/2026-12-02-am-s3.mp3",
+   "duration": 5.9,
+   "focus": "v in five versus w"
+  },
+  {
+   "id": 4,
+   "text": "Rising raw material costs contributed to inflation both then and now.",
+   "zh": "原材料成本上涨在两次涨价中都起了推动作用。",
+   "audio": "audio/2026-12-02-am-s4.mp3",
+   "duration": 5.3,
+   "focus": "final -s in costs"
+  },
+  {
+   "id": 5,
+   "text": "This year, the U.S. battery market was also hit by tariffs.",
+   "zh": "今年，美国电池市场还受到了关税的冲击。",
+   "audio": "audio/2026-12-02-am-s5.mp3",
+   "duration": 4.8,
+   "focus": "th in the"
+  },
+  {
+   "id": 6,
+   "text": "In China, policy changes also had an effect.",
+   "zh": "在中国，政策变化也产生了影响。",
+   "audio": "audio/2026-12-02-am-s6.mp3",
+   "duration": 3.8,
+   "focus": "l in policy"
+  },
+  {
+   "id": 7,
+   "text": "The country lowered tax rebates for exported batteries and added a consumption tax on new cells.",
+   "zh": "中国降低了出口电池的退税，并对新电芯征收消费税。",
+   "audio": "audio/2026-12-02-am-s7.mp3",
+   "duration": 6.9,
+   "focus": "final -ed in lowered"
+  },
+  {
+   "id": 8,
+   "text": "Demand for stationary storage in China was also unexpectedly strong.",
+   "zh": "中国对固定式储能的需求也出乎意料地强劲。",
+   "audio": "audio/2026-12-02-am-s8.mp3",
+   "duration": 5.4,
+   "focus": "final -y in unexpectedly"
+  },
+  {
+   "id": 9,
+   "text": "Still, pack prices have dropped ninety-two percent in real dollars since 2010.",
+   "zh": "尽管如此，按实际美元计算，电池组价格自2010年以来已下降92%。",
+   "audio": "audio/2026-12-02-am-s9.mp3",
+   "duration": 6.4,
+   "focus": "final -ed in dropped"
+  },
+  {
+   "id": 10,
+   "text": "Today, lithium-ion batteries power electric vehicles, e-bikes, grid storage, and data center backup systems.",
+   "zh": "如今，锂离子电池为电动汽车、电动自行车、电网储能和数据中心备用系统提供动力。",
+   "audio": "audio/2026-12-02-am-s10.mp3",
+   "duration": 8.9,
+   "focus": "v in vehicles"
+  },
+  {
+   "id": 11,
+   "text": "One study found that each megawatt-hour of battery storage in California lowered evening peak prices by one dollar eleven cents per megawatt-hour.",
+   "zh": "一项研究发现，加州每安装一兆瓦时的电池储能，就能使晚间高峰电价每兆瓦时降低1.11美元。",
+   "audio": "audio/2026-12-02-am-s11.mp3",
+   "duration": 9.9,
+   "focus": "th in megawatt"
+  },
+  {
+   "id": 12,
+   "text": "BloombergNEF forecasts that pack prices will fall to eighty-eight dollars per kilowatt-hour by 2030 and seventy-one dollars by 2035.",
+   "zh": "彭博新能源财经预测，到2030年电池组价格将降至每千瓦时88美元，到2035年降至71美元。",
+   "audio": "audio/2026-12-02-am-s12.mp3",
+   "duration": 10.8,
+   "focus": "final -s in forecasts"
+  },
+  {
+   "id": 13,
+   "text": "Lithium-iron-phosphate cells, which use cheaper materials, already average eighty-eight dollars per kilowatt-hour.",
+   "zh": "使用更便宜材料的磷酸铁锂电芯，目前平均价格已经是每千瓦时88美元。",
+   "audio": "audio/2026-12-02-am-s13.mp3",
+   "duration": 7.8,
+   "focus": "th in lithium"
+  }
+ ],
+ "terms": [
+  {
+   "word": "lithium-ion",
+   "zh": "锂离子",
+   "note": "指用锂离子在正负极之间移动来存电的电池。"
+  },
+  {
+   "word": "kilowatt-hour",
+   "zh": "千瓦时",
+   "note": "电量的单位，也就是常说的“一度电”。"
+  },
+  {
+   "word": "tariffs",
+   "zh": "关税",
+   "note": "政府对进口商品征收的税，会抬高进口电池的成本。"
+  },
+  {
+   "word": "stationary storage",
+   "zh": "固定式储能",
+   "note": "固定安装在电网或建筑里存电的设备，不是装在车上的。"
+  },
+  {
+   "word": "LFP",
+   "zh": "磷酸铁锂",
+   "note": "一种用更便宜原料做的锂电池，成本低、寿命长。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "现在完成时 have dropped",
+   "note": "强调从过去到现在的变化结果，中文说“已下降”时容易漏掉 have。"
+  },
+  {
+   "line": 5,
+   "point": "被动语态 was hit by",
+   "note": "主语是受影响的电池市场，中文习惯说“受到冲击”，容易误写成主动句。"
+  },
+  {
+   "line": 13,
+   "point": "非限制性定语从句 which use cheaper materials",
+   "note": "用逗号加 which 补充说明，中文要另起一句翻译，不能直接堆在名词前。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What was the main reason battery prices rose this year besides raw materials?",
+   "options": [
+    "Tariffs and Chinese policy changes",
+    "A drop in electric vehicle sales",
+    "A shortage of data centers"
+   ],
+   "answer": 0,
+   "explain": "答案在第五到第七句，提到美国关税和中国政策变化。"
+  },
+  {
+   "q": "What does BloombergNEF forecast for pack prices by 2035?",
+   "options": [
+    "They will stay at one hundred seventeen dollars",
+    "They will fall to seventy-one dollars per kilowatt-hour",
+    "They will rise to eighty-eight dollars per kilowatt-hour"
+   ],
+   "answer": 1,
+   "explain": "答案在第十二句，预测2035年降至每千瓦时71美元。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

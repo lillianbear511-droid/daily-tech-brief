@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T00:42:33",
+ "updated": "2026-12-02T19:00:52",
  "days": [
+  {
+   "id": "2026-12-02-am",
+   "date": "2026-12-02",
+   "slot": "am",
+   "headline": "Battery prices rose in 2026 but long-term trend still falls",
+   "source": "TECHCRUNCH",
+   "duration": 95.7,
+   "sentences": 13
+  },
   {
    "id": "2026-12-01-pm",
    "date": "2026-12-01",
