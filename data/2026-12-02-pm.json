@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-02-pm",
+ "date": "2026-12-02",
+ "slot": "pm",
+ "source": "ARS TECHNICA",
+ "source_url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+ "headline": "Uber Adds Motional Robotaxis in Las Vegas",
+ "audio": "audio/2026-12-02-pm-full.mp3",
+ "duration": 79.5,
+ "wpm": 121.5,
+ "script": "Uber riders in Las Vegas can now be matched with a fully driverless robotaxi. The vehicles are Hyundai Ioniq 5s using a self-driving system built by Motional. They join Waymo minivans and Zoox pod-like robotaxis already picking up riders on the strip. Motional is majority-owned by Hyundai and was created with Aptiv in 2020. By 2021, Motional had run more than one hundred thousand rides with safety drivers. That year it chose the Ioniq 5 for its robotaxi, planned for Lyft's network in 2023. But in 2024 Motional restructured and suspended rides with both Uber and Lyft. After new investment from Hyundai and then Uber, rides with safety drivers resumed in early 2026. Now those rides run only through Uber. Riders booking UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric inside the service area may get a robotaxi. They can accept the robotaxi or switch to a human driver. Waymo later made a similar choice, using Hyundai Ioniq 5s alongside its Zeekr minivans.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Uber riders in Las Vegas can now be matched with a fully driverless robotaxi.",
+   "zh": "拉斯维加斯的优步乘客现在可能被匹配到一辆完全无人驾驶的出租车。",
+   "audio": "audio/2026-12-02-pm-s1.mp3",
+   "duration": 6.0,
+   "focus": "link 'matched with a' — say it as one smooth phrase"
+  },
+  {
+   "id": 2,
+   "text": "The vehicles are Hyundai Ioniq 5s using a self-driving system built by Motional.",
+   "zh": "这些车是现代Ioniq 5，搭载由Motional开发的自驾系统。",
+   "audio": "audio/2026-12-02-pm-s2.mp3",
+   "duration": 6.0,
+   "focus": "final -s in 'vehicles' and '5s' must be voiced"
+  },
+  {
+   "id": 3,
+   "text": "They join Waymo minivans and Zoox pod-like robotaxis already picking up riders on the strip.",
+   "zh": "它们加入了已在拉斯维加斯大道接客的Waymo小型厢式车和Zoox胶囊状出租车。",
+   "audio": "audio/2026-12-02-pm-s3.mp3",
+   "duration": 7.0,
+   "focus": "th in 'They' — tongue between the teeth"
+  },
+  {
+   "id": 4,
+   "text": "Motional is majority-owned by Hyundai and was created with Aptiv in 2020.",
+   "zh": "Motional由现代持有多数股权，并于2020年与Aptiv共同创立。",
+   "audio": "audio/2026-12-02-pm-s4.mp3",
+   "duration": 6.1,
+   "focus": "v in 'majority-owned' and 'Aptiv' — not a w sound"
+  },
+  {
+   "id": 5,
+   "text": "By 2021, Motional had run more than one hundred thousand rides with safety drivers.",
+   "zh": "到2021年，Motional已在配备安全员的情况下完成了超过十万次载客。",
+   "audio": "audio/2026-12-02-pm-s5.mp3",
+   "duration": 6.6,
+   "focus": "link 'By 2021' — the y glides into the vowel"
+  },
+  {
+   "id": 6,
+   "text": "That year it chose the Ioniq 5 for its robotaxi, planned for Lyft's network in 2023.",
+   "zh": "同年它选定Ioniq 5作为其出租车，原计划2023年在Lyft平台上运营。",
+   "audio": "audio/2026-12-02-pm-s6.mp3",
+   "duration": 7.0,
+   "focus": "final -d in 'planned' — keep it light but audible"
+  },
+  {
+   "id": 7,
+   "text": "But in 2024 Motional restructured and suspended rides with both Uber and Lyft.",
+   "zh": "但在2024年，Motional重组并暂停了与优步和Lyft两家的载客服务。",
+   "audio": "audio/2026-12-02-pm-s7.mp3",
+   "duration": 6.2,
+   "focus": "th in 'both' — tongue tip between teeth"
+  },
+  {
+   "id": 8,
+   "text": "After new investment from Hyundai and then Uber, rides with safety drivers resumed in early 2026.",
+   "zh": "在现代以及随后优步的新投资之后，配备安全员的载客服务于2026年初恢复。",
+   "audio": "audio/2026-12-02-pm-s8.mp3",
+   "duration": 8.0,
+   "focus": "final -ed in 'resumed' — say the d"
+  },
+  {
+   "id": 9,
+   "text": "Now those rides run only through Uber.",
+   "zh": "现在这些服务只通过优步进行。",
+   "audio": "audio/2026-12-02-pm-s9.mp3",
+   "duration": 2.9,
+   "focus": "link 'run only' — one n sound shared"
+  },
+  {
+   "id": 10,
+   "text": "Riders booking UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric inside the service area may get a robotaxi.",
+   "zh": "在服务区域内预订UberX、Uber Electric、Uber Comfort或Uber Comfort Electric的乘客可能会叫到出租车。",
+   "audio": "audio/2026-12-02-pm-s10.mp3",
+   "duration": 9.4,
+   "focus": "final -ing in 'booking' — keep the ng nasal"
+  },
+  {
+   "id": 11,
+   "text": "They can accept the robotaxi or switch to a human driver.",
+   "zh": "他们可以接受这辆出租车，也可以改叫人类司机。",
+   "audio": "audio/2026-12-02-pm-s11.mp3",
+   "duration": 4.7,
+   "focus": "v in 'driver' — not a w sound"
+  },
+  {
+   "id": 12,
+   "text": "Waymo later made a similar choice, using Hyundai Ioniq 5s alongside its Zeekr minivans.",
+   "zh": "Waymo后来也做出类似选择，在其极氪小型厢式车之外也使用现代Ioniq 5。",
+   "audio": "audio/2026-12-02-pm-s12.mp3",
+   "duration": 7.1,
+   "focus": "link 'made a' — the d flaps into the vowel"
+  }
+ ],
+ "terms": [
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指没有人类司机、靠车载系统自己行驶并接客的出租车。"
+  },
+  {
+   "word": "self-driving stack",
+   "zh": "自动驾驶系统套件",
+   "note": "指车上负责感知、决策和控制的一整套软硬件。"
+  },
+  {
+   "word": "safety drivers",
+   "zh": "安全员",
+   "note": "指坐在驾驶位、随时准备接管车辆的真人。"
+  },
+  {
+   "word": "ride-hailing network",
+   "zh": "网约车平台",
+   "note": "指像优步这样用手机叫车并派单的平台。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 5,
+   "point": "过去完成时 had run",
+   "note": "表示在2021年这个过去时间点之前已完成的事，中文常只说“完成了”而漏掉 had。"
+  },
+  {
+   "line": 8,
+   "point": "被动语态 resumed 前的 rides ... resumed",
+   "note": "这里 rides 是主语、resumed 是不及物动词，中文容易误加“被”，其实没有被动含义。"
+  },
+  {
+   "line": 10,
+   "point": "现在分词短语 booking ... 作后置定语",
+   "note": "booking 修饰 riders，相当于 who book，中文习惯拆成短句而容易漏掉这层修饰关系。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What can Uber riders in Las Vegas now be matched with?",
+   "options": [
+    "A fully driverless robotaxi",
+    "A Waymo employee's car",
+    "A Lyft minivan"
+   ],
+   "answer": 0,
+   "explain": "答案在第一条：Uber riders can now be matched with a fully driverless robotaxi。"
+  },
+  {
+   "q": "When did rides with safety drivers resume?",
+   "options": [
+    "In 2023",
+    "In 2024",
+    "In early 2026"
+   ],
+   "answer": 2,
+   "explain": "答案在第八条：rides with safety drivers resumed in early 2026。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

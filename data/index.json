@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T19:00:52",
+ "updated": "2026-12-03T02:20:37",
  "days": [
+  {
+   "id": "2026-12-02-pm",
+   "date": "2026-12-02",
+   "slot": "pm",
+   "headline": "Uber Adds Motional Robotaxis in Las Vegas",
+   "source": "ARS TECHNICA",
+   "duration": 79.5,
+   "sentences": 12
+  },
   {
    "id": "2026-12-02-am",
    "date": "2026-12-02",
