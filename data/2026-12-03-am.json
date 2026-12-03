@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-03-am",
+ "date": "2026-12-03",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+ "headline": "Hackers claim LifeStance breach affecting 2.1 million patients",
+ "audio": "audio/2026-12-03-am-full.mp3",
+ "duration": 83.5,
+ "wpm": 134.4,
+ "script": "A hacking group says it stole personal data from two point one million people who use LifeStance Health. LifeStance is an online telehealth platform for mental health providers. Patients said they were alerted overnight Wednesday by an email from the group, called Redwire. Several people on Reddit said they had received the hackers' email. One person confirmed to Troy Hunt, who runs the Have I Been Pwned breach service, that the stolen information was accurate. LifeStance runs software that helps more than eight thousand providers manage their practices and billing. It also serves as a patient portal where people can check their records. A LifeStance spokesperson confirmed the breach on Wednesday and blamed a third-party marketing vendor. The spokesperson said there is no sign that patients' electronic health records were accessed. In the email, the hackers said they stole insurance details and appointment dates. The data also holds names, emails, phone numbers, referral sources, and thousands of patient reviews and support tickets. The hackers said they asked LifeStance for a payment and the company did not pay. It is unclear how the hackers got the data.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "A hacking group says it stole personal data from two point one million people who use LifeStance Health.",
+   "zh": "一个黑客组织声称，它窃取了两百一十万名 LifeStance Health 用户的个人数据。",
+   "audio": "audio/2026-12-03-am-s1.mp3",
+   "duration": 7.0,
+   "focus": "link 'stole personal' — final l runs into p"
+  },
+  {
+   "id": 2,
+   "text": "LifeStance is an online telehealth platform for mental health providers.",
+   "zh": "LifeStance 是一个面向心理健康服务提供者的在线远程医疗平台。",
+   "audio": "audio/2026-12-03-am-s2.mp3",
+   "duration": 5.2,
+   "focus": "th in 'health' — tongue between teeth"
+  },
+  {
+   "id": 3,
+   "text": "Patients said they were alerted overnight Wednesday by an email from the group, called Redwire.",
+   "zh": "患者表示，他们在周三夜间收到了一封来自该组织（名为 Redwire）的邮件提醒。",
+   "audio": "audio/2026-12-03-am-s3.mp3",
+   "duration": 6.4,
+   "focus": "final d in 'alerted' — keep it"
+  },
+  {
+   "id": 4,
+   "text": "Several people on Reddit said they had received the hackers' email.",
+   "zh": "Reddit 上有几个人说他们收到了黑客的邮件。",
+   "audio": "audio/2026-12-03-am-s4.mp3",
+   "duration": 4.4,
+   "focus": "link 'said they' — d plus th"
+  },
+  {
+   "id": 5,
+   "text": "One person confirmed to Troy Hunt, who runs the Have I Been Pwned breach service, that the stolen information was accurate.",
+   "zh": "有一人向运营 Have I Been Pwned 泄露通知服务的特洛伊·亨特确认，被盗信息是准确的。",
+   "audio": "audio/2026-12-03-am-s5.mp3",
+   "duration": 8.3,
+   "focus": "v in 'service' — not w"
+  },
+  {
+   "id": 6,
+   "text": "LifeStance runs software that helps more than eight thousand providers manage their practices and billing.",
+   "zh": "LifeStance 运营的软件帮助八千多名服务提供者管理诊所和账单。",
+   "audio": "audio/2026-12-03-am-s6.mp3",
+   "duration": 7.0,
+   "focus": "final s in 'practices' — plural ending"
+  },
+  {
+   "id": 7,
+   "text": "It also serves as a patient portal where people can check their records.",
+   "zh": "它同时也是一个患者门户，人们可以在那里查看自己的记录。",
+   "audio": "audio/2026-12-03-am-s7.mp3",
+   "duration": 4.9,
+   "focus": "link 'check their' — k plus th"
+  },
+  {
+   "id": 8,
+   "text": "A LifeStance spokesperson confirmed the breach on Wednesday and blamed a third-party marketing vendor.",
+   "zh": "LifeStance 的一位发言人周三证实了这起泄露事件，并将责任归于一家第三方营销供应商。",
+   "audio": "audio/2026-12-03-am-s8.mp3",
+   "duration": 6.9,
+   "focus": "final d in 'confirmed' — keep it"
+  },
+  {
+   "id": 9,
+   "text": "The spokesperson said there is no sign that patients' electronic health records were accessed.",
+   "zh": "该发言人表示，没有迹象显示患者的电子健康记录被访问。",
+   "audio": "audio/2026-12-03-am-s9.mp3",
+   "duration": 6.6,
+   "focus": "link 'that patients' — t plus p"
+  },
+  {
+   "id": 10,
+   "text": "In the email, the hackers said they stole insurance details and appointment dates.",
+   "zh": "黑客在邮件中说，他们窃取了保险信息和预约日期。",
+   "audio": "audio/2026-12-03-am-s10.mp3",
+   "duration": 5.6,
+   "focus": "v in 'insurance' — not w"
+  },
+  {
+   "id": 11,
+   "text": "The data also holds names, emails, phone numbers, referral sources, and thousands of patient reviews and support tickets.",
+   "zh": "这些数据还包括姓名、邮箱、电话号码、转介来源，以及数千条患者评价和支持工单。",
+   "audio": "audio/2026-12-03-am-s11.mp3",
+   "duration": 9.8,
+   "focus": "final s in 'numbers' — plural ending"
+  },
+  {
+   "id": 12,
+   "text": "The hackers said they asked LifeStance for a payment and the company did not pay.",
+   "zh": "黑客说他们向 LifeStance 索要付款，但公司没有支付。",
+   "audio": "audio/2026-12-03-am-s12.mp3",
+   "duration": 5.6,
+   "focus": "link 'did not' — d plus n"
+  },
+  {
+   "id": 13,
+   "text": "It is unclear how the hackers got the data.",
+   "zh": "目前尚不清楚黑客是如何获取这些数据的。",
+   "audio": "audio/2026-12-03-am-s13.mp3",
+   "duration": 3.2,
+   "focus": ""
+  }
+ ],
+ "terms": [
+  {
+   "word": "data breach",
+   "zh": "数据泄露",
+   "note": "指未经授权的人获取了本应保密的个人信息。"
+  },
+  {
+   "word": "telehealth",
+   "zh": "远程医疗",
+   "note": "指通过互联网提供问诊和健康管理服务，而不是面对面。"
+  },
+  {
+   "word": "third-party vendor",
+   "zh": "第三方供应商",
+   "note": "指公司外部、受雇提供某项服务的合作方。"
+  },
+  {
+   "word": "patient portal",
+   "zh": "患者门户",
+   "note": "指患者登录后查看自己病历和账单的网站或应用。"
+  },
+  {
+   "word": "extortion",
+   "zh": "敲诈勒索",
+   "note": "指以公开窃得的数据相威胁，逼迫对方付钱。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "被动语态 were alerted",
+   "note": "这里强调患者是被通知的一方，中文常说“收到提醒”，容易漏掉 were。"
+  },
+  {
+   "line": 5,
+   "point": "非限制性定语从句 who runs...",
+   "note": "用逗号加 who 补充说明特洛伊·亨特的身份，中文习惯拆成短句，容易误用 that。"
+  },
+  {
+   "line": 9,
+   "point": "there is no sign that...",
+   "note": "that 引导同位语从句说明 sign 的内容，中文说“没有迹象显示”，容易漏掉 that。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many people are affected by the claimed breach?",
+   "options": [
+    "Eight thousand",
+    "Two point one million",
+    "Several dozen"
+   ],
+   "answer": 1,
+   "explain": "第一句直接给出受影响人数。"
+  },
+  {
+   "q": "What did LifeStance say about patients' electronic health records?",
+   "options": [
+    "They were published online",
+    "They were sold to a vendor",
+    "There is no sign they were accessed"
+   ],
+   "answer": 2,
+   "explain": "第九句是发言人的原话要点。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
