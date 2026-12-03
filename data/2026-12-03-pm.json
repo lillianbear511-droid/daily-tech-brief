@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-03-pm",
+ "date": "2026-12-03",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+ "headline": "Ford's Fathom to get cheaper hands-free driving",
+ "audio": "audio/2026-12-03-pm-full.mp3",
+ "duration": 80.4,
+ "wpm": 135.1,
+ "script": "Ford will put its new hands-free driving system in the Fathom, its next electric truck. The system costs about thirty percent less to build than the one before it. So Ford is making it standard on every Fathom vehicle. Ford also improved performance over the current BlueCruise system. The Fathom is expected to go on sale in 2027, starting at twenty-eight thousand three hundred fifty dollars. That mix of better performance and wide access could attract more buyers. Ford also gains more control over the driving data its vehicles produce. A top Ford executive said the goal was the best possible advanced driver assistance system, or ADAS, on every Fathom. It is still unclear how, or if, Ford will charge for the new system. The current BlueCruise comes with a one-time fee or a subscription. At launch, the Fathom will drive hands-free from on-ramp to off-ramp on qualified highways. Ford plans eyes-off driving in 2028, and that timeline has not changed. Ford moved development in-house to Latitude AI, a subsidiary with about six hundred employees.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Ford will put its new hands-free driving system in the Fathom, its next electric truck.",
+   "zh": "福特将把其新的免手驾驶系统装进下一代电动皮卡Fathom。",
+   "audio": "audio/2026-12-03-pm-s1.mp3",
+   "duration": 5.9,
+   "focus": "hands-free: link the d and f"
+  },
+  {
+   "id": 2,
+   "text": "The system costs about thirty percent less to build than the one before it.",
+   "zh": "这套系统的制造成本比上一代低约百分之三十。",
+   "audio": "audio/2026-12-03-pm-s2.mp3",
+   "duration": 4.9,
+   "focus": "final t in percent"
+  },
+  {
+   "id": 3,
+   "text": "So Ford is making it standard on every Fathom vehicle.",
+   "zh": "因此福特让它成为所有Fathom车型的标配。",
+   "audio": "audio/2026-12-03-pm-s3.mp3",
+   "duration": 4.2,
+   "focus": "standard on: link l and o"
+  },
+  {
+   "id": 4,
+   "text": "Ford also improved performance over the current BlueCruise system.",
+   "zh": "福特还提升了性能，超过了目前的BlueCruise系统。",
+   "audio": "audio/2026-12-03-pm-s4.mp3",
+   "duration": 4.8,
+   "focus": "improved: say the final d"
+  },
+  {
+   "id": 5,
+   "text": "The Fathom is expected to go on sale in 2027, starting at twenty-eight thousand three hundred fifty dollars.",
+   "zh": "Fathom预计2027年上市，起售价为两万八千三百五十美元。",
+   "audio": "audio/2026-12-03-pm-s5.mp3",
+   "duration": 8.3,
+   "focus": "go on sale: link n and o"
+  },
+  {
+   "id": 6,
+   "text": "That mix of better performance and wide access could attract more buyers.",
+   "zh": "更好的性能加上广泛覆盖，可能吸引更多买家。",
+   "audio": "audio/2026-12-03-pm-s6.mp3",
+   "duration": 5.2,
+   "focus": "attract: say the final t"
+  },
+  {
+   "id": 7,
+   "text": "Ford also gains more control over the driving data its vehicles produce.",
+   "zh": "福特也对其车辆产生的驾驶数据有了更多控制权。",
+   "audio": "audio/2026-12-03-pm-s7.mp3",
+   "duration": 5.3,
+   "focus": "vehicles: say the final s"
+  },
+  {
+   "id": 8,
+   "text": "A top Ford executive said the goal was the best possible advanced driver assistance system, or ADAS, on every Fathom.",
+   "zh": "福特一位高管说，目标是让每辆Fathom都装上最好的高级驾驶辅助系统（ADAS）。",
+   "audio": "audio/2026-12-03-pm-s8.mp3",
+   "duration": 9.0,
+   "focus": "ADAS: say each letter"
+  },
+  {
+   "id": 9,
+   "text": "It is still unclear how, or if, Ford will charge for the new system.",
+   "zh": "福特将如何收费、是否收费，目前仍不清楚。",
+   "audio": "audio/2026-12-03-pm-s9.mp3",
+   "duration": 5.0,
+   "focus": "charge for: link e and f"
+  },
+  {
+   "id": 10,
+   "text": "The current BlueCruise comes with a one-time fee or a subscription.",
+   "zh": "目前的BlueCruise提供一次性付费或订阅两种方式。",
+   "audio": "audio/2026-12-03-pm-s10.mp3",
+   "duration": 4.8,
+   "focus": "one-time: say the final m"
+  },
+  {
+   "id": 11,
+   "text": "At launch, the Fathom will drive hands-free from on-ramp to off-ramp on qualified highways.",
+   "zh": "上市时，Fathom将在符合条件的公路上实现从入口匝道到出口匝道的免手驾驶。",
+   "audio": "audio/2026-12-03-pm-s11.mp3",
+   "duration": 6.7,
+   "focus": "on-ramp: link n and r"
+  },
+  {
+   "id": 12,
+   "text": "Ford plans eyes-off driving in 2028, and that timeline has not changed.",
+   "zh": "福特计划在2028年推出视线可离开路面的驾驶，这一时间表没有改变。",
+   "audio": "audio/2026-12-03-pm-s12.mp3",
+   "duration": 6.3,
+   "focus": "changed: say the final d"
+  },
+  {
+   "id": 13,
+   "text": "Ford moved development in-house to Latitude AI, a subsidiary with about six hundred employees.",
+   "zh": "福特将开发工作收归内部，交给拥有约六百名员工的子公司Latitude AI。",
+   "audio": "audio/2026-12-03-pm-s13.mp3",
+   "duration": 7.3,
+   "focus": "about: say the final t"
+  }
+ ],
+ "terms": [
+  {
+   "word": "hands-free",
+   "zh": "免手驾驶",
+   "note": "指驾驶员双手可以离开方向盘，但视线仍需看路。"
+  },
+  {
+   "word": "ADAS",
+   "zh": "高级驾驶辅助系统",
+   "note": "指帮助驾驶员完成部分驾驶任务的电子系统。"
+  },
+  {
+   "word": "BlueCruise",
+   "zh": "BlueCruise",
+   "note": "福特现有的免手驾驶系统名称。"
+  },
+  {
+   "word": "eyes-off",
+   "zh": "视线可离开",
+   "note": "指驾驶员视线可以离开路面，比免手驾驶更进一步。"
+  },
+  {
+   "word": "subsidiary",
+   "zh": "子公司",
+   "note": "指由母公司全资或控股的公司。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "比较级 less ... than",
+   "note": "less 修饰不可数或抽象成本，中文说“比……少”时容易漏掉 than。"
+  },
+  {
+   "line": 5,
+   "point": "被动语态 is expected to",
+   "note": "表示外界预期，中文常省略“被”，这里必须用被动结构。"
+  },
+  {
+   "line": 9,
+   "point": "宾语从句 how, or if",
+   "note": "how 和 if 引导的从句作主语，中文习惯把从句放前面，英文用 it 作形式主语。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How much cheaper is the new system to build than its predecessor?",
+   "options": [
+    "About ten percent",
+    "About thirty percent",
+    "About fifty percent"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the second sentence."
+  },
+  {
+   "q": "When does Ford plan to introduce eyes-off driving?",
+   "options": [
+    "In 2027",
+    "In 2028",
+    "In 2029"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the twelfth sentence."
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

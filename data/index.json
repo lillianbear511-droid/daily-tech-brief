@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T08:21:59",
+ "updated": "2026-12-03T23:10:04",
  "days": [
+  {
+   "id": "2026-12-03-pm",
+   "date": "2026-12-03",
+   "slot": "pm",
+   "headline": "Ford's Fathom to get cheaper hands-free driving",
+   "source": "TECHCRUNCH",
+   "duration": 80.4,
+   "sentences": 13
+  },
   {
    "id": "2026-12-03-am",
    "date": "2026-12-03",
