@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T23:10:04",
+ "updated": "2026-12-04T09:34:28",
  "days": [
+  {
+   "id": "2026-12-04-am",
+   "date": "2026-12-04",
+   "slot": "am",
+   "headline": "Tesla shareholders praise Musk's robots, avoid SpaceX merger talk",
+   "source": "THE VERGE",
+   "duration": 73.6,
+   "sentences": 13
+  },
   {
    "id": "2026-12-03-pm",
    "date": "2026-12-03",

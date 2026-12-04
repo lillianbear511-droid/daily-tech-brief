@@ -1,0 +1,146 @@
+{
+ "headline": "Tesla shareholders praise Musk's robots, avoid SpaceX merger talk",
+ "lines": [
+  {
+   "en": "Tesla shareholders spent ninety minutes praising Elon Musk's science fiction roadmap at the annual meeting in Austin on Thursday.",
+   "zh": "周四在奥斯汀举行的年度股东大会上，特斯拉股东花了九十分钟盛赞埃隆·马斯克的科幻式蓝图。",
+   "focus": "spent ends with a final t sound"
+  },
+  {
+   "en": "They cheered robotaxis and humanoid armies and an abundant future.",
+   "zh": "他们为自动驾驶出租车、人形机器人军团和一个富足的未来欢呼。",
+   "focus": "cheered ends with a final d sound"
+  },
+  {
+   "en": "But they carefully avoided the biggest topic in the room: a possible merger with SpaceX.",
+   "zh": "但他们小心翼翼地避开了现场最大的话题：可能与SpaceX合并。",
+   "focus": "avoided ends with a final d sound"
+  },
+  {
+   "en": "That proposed deal is worth three point seven trillion dollars.",
+   "zh": "这笔拟议中的交易价值三万七千亿美元。",
+   "focus": "worth three links the th into three"
+  },
+  {
+   "en": "The reason for the silence was simple: Tesla told them not to ask.",
+   "zh": "沉默的原因很简单：特斯拉让他们不要问。",
+   "focus": "told them links the d into them"
+  },
+  {
+   "en": "Board chair Robyn Denholm said she leads a special committee exploring the merger.",
+   "zh": "董事会主席罗宾·登霍尔姆表示，她领导着一个探索该合并的特别委员会。",
+   "focus": "leads ends with a final s sound"
+  },
+  {
+   "en": "She said the company is still working through complex issues with SpaceX advisers.",
+   "zh": "她说，公司仍在与SpaceX的顾问一起处理一系列复杂问题。",
+   "focus": "working through links the ng into through"
+  },
+  {
+   "en": "She added that no agreement has been reached and none is guaranteed.",
+   "zh": "她补充说，双方尚未达成协议，也无法保证一定会达成。",
+   "focus": "reached ends with a final t sound"
+  },
+  {
+   "en": "She also said the meeting would not address the topic that day.",
+   "zh": "她还说，当天的会议不会讨论这个话题。",
+   "focus": "address ends with a final s sound"
+  },
+  {
+   "en": "Not everyone stayed silent, though.",
+   "zh": "不过，并非所有人都保持沉默。",
+   "focus": "Not everyone links the t into everyone"
+  },
+  {
+   "en": "Two proxy advisers, ISS and Glass Lewis, urged shareholders to vote against Denholm's reelection.",
+   "zh": "两家代理顾问公司ISS和Glass Lewis敦促股东投票反对登霍尔姆连任。",
+   "focus": "urged ends with a final d sound"
+  },
+  {
+   "en": "They pointed to her role in negotiating the merger.",
+   "zh": "他们指出她在谈判该合并中的角色。",
+   "focus": "pointed ends with a final d sound"
+  },
+  {
+   "en": "Shareholders reelected her anyway through 2029 without seeing a single deal term.",
+   "zh": "股东们还是让她连任至2029年，尽管没有看到任何一项交易条款。",
+   "focus": "reelected ends with a final d sound"
+  }
+ ],
+ "terms": [
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指没有司机、靠软件自己载客的出租车。"
+  },
+  {
+   "word": "humanoid",
+   "zh": "人形的",
+   "note": "指外形像人的机器人，这里指马斯克设想的人形机器人军团。"
+  },
+  {
+   "word": "proxy adviser",
+   "zh": "代理顾问",
+   "note": "指替机构股东研究议案并给出投票建议的公司。"
+  },
+  {
+   "word": "merger",
+   "zh": "合并",
+   "note": "指两家公司合成一家，这里是特斯拉与SpaceX的潜在合并。"
+  },
+  {
+   "word": "deal term",
+   "zh": "交易条款",
+   "note": "指合并协议里的具体条件，比如价格和股权安排。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "spent ninety minutes praising（spend + 时间 + doing）",
+   "note": "spend 后面接时间再用 -ing 形式，中文常说“花了九十分钟称赞”，容易误用 to praise。"
+  },
+  {
+   "line": 8,
+   "point": "现在完成时的被动 has been reached",
+   "note": "强调“到目前为止尚未达成”的结果，中文容易漏掉 been，说成 has reached。"
+  },
+  {
+   "line": 13,
+   "point": "介词 without + 动名词 seeing",
+   "note": "without 后面必须接 -ing 形式，中文说“没有看到”，容易直接接动词原形。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did shareholders mostly do during the ninety-minute meeting?",
+   "options": [
+    "They asked about the SpaceX merger",
+    "They praised Musk's robotaxi and robot plans",
+    "They voted down Denholm's reelection"
+   ],
+   "answer": 1,
+   "explain": "答案在第一、二句，股东用九十分钟称赞机器人出租车和人形机器人等蓝图。"
+  },
+  {
+   "q": "Why did the two proxy advisers oppose Denholm's reelection?",
+   "options": [
+    "Because of her role in negotiating the merger",
+    "Because of her remarks about robotaxis",
+    "Because she refused to answer questions"
+   ],
+   "answer": 0,
+   "explain": "答案在第十一、十二句，顾问公司指出她在合并谈判中的角色。"
+  }
+ ],
+ "recall_prompts": [
+  "What did shareholders praise?",
+  "Why was the merger topic avoided?",
+  "Who opposed Denholm and why?"
+ ],
+ "script": "Tesla shareholders spent ninety minutes praising Elon Musk's science fiction roadmap at the annual meeting in Austin on Thursday. They cheered robotaxis and humanoid armies and an abundant future. But they carefully avoided the biggest topic in the room: a possible merger with SpaceX. That proposed deal is worth three point seven trillion dollars. The reason for the silence was simple: Tesla told them not to ask. Board chair Robyn Denholm said she leads a special committee exploring the merger. She said the company is still working through complex issues with SpaceX advisers. She added that no agreement has been reached and none is guaranteed. She also said the meeting would not address the topic that day. Not everyone stayed silent, though. Two proxy advisers, ISS and Glass Lewis, urged shareholders to vote against Denholm's reelection. They pointed to her role in negotiating the merger. Shareholders reelected her anyway through 2029 without seeing a single deal term.",
+ "source": "THE VERGE",
+ "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+ "date": "2026-12-04",
+ "slot": "am"
+}
