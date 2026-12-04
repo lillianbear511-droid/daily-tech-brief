@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-04T09:34:28",
+ "updated": "2026-12-05T05:01:28",
  "days": [
+  {
+   "id": "2026-12-04-pm",
+   "date": "2026-12-04",
+   "slot": "pm",
+   "headline": "AI rogue agents face a mundane barrier: paying for compute",
+   "source": "TECHCRUNCH",
+   "duration": 91.7,
+   "sentences": 13
+  },
   {
    "id": "2026-12-04-am",
    "date": "2026-12-04",
