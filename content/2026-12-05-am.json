@@ -1,0 +1,141 @@
+{
+ "headline": "OpenAI annualized revenue near $50B, growth slows",
+ "lines": [
+  {
+   "en": "OpenAI reached about fifty billion dollars in annualized revenue by the end of November.",
+   "zh": "截至11月底，OpenAI的年化收入已达到约500亿美元。",
+   "focus": "final -d in reached links to about"
+  },
+  {
+   "en": "That number was largely unchanged from two months earlier.",
+   "zh": "这一数字与两个月前相比基本没有变化。",
+   "focus": "final -d in unchanged"
+  },
+  {
+   "en": "So its revenue growth fell short of projections for the quarter.",
+   "zh": "因此，该公司本季度的收入增长未达到预期。",
+   "focus": "short of links smoothly"
+  },
+  {
+   "en": "OpenAI also released new versions of its flagship models on November seventeenth.",
+   "zh": "OpenAI还在11月17日发布了其旗舰模型的新版本。",
+   "focus": "th in seventeenth"
+  },
+  {
+   "en": "The lack of an immediate revenue bump may mean the new models have not taken off as fast as hoped.",
+   "zh": "收入没有立刻增长，可能意味着新模型并未像期望的那样迅速走红。",
+   "focus": "final -d in lacked and bumped"
+  },
+  {
+   "en": "A billing error at launch gave most users an incorrect discount on the new models.",
+   "zh": "发布时的一个计费错误让大多数用户在新模型上获得了错误的折扣。",
+   "focus": "th in billing"
+  },
+  {
+   "en": "OpenAI fixed the error, but subscribers will now reach their usage limits forty percent faster on one model and twenty-five percent faster on the other.",
+   "zh": "OpenAI修复了这个错误，但订阅用户现在在一个模型上的使用上限会快40%到达，在另一个模型上快25%。",
+   "focus": "final -s in limits and subscribers"
+  },
+  {
+   "en": "Users who rely heavily on the new models may need to buy more credits or upgrade their plans.",
+   "zh": "重度依赖新模型的用户可能需要购买更多额度或升级套餐。",
+   "focus": "final -s in credits and plans"
+  },
+  {
+   "en": "OpenAI's CFO also highlighted the company's advertising business, which earns money on free and low-tier plans.",
+   "zh": "OpenAI的首席财务官还强调了公司的广告业务，该业务在免费和低档套餐上赚钱。",
+   "focus": "th in CFO"
+  },
+  {
+   "en": "She said ad revenue reached a three billion dollar annualized run rate on Cyber Monday.",
+   "zh": "她表示，网络星期一的广告收入达到了30亿美元的年化运行率。",
+   "focus": "final -d in reached"
+  },
+  {
+   "en": "But she warned that this figure came from a single day and should not be overread.",
+   "zh": "但她警告说，这个数字仅来自一天，不应过度解读。",
+   "focus": "final -d in warned"
+  },
+  {
+   "en": "OpenAI has more than one hundred thirty billion dollars on its balance sheet for now.",
+   "zh": "目前OpenAI的资产负债表上拥有超过1300亿美元。",
+   "focus": "th in thirty"
+  }
+ ],
+ "terms": [
+  {
+   "word": "annualized revenue",
+   "zh": "年化收入",
+   "note": "把某段时间的收入按比例折算成一整年的数字。"
+  },
+  {
+   "word": "run rate",
+   "zh": "运行率",
+   "note": "按当前速度推算出的全年收入水平。"
+  },
+  {
+   "word": "billing error",
+   "zh": "计费错误",
+   "note": "收费系统算错了用户应付的金额。"
+  },
+  {
+   "word": "usage limits",
+   "zh": "使用上限",
+   "note": "用户在一定时间内可以使用的额度上限。"
+  },
+  {
+   "word": "balance sheet",
+   "zh": "资产负债表",
+   "note": "反映公司资产和负债状况的财务报表。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 5,
+   "point": "现在完成时 have not taken off",
+   "note": "表示到现在为止尚未发生的结果，中文常漏掉 have 而只说“没有腾飞”。"
+  },
+  {
+   "line": 7,
+   "point": "比较级 faster 与 forty percent 搭配",
+   "note": "百分比修饰比较级时放在前面，中文习惯说“快40%”，英文顺序不同。"
+  },
+  {
+   "line": 8,
+   "point": "who 引导的定语从句",
+   "note": "修饰 users，中文习惯把定语放在名词前，英文从句后置容易漏掉 who。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What was OpenAI's annualized revenue at the end of November?",
+   "options": [
+    "About $50 billion",
+    "About $30 billion",
+    "About $130 billion"
+   ],
+   "answer": 0,
+   "explain": "The first sentence states the figure."
+  },
+  {
+   "q": "Why did the CFO caution against overreading the $3 billion ad figure?",
+   "options": [
+    "It was based on a single day",
+    "It was a billing mistake",
+    "It came from free users only"
+   ],
+   "answer": 0,
+   "explain": "The tenth and eleventh sentences explain the caution."
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "OpenAI reached about fifty billion dollars in annualized revenue by the end of November. That number was largely unchanged from two months earlier. So its revenue growth fell short of projections for the quarter. OpenAI also released new versions of its flagship models on November seventeenth. The lack of an immediate revenue bump may mean the new models have not taken off as fast as hoped. A billing error at launch gave most users an incorrect discount on the new models. OpenAI fixed the error, but subscribers will now reach their usage limits forty percent faster on one model and twenty-five percent faster on the other. Users who rely heavily on the new models may need to buy more credits or upgrade their plans. OpenAI's CFO also highlighted the company's advertising business, which earns money on free and low-tier plans. She said ad revenue reached a three billion dollar annualized run rate on Cyber Monday. But she warned that this figure came from a single day and should not be overread. OpenAI has more than one hundred thirty billion dollars on its balance sheet for now.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+ "date": "2026-12-05",
+ "slot": "am"
+}
