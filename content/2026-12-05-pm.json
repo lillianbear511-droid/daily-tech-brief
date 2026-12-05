@@ -1,0 +1,146 @@
+{
+ "headline": "TikTok算法向焦虑少年推送有害内容",
+ "lines": [
+  {
+   "en": "TikTok's algorithm responds to teen boys' body anxiety by flooding their feeds with harmful looksmaxxing content.",
+   "zh": "TikTok的算法会回应青少年男孩的身体焦虑，向他们的信息流大量推送有害的“颜值最大化”内容。",
+   "focus": "TikTok's 的 s 和 algorithm 连读"
+  },
+  {
+   "en": "Researchers from the Center for Countering Digital Harm published these findings in a November report.",
+   "zh": "反数字伤害中心的研究人员在十一月发布的一份报告中公布了这些发现。",
+   "focus": "findings 的 -s 结尾要读出"
+  },
+  {
+   "en": "They say one in four recommended videos broke TikTok's own safety policies.",
+   "zh": "他们表示，每四个推荐视频中就有一个违反了TikTok自己的安全政策。",
+   "focus": "one in four 连读"
+  },
+  {
+   "en": "Looksmaxxing is an online trend where young men pursue extreme physical self-improvement.",
+   "zh": "“颜值最大化”是一种网络潮流，年轻男性在其中追求极端的身体自我提升。",
+   "focus": ""
+  },
+  {
+   "en": "It pushes radical makeovers, from injecting copper peptides and severe dieting to taking unregulated drugs.",
+   "zh": "它推崇激进的改造，从注射铜肽、极端节食到服用不受监管的药物。",
+   "focus": "from 的 m 和 injecting 连读"
+  },
+  {
+   "en": "These recommendations carry serious physical and mental health risks with little benefit.",
+   "zh": "这些推荐带来严重的身心健康风险，却几乎没有好处。",
+   "focus": "risks 的 -s 结尾要读出"
+  },
+  {
+   "en": "The report blames the platforms, not the trend's loudest figureheads like Clavicular.",
+   "zh": "报告指责的是平台，而不是Clavicular这类最张扬的潮流代表人物。",
+   "focus": ""
+  },
+  {
+   "en": "Researchers created six accounts registered as thirteen-year-olds in the US, UK, and Ireland.",
+   "zh": "研究人员创建了六个注册为十三岁用户的账号，分别位于美国、英国和爱尔兰。",
+   "focus": "registered 的 -ed 结尾要读出"
+  },
+  {
+   "en": "They simulated teen boys with body anxiety by scrolling the For You feed and liking posts.",
+   "zh": "他们通过刷“为你推荐”信息流并点赞帖子，来模拟有身体焦虑的青少年男孩。",
+   "focus": "liking 的 -ing 结尾要读清"
+  },
+  {
+   "en": "Harmful looksmaxxing content appeared within eight minutes of starting the test.",
+   "zh": "测试开始后八分钟内，有害的“颜值最大化”内容就出现了。",
+   "focus": "within 的 th 音"
+  },
+  {
+   "en": "This included videos promoting bone smashing, which encourages striking facial bones, sometimes with a hammer.",
+   "zh": "其中包括推广“砸骨”的视频，这种做法鼓励敲击面部骨骼，有时用锤子。",
+   "focus": "with a 连读"
+  },
+  {
+   "en": "Suicide and self-harm content was even worse once researchers searched looksmaxxing terms.",
+   "zh": "一旦研究人员搜索“颜值最大化”相关词汇，自杀和自残内容就更严重了。",
+   "focus": "searched 的 -ed 结尾要读出"
+  },
+  {
+   "en": "The algorithm finds things that trigger vulnerabilities in your psychology, not just what you want to see.",
+   "zh": "算法找到的是触发你心理弱点的事物，而不只是你想看的东西。",
+   "focus": "that 的 th 音"
+  }
+ ],
+ "terms": [
+  {
+   "word": "looksmaxxing",
+   "zh": "颜值最大化",
+   "note": "指年轻男性为提升外貌而采取极端手段的网络潮流。"
+  },
+  {
+   "word": "algorithm",
+   "zh": "算法",
+   "note": "这里指TikTok决定向用户推荐什么内容的计算规则。"
+  },
+  {
+   "word": "body anxiety",
+   "zh": "身体焦虑",
+   "note": "指对自己身材外貌感到不安的心理状态。"
+  },
+  {
+   "word": "bone smashing",
+   "zh": "砸骨",
+   "note": "一种敲击面部骨骼、希望愈合后脸型更立体的危险做法。"
+  },
+  {
+   "word": "body dysmorphia",
+   "zh": "躯体变形障碍",
+   "note": "一种总觉得自己外貌有缺陷的心理问题。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "one in four 作主语",
+   "note": "one in four 后接复数名词时谓语常用复数，中文习惯说“四分之一”而容易忽略主谓一致。"
+  },
+  {
+   "line": 9,
+   "point": "by + 动名词表示方式",
+   "note": "by scrolling 表示“通过刷”，中文常直接说“刷”，容易漏掉介词 by。"
+  },
+  {
+   "line": 12,
+   "point": "once 引导时间状语从句",
+   "note": "once 表示“一旦”，从句用一般现在时表将来，中文学习者容易误用 will。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did the researchers find about recommended videos?",
+   "options": [
+    "One in four broke TikTok's safety policies.",
+    "All of them were about sports.",
+    "None of them were harmful."
+   ],
+   "answer": 0,
+   "explain": "答案在第三句，研究人员说每四个推荐视频中就有一个违反政策。"
+  },
+  {
+   "q": "How did harmful looksmaxxing content appear in the test?",
+   "options": [
+    "After several days of scrolling.",
+    "Within eight minutes of starting.",
+    "Only after searching for suicide terms."
+   ],
+   "answer": 1,
+   "explain": "答案在第十句，测试开始后八分钟内就出现了有害内容。"
+  }
+ ],
+ "recall_prompts": [
+  "What did the researchers find?",
+  "How did they test the algorithm?",
+  "What does the report blame?"
+ ],
+ "script": "TikTok's algorithm responds to teen boys' body anxiety by flooding their feeds with harmful looksmaxxing content. Researchers from the Center for Countering Digital Harm published these findings in a November report. They say one in four recommended videos broke TikTok's own safety policies. Looksmaxxing is an online trend where young men pursue extreme physical self-improvement. It pushes radical makeovers, from injecting copper peptides and severe dieting to taking unregulated drugs. These recommendations carry serious physical and mental health risks with little benefit. The report blames the platforms, not the trend's loudest figureheads like Clavicular. Researchers created six accounts registered as thirteen-year-olds in the US, UK, and Ireland. They simulated teen boys with body anxiety by scrolling the For You feed and liking posts. Harmful looksmaxxing content appeared within eight minutes of starting the test. This included videos promoting bone smashing, which encourages striking facial bones, sometimes with a hammer. Suicide and self-harm content was even worse once researchers searched looksmaxxing terms. The algorithm finds things that trigger vulnerabilities in your psychology, not just what you want to see.",
+ "source": "ARS TECHNICA",
+ "source_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+ "date": "2026-12-05",
+ "slot": "pm"
+}
