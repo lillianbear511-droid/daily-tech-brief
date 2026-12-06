@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-06-pm",
+ "date": "2026-12-06",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+ "headline": "Motional launches driverless robotaxis in Las Vegas via Uber",
+ "audio": "audio/2026-12-06-pm-full.mp3",
+ "duration": 70.8,
+ "wpm": 129.7,
+ "script": "Motional has launched a fully driverless robotaxi service in Las Vegas through Uber. The company is majority-owned by Hyundai Motor Group. This launch is the payoff from a decision made over two years ago. Back then, Motional paused a planned commercial deployment. Instead, it rebuilt its self-driving system with an AI-first approach. The service also supports Uber's autonomous vehicle ambitions. It marks the first time two competing robotaxi companies share the Uber app in one city. Motional and Zoox are the two companies involved. CEO Laura Major said deep learning first emerged around 2012. She watched her team move from CNNs to Transformers, which are network designs for processing data. That change sharply improved prediction, and she saw another wave coming. Motional aims to be the best ride by using a car people already know and trust. It has no curated pickup points and picks riders up where Uber already does.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Motional has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "zh": "Motional通过优步在拉斯维加斯推出了完全无人驾驶的出租车服务。",
+   "audio": "audio/2026-12-06-pm-s1.mp3",
+   "duration": 6.2,
+   "focus": "final -ed in launched"
+  },
+  {
+   "id": 2,
+   "text": "The company is majority-owned by Hyundai Motor Group.",
+   "zh": "该公司由现代汽车集团持有多数股权。",
+   "audio": "audio/2026-12-06-pm-s2.mp3",
+   "duration": 3.7,
+   "focus": ""
+  },
+  {
+   "id": 3,
+   "text": "This launch is the payoff from a decision made over two years ago.",
+   "zh": "这次上线是两年多前所做决定带来的回报。",
+   "audio": "audio/2026-12-06-pm-s3.mp3",
+   "duration": 4.6,
+   "focus": "link made over"
+  },
+  {
+   "id": 4,
+   "text": "Back then, Motional paused a planned commercial deployment.",
+   "zh": "当时，Motional暂停了原定的商业部署。",
+   "audio": "audio/2026-12-06-pm-s4.mp3",
+   "duration": 4.3,
+   "focus": "final -ed in paused"
+  },
+  {
+   "id": 5,
+   "text": "Instead, it rebuilt its self-driving system with an AI-first approach.",
+   "zh": "取而代之的是，它用人工智能优先的方式重建了自动驾驶系统。",
+   "audio": "audio/2026-12-06-pm-s5.mp3",
+   "duration": 5.6,
+   "focus": "link with an"
+  },
+  {
+   "id": 6,
+   "text": "The service also supports Uber's autonomous vehicle ambitions.",
+   "zh": "这项服务也支撑了优步在自动驾驶汽车方面的雄心。",
+   "audio": "audio/2026-12-06-pm-s6.mp3",
+   "duration": 4.9,
+   "focus": "final -s in ambitions"
+  },
+  {
+   "id": 7,
+   "text": "It marks the first time two competing robotaxi companies share the Uber app in one city.",
+   "zh": "这标志着两家相互竞争的出租车公司首次在同一座城市共用优步应用。",
+   "audio": "audio/2026-12-06-pm-s7.mp3",
+   "duration": 6.2,
+   "focus": "th in the first"
+  },
+  {
+   "id": 8,
+   "text": "Motional and Zoox are the two companies involved.",
+   "zh": "涉及的两家公司是Motional和Zoox。",
+   "audio": "audio/2026-12-06-pm-s8.mp3",
+   "duration": 3.6,
+   "focus": ""
+  },
+  {
+   "id": 9,
+   "text": "CEO Laura Major said deep learning first emerged around 2012.",
+   "zh": "首席执行官劳拉·梅杰表示，深度学习大约在2012年首次出现。",
+   "audio": "audio/2026-12-06-pm-s9.mp3",
+   "duration": 5.6,
+   "focus": "final -ed in emerged"
+  },
+  {
+   "id": 10,
+   "text": "She watched her team move from CNNs to Transformers, which are network designs for processing data.",
+   "zh": "她看着团队从卷积神经网络转向Transformer，后者是处理数据的网络架构。",
+   "audio": "audio/2026-12-06-pm-s10.mp3",
+   "duration": 6.8,
+   "focus": "link from CNNs"
+  },
+  {
+   "id": 11,
+   "text": "That change sharply improved prediction, and she saw another wave coming.",
+   "zh": "这一变化大幅提升了预测能力，她因此看到了又一波浪潮的到来。",
+   "audio": "audio/2026-12-06-pm-s11.mp3",
+   "duration": 5.3,
+   "focus": "final -ed in improved"
+  },
+  {
+   "id": 12,
+   "text": "Motional aims to be the best ride by using a car people already know and trust.",
+   "zh": "Motional希望凭借人们已经熟悉和信任的车型，成为最好的出行选择。",
+   "audio": "audio/2026-12-06-pm-s12.mp3",
+   "duration": 5.8,
+   "focus": "link know and trust"
+  },
+  {
+   "id": 13,
+   "text": "It has no curated pickup points and picks riders up where Uber already does.",
+   "zh": "它没有专门设置的接客点，而是在优步现有的接客位置接人。",
+   "audio": "audio/2026-12-06-pm-s13.mp3",
+   "duration": 5.5,
+   "focus": "final -s in points"
+  }
+ ],
+ "terms": [
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指没有人类司机、靠自动驾驶系统载客的出租车。"
+  },
+  {
+   "word": "deep learning",
+   "zh": "深度学习",
+   "note": "一种用多层神经网络从大量数据中学习规律的方法。"
+  },
+  {
+   "word": "Transformers",
+   "zh": "Transformer架构",
+   "note": "一种处理数据的神经网络架构，擅长理解序列信息。"
+  },
+  {
+   "word": "CNNs",
+   "zh": "卷积神经网络",
+   "note": "一种常用于图像识别的神经网络，是早期自动驾驶感知的主力。"
+  },
+  {
+   "word": "pickup points",
+   "zh": "接客点",
+   "note": "乘客上车时与车辆约定的具体位置。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "过去分词作后置定语 made over two years ago",
+   "note": "过去分词短语放在名词后修饰它，中文习惯说“两年多前做出的决定”，容易漏掉被动含义。"
+  },
+  {
+   "line": 5,
+   "point": "介词短语 with an AI-first approach 作方式状语",
+   "note": "with 引出方式或手段，中文常译成“用……方式”，注意不要漏掉冠词 an。"
+  },
+  {
+   "line": 7,
+   "point": "the first time 后接从句用现在时 share",
+   "note": "the first time 引导的从句描述已发生的事，但英语常用一般现在时，中文学习者容易误用过去时。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which company owns a majority stake in Motional?",
+   "options": [
+    "Uber",
+    "Zoox",
+    "Hyundai Motor Group"
+   ],
+   "answer": 2,
+   "explain": "答案在第二句，紧接在服务上线之后。"
+  },
+  {
+   "q": "What did Motional do instead of its planned commercial deployment?",
+   "options": [
+    "It sold its technology to Zoox",
+    "It rebuilt its system with an AI-first approach",
+    "It stopped all robotaxi work"
+   ],
+   "answer": 1,
+   "explain": "答案在第四、五句，说明暂停部署后改用了人工智能优先的方式。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

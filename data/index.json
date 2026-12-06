@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T12:03:33",
+ "updated": "2026-12-07T04:44:24",
  "days": [
+  {
+   "id": "2026-12-06-pm",
+   "date": "2026-12-06",
+   "slot": "pm",
+   "headline": "Motional launches driverless robotaxis in Las Vegas via Uber",
+   "source": "TECHCRUNCH",
+   "duration": 70.8,
+   "sentences": 13
+  },
   {
    "id": "2026-12-06-am",
    "date": "2026-12-06",
