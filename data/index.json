@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T04:42:19",
+ "updated": "2026-12-06T12:03:33",
  "days": [
+  {
+   "id": "2026-12-06-am",
+   "date": "2026-12-06",
+   "slot": "am",
+   "headline": "OpenAI and Anthropic find cryptography weaknesses",
+   "source": "THE VERGE",
+   "duration": 78.4,
+   "sentences": 13
+  },
   {
    "id": "2026-12-05-pm",
    "date": "2026-12-05",

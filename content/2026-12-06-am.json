@@ -1,0 +1,146 @@
+{
+ "headline": "OpenAI and Anthropic find cryptography weaknesses",
+ "lines": [
+  {
+   "en": "OpenAI and Anthropic say they found weaknesses in the cryptography that protects the internet.",
+   "zh": "OpenAI和Anthropic表示，他们发现了保护互联网的密码学存在弱点。",
+   "focus": "th in the and that"
+  },
+  {
+   "en": "Cryptography is the math that keeps online data secret and safe.",
+   "zh": "密码学是让网络数据保密和安全的数学方法。",
+   "focus": "final t in secret"
+  },
+  {
+   "en": "The two companies released a joint statement about the findings.",
+   "zh": "两家公司就这些发现发布了一份联合声明。",
+   "focus": "link released a"
+  },
+  {
+   "en": "They said the flaws are built into the mathematics of current systems.",
+   "zh": "他们表示，这些缺陷内置于现有系统的数学之中。",
+   "focus": "final s in systems"
+  },
+  {
+   "en": "The weaknesses have always existed and are not an immediate threat to the public.",
+   "zh": "这些弱点一直存在，目前对公众不构成直接威胁。",
+   "focus": "th in threat"
+  },
+  {
+   "en": "They disclosed the weaknesses to the US government right away.",
+   "zh": "他们立即向美国政府披露了这些弱点。",
+   "focus": "final d in disclosed"
+  },
+  {
+   "en": "The companies said they were the frontier SI companies in a December second NSA announcement.",
+   "zh": "两家公司称，他们就是美国国家安全局12月2日公告中提到的前沿SI公司。",
+   "focus": "link second NSA"
+  },
+  {
+   "en": "That announcement recommended speeding up the move to post-quantum cryptography standards.",
+   "zh": "该公告建议加快向抗量子密码学标准过渡。",
+   "focus": "final d in recommended"
+  },
+  {
+   "en": "Post-quantum cryptography is a new kind of encryption designed to resist attacks from future quantum computers.",
+   "zh": "抗量子密码学是一种新型加密技术，旨在抵御未来量子计算机的攻击。",
+   "focus": "link kind of"
+  },
+  {
+   "en": "The findings do not affect NIST's post-quantum standards.",
+   "zh": "这些发现不影响NIST的抗量子标准。",
+   "focus": "final s in standards"
+  },
+  {
+   "en": "The companies are speeding their own migration to post-quantum cryptography from several years out to the first half of twenty twenty-seven.",
+   "zh": "两家公司正在加快自身向抗量子密码学的迁移，从几年后提前到2027年上半年。",
+   "focus": "th in twenty"
+  },
+  {
+   "en": "They will not share their discovery methods and are tightening security around their newest models.",
+   "zh": "他们不会分享发现方法，并正在加强其最新模型的安全防护。",
+   "focus": "final t in not"
+  },
+  {
+   "en": "The NSA pointed out that the US is not the only country with AI research labs.",
+   "zh": "美国国家安全局指出，美国并不是唯一拥有AI研究实验室的国家。",
+   "focus": "link pointed out"
+  }
+ ],
+ "terms": [
+  {
+   "word": "cryptography",
+   "zh": "密码学",
+   "note": "研究如何加密和保护信息的数学技术。"
+  },
+  {
+   "word": "post-quantum cryptography",
+   "zh": "抗量子密码学",
+   "note": "能抵抗未来量子计算机攻击的新一代加密方法。"
+  },
+  {
+   "word": "frontier SI companies",
+   "zh": "前沿SI公司",
+   "note": "指在人工智能安全领域处于最前沿的公司。"
+  },
+  {
+   "word": "NIST",
+   "zh": "美国国家标准与技术研究院",
+   "note": "制定抗量子密码学标准的美国机构。"
+  },
+  {
+   "word": "migration",
+   "zh": "迁移",
+   "note": "指从旧加密系统切换到新加密系统的过程。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 have found",
+   "note": "强调发现的结果对现在有影响，中文常漏掉have，直接说“发现了”。"
+  },
+  {
+   "line": 5,
+   "point": "现在完成时 have always existed",
+   "note": "表示从过去持续到现在的状态，中文用“一直”表达，容易忘记用完成时。"
+  },
+  {
+   "line": 11,
+   "point": "from...to... 结构",
+   "note": "表示时间范围的变化，中文说“从……提前到……”，注意介词搭配。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did OpenAI and Anthropic find?",
+   "options": [
+    "Weaknesses in internet cryptography",
+    "A new quantum computer",
+    "A flaw in NIST standards"
+   ],
+   "answer": 0,
+   "explain": "第一句就点明了发现密码学弱点。"
+  },
+  {
+   "q": "When do the companies now plan to finish their migration?",
+   "options": [
+    "Several years from now",
+    "The first half of 2027",
+    "December 2nd"
+   ],
+   "answer": 1,
+   "explain": "第十一句提到迁移提前到2027年上半年。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "OpenAI and Anthropic say they found weaknesses in the cryptography that protects the internet. Cryptography is the math that keeps online data secret and safe. The two companies released a joint statement about the findings. They said the flaws are built into the mathematics of current systems. The weaknesses have always existed and are not an immediate threat to the public. They disclosed the weaknesses to the US government right away. The companies said they were the frontier SI companies in a December second NSA announcement. That announcement recommended speeding up the move to post-quantum cryptography standards. Post-quantum cryptography is a new kind of encryption designed to resist attacks from future quantum computers. The findings do not affect NIST's post-quantum standards. The companies are speeding their own migration to post-quantum cryptography from several years out to the first half of twenty twenty-seven. They will not share their discovery methods and are tightening security around their newest models. The NSA pointed out that the US is not the only country with AI research labs.",
+ "source": "THE VERGE",
+ "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+ "date": "2026-12-06",
+ "slot": "am"
+}
