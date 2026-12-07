@@ -42,13 +42,14 @@ DEFAULT_VOICE = "en-US-AndrewNeural"
 DEFAULT_RATE = "-18%"         # slower than news pace, lands near 130 wpm
 FALLBACK_SAY_VOICE = "Samantha"
 
-# edge-tts can only return audio-24khz-48kbitrate-mono-mp3 from the free
-# endpoint, and at that rate the sibilants quantise into a hiss that reads as
-# electrical noise on a phone speaker. We cannot ask for a better format, so
-# every clip is rebuilt at 44.1 kHz / 96 kbps: the upsampled stream gives the
-# decoder room to work and stops a second layer of artefacts being added.
-OUT_SR = 44100
-OUT_BITRATE = "96k"
+# edge-tts only returns audio-24khz-48kbitrate-mono-mp3. It used to be rebuilt
+# at 44.1 kHz / 96 kbps to give the decoder room, but that tripled the file for
+# no audible gain on speech — and a 930 KB clip needs 12 KB/s sustained just to
+# play in real time, which a phone on a weak link cannot hold. 24 kHz / 32 kbps
+# is the same 24 kHz the voice was synthesised at, one third of the bytes, and
+# still clearly intelligible. Never resample upward, never encode above source.
+OUT_SR = 24000
+OUT_BITRATE = "32k"
 GAP_MS = 220                  # breath between sentences, in the full audio only
 FADE = 0.01                   # kills the clicks at each clip's first sample
 

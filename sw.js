@@ -1,18 +1,17 @@
 /* Service worker.
    - Shell (html/css/js/data): network-first, so a new build shows up on the
      first open.
-   - Media (audio/icons): while online, EVERY request is forwarded to the
-     network and the browser receives the server's own Response object,
-     untouched. The cache is updated in the background for offline use only.
-     A cached copy is never used to answer a live media request.
-
-   Why this is absolute: iOS Safari's media loader is picky about responses a
-   service worker constructs by hand. It has cut playback short after a few
-   seconds twice. v13 fixed only the ranged branch — the plain GET branch still
-   answered from a Response we built ourselves, which is the same class of
-   risk. v14 removes that last path. Slicing a cached file is an OFFLINE
-   fallback, never the normal path. */
-const V = 'dtb-v15';
+   - Media (audio/icons): **not touched at all while online**. The handler does
+     not call respondWith, so the browser issues its own native media request
+     and the service worker is nowhere in the path. A previous version
+     forwarded media with fetch(request) and re-emitted the server's Response;
+     that still stalls or cuts playback on iOS Safari, because the media loader
+     rejects responses that arrive through a worker at all — not just the ones
+     we build by hand.
+   - The cache exists only for OFFLINE playback. The page asks the worker to
+     fill it in the background (see the message handler), never on the
+     playback path. */
+const V = 'dtb-v16';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './assess.js', './coach.js', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
@@ -149,6 +148,9 @@ self.addEventListener('fetch', e => {
   if (url.origin !== location.origin) return;
 
   if (isMedia(url.pathname)) {
+    // Online: no respondWith, no cache lookup, no Response object built here.
+    // The browser talks to the server directly and the worker is invisible.
+    if (navigator.onLine !== false) return;
     const task = caches.open(V).then(c => media(request, c));
     e.respondWith(task.then(x => x.resp));
     // Keep the worker alive until the offline copy is fully written.
@@ -169,4 +171,27 @@ self.addEventListener('fetch', e => {
       return Response.error();
     }
   })());
+});
+
+/* Offline copies are downloaded HERE, off the playback path, so a live <audio>
+   request never has to wait on (or share a connection with) a prefetch. The
+   page just names the files; the worker owns the cache namespace, so the
+   version in `V` can never drift between the two. */
+async function prefetch(urls) {
+  const cache = await caches.open(V);
+  for (const u of urls) {
+    const key = new Request(new URL(u, self.location).href);
+    if (await cache.match(key, { ignoreVary: true }).catch(() => null)) continue;
+    try {
+      const r = await fetch(key, { cache: 'no-store' });
+      if (r.ok && r.status === 200) await remember(r, key, cache);
+    } catch { /* offline, quota, or aborted */ }
+  }
+}
+
+self.addEventListener('message', e => {
+  const d = e.data || {};
+  if (d.type === 'prefetch-media' && Array.isArray(d.urls)) {
+    e.waitUntil(prefetch(d.urls));
+  }
 });

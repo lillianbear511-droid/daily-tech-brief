@@ -1615,20 +1615,19 @@ async function boot() {
   prefetchAudio(S.day);
 }
 
-/* Warm the cache so the next session works offline. Skipped on cellular. */
+/* Warm the offline copy for the next session. The worker does the downloading:
+   if the page fetched these files itself it would compete with playback for the
+   same connections, which is exactly what makes a clip stall on a weak link. */
 function prefetchAudio(day) {
   const conn = navigator.connection || {};
   if (conn.type === 'cellular' || conn.saveData) return;
   const files = [day.audio, ...day.sentences.map(s => s.audio)];
-  let i = 0;
-  const step = () => {
-    if (i >= files.length) return;
-    // Consume the body. Abandoning a response mid-stream can leave a partial
-    // row in the SW's media cache, which later yields a short Content-Range.
-    fetch(files[i++]).then(r => r.arrayBuffer())
-      .then(() => setTimeout(step, 260)).catch(() => {});
-  };
-  setTimeout(step, 1200);
+  setTimeout(() => {
+    if (!navigator.serviceWorker) return;
+    navigator.serviceWorker.ready
+      .then(reg => reg.active && reg.active.postMessage({ type: 'prefetch-media', urls: files }))
+      .catch(() => {});
+  }, 1500);
 }
 
 function bindBack() {
