@@ -1,0 +1,141 @@
+{
+ "headline": "AI data centers drive up car prices",
+ "lines": [
+  {
+   "en": "New car buyers could pay about three hundred dollars more in 2027.",
+   "zh": "到2027年，新车买家可能要多付大约三百美元。",
+   "focus": "link could pay"
+  },
+  {
+   "en": "The cause is a global chip shortage driven by AI data centers.",
+   "zh": "原因是人工智能数据中心引发的全球芯片短缺。",
+   "focus": "final -s in centers"
+  },
+  {
+   "en": "Big Tech is competing hard for the world's limited chip production capacity.",
+   "zh": "大型科技公司正在激烈争夺全球有限的芯片产能。",
+   "focus": "th in the"
+  },
+  {
+   "en": "Automakers are struggling to secure supplies against tech companies.",
+   "zh": "汽车制造商在与科技公司争夺供应时举步维艰。",
+   "focus": "final -s in automakers"
+  },
+  {
+   "en": "Subaru had to idle its US factory for several days in October and November.",
+   "zh": "斯巴鲁不得不在十月和十一月让其美国工厂停产数日。",
+   "focus": "link its US"
+  },
+  {
+   "en": "Chip suppliers are diverting capacity to Big Tech's needs.",
+   "zh": "芯片供应商正在把产能转向大型科技公司的需求。",
+   "focus": "v in diverting"
+  },
+  {
+   "en": "Data center developers will pay up to ten times the normal market price.",
+   "zh": "数据中心开发商愿意支付高达正常市场价格十倍的价钱。",
+   "focus": "final -s in times"
+  },
+  {
+   "en": "Macronix plans to wind down chips for the gaming industry.",
+   "zh": "旺宏计划逐步停止为游戏行业生产芯片。",
+   "focus": "link wind down"
+  },
+  {
+   "en": "This leaves game companies like Nintendo in the lurch.",
+   "zh": "这让任天堂等游戏公司陷入困境。",
+   "focus": "final -ch in lurch"
+  },
+  {
+   "en": "The auto industry had just recovered from the pandemic chip shortage.",
+   "zh": "汽车行业刚刚从疫情期间的芯片短缺中恢复过来。",
+   "focus": "link had just"
+  },
+  {
+   "en": "Automakers have since stocked up and redesigned systems to avoid scarce chips.",
+   "zh": "此后，汽车制造商开始囤货，并重新设计系统以避开稀缺芯片。",
+   "focus": "final -ed in redesigned"
+  },
+  {
+   "en": "GM and Ford reached direct deals with Micron to boost memory chip output.",
+   "zh": "通用汽车和福特与美光达成直接协议，以提高存储芯片产量。",
+   "focus": "link reached direct"
+  },
+  {
+   "en": "But stockpiling is limited by high costs and rising interest rates.",
+   "zh": "但囤货受到高成本和利率上升的限制。",
+   "focus": "final -s in rates"
+  }
+ ],
+ "terms": [
+  {
+   "word": "semiconductor",
+   "zh": "半导体",
+   "note": "指芯片，是汽车和电子设备里的核心零件。"
+  },
+  {
+   "word": "memory chip",
+   "zh": "存储芯片",
+   "note": "用来保存数据的芯片，AI数据中心需求很大。"
+  },
+  {
+   "word": "production capacity",
+   "zh": "产能",
+   "note": "工厂在一定时间内能生产多少芯片。"
+  },
+  {
+   "word": "stockpiling",
+   "zh": "囤货",
+   "note": "提前大量购买并储存芯片，以防短缺。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "情态动词 could 表可能性",
+   "note": "could 在这里表示“可能”，比 will 更不确定；中文常直接说“会”，容易忽略这种语气差别。"
+  },
+  {
+   "line": 5,
+   "point": "have to 的过去式 had to",
+   "note": "had to 表示过去不得不做某事；中文用“不得不”，但容易漏掉 had 的过去含义。"
+  },
+  {
+   "line": 11,
+   "point": "现在完成时 have stocked up",
+   "note": "强调从过去到现在已经完成的动作，中文常说“已经”，但容易漏掉 have。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How much more will a new car cost on average in 2027?",
+   "options": [
+    "About $300",
+    "About $500",
+    "About $1,000"
+   ],
+   "answer": 0,
+   "explain": "The answer is in the first sentence."
+  },
+  {
+   "q": "Why did Subaru idle its US factory?",
+   "options": [
+    "Because of a labor strike",
+    "Because of chip shortages",
+    "Because of falling demand"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the fifth sentence."
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "New car buyers could pay about three hundred dollars more in 2027. The cause is a global chip shortage driven by AI data centers. Big Tech is competing hard for the world's limited chip production capacity. Automakers are struggling to secure supplies against tech companies. Subaru had to idle its US factory for several days in October and November. Chip suppliers are diverting capacity to Big Tech's needs. Data center developers will pay up to ten times the normal market price. Macronix plans to wind down chips for the gaming industry. This leaves game companies like Nintendo in the lurch. The auto industry had just recovered from the pandemic chip shortage. Automakers have since stocked up and redesigned systems to avoid scarce chips. GM and Ford reached direct deals with Micron to boost memory chip output. But stockpiling is limited by high costs and rising interest rates.",
+ "source": "ARS TECHNICA",
+ "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+ "date": "2026-12-09",
+ "slot": "am"
+}

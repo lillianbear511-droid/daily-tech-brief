@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-08T21:08:56",
+ "updated": "2026-12-09T07:39:24",
  "days": [
+  {
+   "id": "2026-12-09-am",
+   "date": "2026-12-09",
+   "slot": "am",
+   "headline": "AI data centers drive up car prices",
+   "source": "ARS TECHNICA",
+   "duration": 68.3,
+   "sentences": 13
+  },
   {
    "id": "2026-12-08-pm",
    "date": "2026-12-08",
