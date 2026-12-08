@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-08-pm",
+ "date": "2026-12-08",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+ "headline": "Inco AI uses AI agents to speed up AI inference",
+ "audio": "audio/2026-12-08-pm-full.mp3",
+ "duration": 76.9,
+ "wpm": 131.9,
+ "script": "Inco AI has raised forty-five million dollars to speed up AI inference using AI agents. Inference means running an AI model to generate answers. For AI agent workloads, the biggest lever is cutting the computing power each task takes. But optimizing inference is not one-size-fits-all. Efficiency depends on the model's design, the chips it runs on, and available memory. A technique called speculative decoding speeds up the model's own thinking. Models normally generate one token at a time, which is slow and costly. Speculative decoding lets a smaller model guess the next few tokens. The bigger model then verifies those guesses in one go. Inco builds its platform on DFlash, an open-source framework from UC San Diego. Its agents constantly analyze the workload to find where the bottleneck is. For one robotics customer, video processing went from hundreds of hours a week to over a thousand hours a day. Inco charges by the token and claims it serves about four trillion tokens a day.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Inco AI has raised forty-five million dollars to speed up AI inference using AI agents.",
+   "zh": "Inco AI 融资四千五百万美元，用智能体来加速 AI 推理。",
+   "audio": "audio/2026-12-08-pm-s1.mp3",
+   "duration": 7.4,
+   "focus": "raised 的 -ed 结尾要读出来"
+  },
+  {
+   "id": 2,
+   "text": "Inference means running an AI model to generate answers.",
+   "zh": "推理指的是运行 AI 模型来生成回答。",
+   "audio": "audio/2026-12-08-pm-s2.mp3",
+   "duration": 4.2,
+   "focus": ""
+  },
+  {
+   "id": 3,
+   "text": "For AI agent workloads, the biggest lever is cutting the computing power each task takes.",
+   "zh": "对智能体的工作负载来说，最大的杠杆是减少每个任务消耗的算力。",
+   "audio": "audio/2026-12-08-pm-s3.mp3",
+   "duration": 6.6,
+   "focus": "biggest 的 -est 结尾"
+  },
+  {
+   "id": 4,
+   "text": "But optimizing inference is not one-size-fits-all.",
+   "zh": "但优化推理并不是一刀切的。",
+   "audio": "audio/2026-12-08-pm-s4.mp3",
+   "duration": 3.7,
+   "focus": ""
+  },
+  {
+   "id": 5,
+   "text": "Efficiency depends on the model's design, the chips it runs on, and available memory.",
+   "zh": "效率取决于模型的设计、它运行的芯片，以及可用的内存。",
+   "audio": "audio/2026-12-08-pm-s5.mp3",
+   "duration": 6.6,
+   "focus": "depends on 连读"
+  },
+  {
+   "id": 6,
+   "text": "A technique called speculative decoding speeds up the model's own thinking.",
+   "zh": "一种叫推测解码的技术能加快模型自身的“思考”。",
+   "audio": "audio/2026-12-08-pm-s6.mp3",
+   "duration": 5.5,
+   "focus": "called 的 -ed 结尾"
+  },
+  {
+   "id": 7,
+   "text": "Models normally generate one token at a time, which is slow and costly.",
+   "zh": "模型通常一次生成一个词元，这又慢又贵。",
+   "audio": "audio/2026-12-08-pm-s7.mp3",
+   "duration": 5.8,
+   "focus": "one token at a time 连读"
+  },
+  {
+   "id": 8,
+   "text": "Speculative decoding lets a smaller model guess the next few tokens.",
+   "zh": "推测解码让一个更小的模型去猜接下来的几个词元。",
+   "audio": "audio/2026-12-08-pm-s8.mp3",
+   "duration": 4.9,
+   "focus": "lets 的 -ts 结尾"
+  },
+  {
+   "id": 9,
+   "text": "The bigger model then verifies those guesses in one go.",
+   "zh": "然后更大的模型一次性验证这些猜测。",
+   "audio": "audio/2026-12-08-pm-s9.mp3",
+   "duration": 4.1,
+   "focus": "those 的 th 音"
+  },
+  {
+   "id": 10,
+   "text": "Inco builds its platform on DFlash, an open-source framework from UC San Diego.",
+   "zh": "Inco 的平台基于加州大学圣地亚哥分校的开源框架 DFlash。",
+   "audio": "audio/2026-12-08-pm-s10.mp3",
+   "duration": 6.7,
+   "focus": ""
+  },
+  {
+   "id": 11,
+   "text": "Its agents constantly analyze the workload to find where the bottleneck is.",
+   "zh": "它的智能体不断分析工作负载，找出瓶颈在哪里。",
+   "audio": "audio/2026-12-08-pm-s11.mp3",
+   "duration": 5.4,
+   "focus": "where the 连读"
+  },
+  {
+   "id": 12,
+   "text": "For one robotics customer, video processing went from hundreds of hours a week to over a thousand hours a day.",
+   "zh": "对一个机器人客户来说，视频处理量从每周几百小时提升到每天一千多小时。",
+   "audio": "audio/2026-12-08-pm-s12.mp3",
+   "duration": 7.5,
+   "focus": "hundreds of 连读"
+  },
+  {
+   "id": 13,
+   "text": "Inco charges by the token and claims it serves about four trillion tokens a day.",
+   "zh": "Inco 按词元收费，并声称每天处理约四万亿个词元。",
+   "audio": "audio/2026-12-08-pm-s13.mp3",
+   "duration": 5.7,
+   "focus": "serves 的 -s 结尾"
+  }
+ ],
+ "terms": [
+  {
+   "word": "inference",
+   "zh": "推理",
+   "note": "指运行 AI 模型来生成回答的过程。"
+  },
+  {
+   "word": "agent",
+   "zh": "智能体",
+   "note": "指能自主分析任务并采取行动的 AI 程序。"
+  },
+  {
+   "word": "speculative decoding",
+   "zh": "推测解码",
+   "note": "让小模型先猜几个词元，大模型再一次性验证，从而加速生成。"
+  },
+  {
+   "word": "token",
+   "zh": "词元",
+   "note": "模型生成文本的最小单位，可以是一个词或词的一部分。"
+  },
+  {
+   "word": "bottleneck",
+   "zh": "瓶颈",
+   "note": "指拖慢整个系统速度的那个环节。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has raised",
+   "note": "强调融资这件事到现在已完成，中文说“已融资”时容易漏掉 has。"
+  },
+  {
+   "line": 3,
+   "point": "each task takes 定语从句",
+   "note": "省略了关系代词 that，中文习惯把修饰语放前面，这里要听出从句边界。"
+  },
+  {
+   "line": 7,
+   "point": "which 引导非限制性定语从句",
+   "note": "which 指代前面整件事，中文常拆成“这……”另起一句。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does speculative decoding do?",
+   "options": [
+    "It trains a bigger model",
+    "It lets a smaller model guess tokens for the bigger model to verify",
+    "It reduces the number of chips needed"
+   ],
+   "answer": 1,
+   "explain": "答案在第七、八句。"
+  },
+  {
+   "q": "How does Inco charge smaller customers?",
+   "options": [
+    "By the hour",
+    "By the token",
+    "By the number of agents"
+   ],
+   "answer": 1,
+   "explain": "答案在最后一句。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
