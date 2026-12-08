@@ -1,0 +1,141 @@
+{
+ "headline": "Quantum diamond microscope could soon image the brain",
+ "lines": [
+  {
+   "en": "A startup called Lucid Matter is building a brain-imaging tool based on quantum sensing.",
+   "zh": "一家名为Lucid Matter的初创公司正在开发一种基于量子传感的脑成像工具。",
+   "focus": ""
+  },
+  {
+   "en": "It should be faster and more sensitive to the tiny electrical pulses behind human thought.",
+   "zh": "它对支撑人类思维的微小电脉冲应当更快、更灵敏。",
+   "focus": "link tiny electrical, one sound"
+  },
+  {
+   "en": "The company was founded in September to move the quantum diamond microscope out of the lab.",
+   "zh": "公司于九月成立，目的是把量子钻石显微镜带出实验室。",
+   "focus": "final -d in founded"
+  },
+  {
+   "en": "The National Science Foundation awarded it a grant of up to one and a half million dollars.",
+   "zh": "美国国家科学基金会授予它最高一百五十万美元的资助。",
+   "focus": ""
+  },
+  {
+   "en": "The money will fund a roadmap and the team needed to turn science fiction into reality.",
+   "zh": "这笔钱将用于制定路线图，并招募把科幻变成现实所需的团队。",
+   "focus": "link turn science"
+  },
+  {
+   "en": "These sensors detect extremely small changes in magnetic fields.",
+   "zh": "这些传感器能探测磁场中极其微小的变化。",
+   "focus": "final -s in fields"
+  },
+  {
+   "en": "They have already been used to map the structure and function of computer chips.",
+   "zh": "它们已被用来绘制计算机芯片的结构与功能。",
+   "focus": "link been used"
+  },
+  {
+   "en": "The trick with diamonds was first discovered in the late two thousands.",
+   "zh": "用钻石做探测的办法最早发现于两千年代末。",
+   "focus": ""
+  },
+  {
+   "en": "Scientists dope a diamond with nitrogen, leaving gaps in just the right places.",
+   "zh": "科学家在钻石中掺入氮，在恰到好处的位置留下空位。",
+   "focus": "link dope a"
+  },
+  {
+   "en": "The diamond glows under light and microwaves, and dims when a nearby magnetic field strengthens.",
+   "zh": "钻石在光和微波照射下发光，附近磁场增强时则会变暗。",
+   "focus": "final -s in strengthens"
+  },
+  {
+   "en": "Firing neurons make tiny magnetic fields, but the skull weakens them a lot.",
+   "zh": "放电的神经元会产生微小磁场，但颅骨会大幅削弱它们。",
+   "focus": "link make tiny"
+  },
+  {
+   "en": "Brain signals are femto-scale, while chip signals are pico- and nano-scale.",
+   "zh": "大脑信号是飞米量级，而芯片信号是皮米和纳米量级。",
+   "focus": ""
+  },
+  {
+   "en": "Today's methods like fMRI track blood flow, which is reliable but too slow for real time.",
+   "zh": "如今的功能性磁共振等方法追踪血流，可靠但对实时监测来说太慢。",
+   "focus": "final -s in methods"
+  }
+ ],
+ "terms": [
+  {
+   "word": "quantum sensing",
+   "zh": "量子传感",
+   "note": "利用量子层面的物理效应来测量极微弱信号的技术。"
+  },
+  {
+   "word": "magnetic field",
+   "zh": "磁场",
+   "note": "神经元放电时在周围产生的微弱磁力作用范围。"
+  },
+  {
+   "word": "dope",
+   "zh": "掺杂",
+   "note": "往材料里加入少量其他原子，以改变它的性质。"
+  },
+  {
+   "word": "femto-scale",
+   "zh": "飞米量级",
+   "note": "比纳米还小得多的尺度，用来说明脑信号极其微弱。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 4,
+   "point": "被动语态 was awarded",
+   "note": "新闻英语常用被动把受事放句首；中文更习惯说“获得了”，容易漏掉 be 动词。"
+  },
+  {
+   "line": 7,
+   "point": "现在完成时的被动 have been used",
+   "note": "强调到现在为止的成果；中文说“已被用来”，学生常把 have been 写成 is。"
+  },
+  {
+   "line": 10,
+   "point": "分词短语 leaving gaps",
+   "note": "用现在分词补充说明前一句动作的结果，中文要拆成两个小句才自然。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is Lucid Matter's microscope designed to detect?",
+   "options": [
+    "Blood flow in the brain",
+    "Tiny magnetic fields from neurons",
+    "Electrical signals in computer chips only"
+   ],
+   "answer": 1,
+   "explain": "答案在第十一句，说明放电神经元产生微小磁场。"
+  },
+  {
+   "q": "Why is the company starting with a grant instead of venture funding?",
+   "options": [
+    "The technology is already proven",
+    "Investors are not interested in health",
+    "The engineering and materials problems remain hard"
+   ],
+   "answer": 2,
+   "explain": "答案在第十二句之后，公司称这仍是工程和材料科学问题。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "A startup called Lucid Matter is building a brain-imaging tool based on quantum sensing. It should be faster and more sensitive to the tiny electrical pulses behind human thought. The company was founded in September to move the quantum diamond microscope out of the lab. The National Science Foundation awarded it a grant of up to one and a half million dollars. The money will fund a roadmap and the team needed to turn science fiction into reality. These sensors detect extremely small changes in magnetic fields. They have already been used to map the structure and function of computer chips. The trick with diamonds was first discovered in the late two thousands. Scientists dope a diamond with nitrogen, leaving gaps in just the right places. The diamond glows under light and microwaves, and dims when a nearby magnetic field strengthens. Firing neurons make tiny magnetic fields, but the skull weakens them a lot. Brain signals are femto-scale, while chip signals are pico- and nano-scale. Today's methods like fMRI track blood flow, which is reliable but too slow for real time.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+ "date": "2026-12-08",
+ "slot": "am"
+}
