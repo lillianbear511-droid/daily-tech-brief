@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-09T07:39:24",
+ "updated": "2026-12-09T20:04:00",
  "days": [
+  {
+   "id": "2026-12-09-pm",
+   "date": "2026-12-09",
+   "slot": "pm",
+   "headline": "Reflection Robotics unveils RM-1 robot model",
+   "source": "TECHCRUNCH",
+   "duration": 76.2,
+   "sentences": 13
+  },
   {
    "id": "2026-12-09-am",
    "date": "2026-12-09",

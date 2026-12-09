@@ -1,0 +1,141 @@
+{
+ "headline": "Reflection Robotics unveils RM-1 robot model",
+ "lines": [
+  {
+   "en": "Reflection Robotics has revealed its first foundation model, called RM-1.",
+   "zh": "Reflection Robotics 发布了它的首个基础模型，名为 RM-1。",
+   "focus": "final -d in revealed"
+  },
+  {
+   "en": "The company says it can work with millions of factory robot arms already in use.",
+   "zh": "该公司表示，它可以与已经在使用的数百万台工厂机械臂配合工作。",
+   "focus": "link work with"
+  },
+  {
+   "en": "A foundation model is a large model trained on broad data that can be adapted to many tasks.",
+   "zh": "基础模型是在大量数据上训练、可适配多种任务的大型模型。",
+   "focus": "th in foundation"
+  },
+  {
+   "en": "The startup raised twelve million dollars in seed funding in July.",
+   "zh": "这家初创公司在七月完成了1200万美元的种子轮融资。",
+   "focus": "final -d in raised"
+  },
+  {
+   "en": "Cota Capital and Fusion Fund co-led the round.",
+   "zh": "Cota Capital 和 Fusion Fund 共同领投了这轮融资。",
+   "focus": "final -d in led"
+  },
+  {
+   "en": "The model is transformer-based, a design that learns patterns from sequences of data.",
+   "zh": "该模型基于Transformer架构，这是一种从数据序列中学习模式的设计。",
+   "focus": "final -s in patterns"
+  },
+  {
+   "en": "Reflection says it can learn tasks like sorting and fastening after a short demonstration.",
+   "zh": "Reflection 表示，它能在简短演示后学会分拣和紧固等任务。",
+   "focus": "final -s in tasks"
+  },
+  {
+   "en": "Videos show several robot arms placing circuit boards into heat sink casings and screwing them in.",
+   "zh": "视频显示，多台机械臂把电路板放入散热器外壳并拧紧螺丝。",
+   "focus": "link placing into"
+  },
+  {
+   "en": "The company trained RM-1 on tens of thousands of hours of video.",
+   "zh": "该公司用数万小时的视频训练了 RM-1。",
+   "focus": "th in thousands"
+  },
+  {
+   "en": "Mousavian says better training methods get more learning out of limited data.",
+   "zh": "Mousavian 说，更好的训练方法能从有限数据中获得更多学习效果。",
+   "focus": "final -s in methods"
+  },
+  {
+   "en": "He also doubts relying on simulation, a common approach for robotics startups.",
+   "zh": "他也对依赖仿真持怀疑态度，而这是机器人初创公司常用的一种方法。",
+   "focus": "final -g in relying"
+  },
+  {
+   "en": "A special camera system on the arms helps the model reach sub-millimeter precision.",
+   "zh": "机械臂上的特殊摄像系统帮助模型达到亚毫米级精度。",
+   "focus": "final -r in millimeter"
+  },
+  {
+   "en": "Reflection is now working with several large manufacturers.",
+   "zh": "Reflection 目前正与几家大型制造商合作。",
+   "focus": "link working with"
+  }
+ ],
+ "terms": [
+  {
+   "word": "foundation model",
+   "zh": "基础模型",
+   "note": "在大规模数据上预训练、可迁移到多种任务的大模型。"
+  },
+  {
+   "word": "transformer-based",
+   "zh": "基于Transformer架构的",
+   "note": "指采用Transformer这种注意力机制网络结构来学习数据规律。"
+  },
+  {
+   "word": "simulation",
+   "zh": "仿真",
+   "note": "在计算机里模拟真实物理环境来训练机器人，而不是用真实数据。"
+  },
+  {
+   "word": "sub-millimeter precision",
+   "zh": "亚毫米级精度",
+   "note": "误差小于一毫米的操作精度。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "被动语态 already in use",
+   "note": "in use 是固定短语表示“在使用中”，中文习惯说“已经在用”，容易漏掉被动含义。"
+  },
+  {
+   "line": 7,
+   "point": "介词 after + 名词短语",
+   "note": "after a short demonstration 表示“在简短演示之后”，中文常直接说“演示后”，容易漏掉 after。"
+  },
+  {
+   "line": 11,
+   "point": "动名词 relying on 作宾语",
+   "note": "doubt 后接动名词表示怀疑做某事，中文习惯接从句，容易误用 to rely。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is RM-1 designed to work with?",
+   "options": [
+    "Millions of existing factory robot arms",
+    "Home appliances",
+    "Self-driving cars"
+   ],
+   "answer": 0,
+   "explain": "答案在第二句，提到可与数百万台现有工厂机械臂配合。"
+  },
+  {
+   "q": "How much video was RM-1 trained on?",
+   "options": [
+    "A few hundred hours",
+    "Tens of thousands of hours",
+    "One million hours"
+   ],
+   "answer": 1,
+   "explain": "答案在第九句，提到用数万小时视频训练。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Reflection Robotics has revealed its first foundation model, called RM-1. The company says it can work with millions of factory robot arms already in use. A foundation model is a large model trained on broad data that can be adapted to many tasks. The startup raised twelve million dollars in seed funding in July. Cota Capital and Fusion Fund co-led the round. The model is transformer-based, a design that learns patterns from sequences of data. Reflection says it can learn tasks like sorting and fastening after a short demonstration. Videos show several robot arms placing circuit boards into heat sink casings and screwing them in. The company trained RM-1 on tens of thousands of hours of video. Mousavian says better training methods get more learning out of limited data. He also doubts relying on simulation, a common approach for robotics startups. A special camera system on the arms helps the model reach sub-millimeter precision. Reflection is now working with several large manufacturers.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+ "date": "2026-12-09",
+ "slot": "pm"
+}
