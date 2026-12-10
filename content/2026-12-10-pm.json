@@ -1,0 +1,141 @@
+{
+ "headline": "Hubber raises $20M for EV charging sites",
+ "lines": [
+  {
+   "en": "Hubber has raised twenty million dollars to build charging sites for electric vehicles.",
+   "zh": "Hubber已融资两千万美元，用于建设电动汽车充电站。",
+   "focus": "raised ends in a /d/ sound, not /ɪd/"
+  },
+  {
+   "en": "The London startup was founded by three veterans of Tesla's Supercharger network.",
+   "zh": "这家伦敦初创公司由三位特斯拉超级充电网络的老将创立。",
+   "focus": "veterans: say the v with your top teeth on your lip"
+  },
+  {
+   "en": "They learned that powered land in dense cities is hard to find.",
+   "zh": "他们认识到，在人口密集的城市里，带电网接入的土地很难找。",
+   "focus": "powered ends in a /d/ sound"
+  },
+  {
+   "en": "Commercial vehicles also lacked high-powered charging infrastructure.",
+   "zh": "商用车辆也缺乏大功率充电基础设施。",
+   "focus": "lacked ends in a /t/ sound"
+  },
+  {
+   "en": "Hubber buys grid-connected plots and turns them into members-only charging depots.",
+   "zh": "Hubber购买接入电网的地块，并将其改造成仅限会员使用的充电站。",
+   "focus": "turns them: link the /m/ to the /ð/"
+  },
+  {
+   "en": "These depots serve professional drivers and fleets.",
+   "zh": "这些充电站为职业司机和车队服务。",
+   "focus": "fleets ends in a /ts/ sound"
+  },
+  {
+   "en": "Its first customer is Uber, and the company has not named others.",
+   "zh": "它的第一个客户是优步，公司尚未公布其他客户。",
+   "focus": "has not: link the /z/ to the /n/"
+  },
+  {
+   "en": "Each PowerHub offers ultra-rapid bays delivering up to six hundred kilowatts.",
+   "zh": "每个PowerHub提供超快速充电位，功率最高可达六百千瓦。",
+   "focus": "offers ends in a /z/ sound"
+  },
+  {
+   "en": "The first site opens in Southwark, London, in early twenty twenty-seven.",
+   "zh": "首个站点将于2027年初在伦敦萨瑟克区开业。",
+   "focus": "opens ends in a /z/ sound"
+  },
+  {
+   "en": "Hubber plans thirty London sites by the end of twenty twenty-eight, plus twenty in other European cities.",
+   "zh": "Hubber计划到2028年底在伦敦建成三十个站点，并在其他欧洲城市再建二十个。",
+   "focus": "plans ends in a /z/ sound"
+  },
+  {
+   "en": "The startup has secured over fifty megawatts of grid capacity in London.",
+   "zh": "这家初创公司已在伦敦获得超过五十兆瓦的电网容量。",
+   "focus": "secured ends in a /d/ sound"
+  },
+  {
+   "en": "It also has a pipeline of more than one hundred fifty megawatts.",
+   "zh": "它还拥有超过一百五十兆瓦的项目储备。",
+   "focus": "than one: link the /n/ to the /w/"
+  }
+ ],
+ "terms": [
+  {
+   "word": "grid-connected",
+   "zh": "接入电网的",
+   "note": "指地块已连上城市电网，可以直接取电。"
+  },
+  {
+   "word": "megawatt",
+   "zh": "兆瓦",
+   "note": "功率单位，一兆瓦等于一千千瓦，用来衡量供电能力。"
+  },
+  {
+   "word": "depot",
+   "zh": "充电站",
+   "note": "这里指为职业司机和车队集中充电的站点。"
+  },
+  {
+   "word": "fleet",
+   "zh": "车队",
+   "note": "指公司统一管理的一批商用车辆。"
+  },
+  {
+   "word": "pipeline",
+   "zh": "项目储备",
+   "note": "指已规划但尚未建成的项目总量。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "被动语态 was founded by",
+   "note": "强调公司由谁创立，中文常说“由……创立”，但容易漏掉 was。"
+  },
+  {
+   "line": 5,
+   "point": "turn them into",
+   "note": "turn A into B 表示把A变成B，介词 into 不能换成 to。"
+  },
+  {
+   "line": 11,
+   "point": "现在完成时 has secured",
+   "note": "表示已经完成的成果，中文用“已”表达，但容易漏掉 has。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How much money did Hubber raise?",
+   "options": [
+    "Ten million dollars",
+    "Twenty million dollars",
+    "Sixty million pounds"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the first sentence."
+  },
+  {
+   "q": "How many London sites does Hubber plan by the end of 2028?",
+   "options": [
+    "Twenty",
+    "Thirty",
+    "Fifty"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the tenth sentence."
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Hubber has raised twenty million dollars to build charging sites for electric vehicles. The London startup was founded by three veterans of Tesla's Supercharger network. They learned that powered land in dense cities is hard to find. Commercial vehicles also lacked high-powered charging infrastructure. Hubber buys grid-connected plots and turns them into members-only charging depots. These depots serve professional drivers and fleets. Its first customer is Uber, and the company has not named others. Each PowerHub offers ultra-rapid bays delivering up to six hundred kilowatts. The first site opens in Southwark, London, in early twenty twenty-seven. Hubber plans thirty London sites by the end of twenty twenty-eight, plus twenty in other European cities. The startup has secured over fifty megawatts of grid capacity in London. It also has a pipeline of more than one hundred fifty megawatts.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+ "date": "2026-12-10",
+ "slot": "pm"
+}
