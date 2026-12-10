@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-09T20:04:00",
+ "updated": "2026-12-10T11:34:17",
  "days": [
+  {
+   "id": "2026-12-10-am",
+   "date": "2026-12-10",
+   "slot": "am",
+   "headline": "World Mechanics raises $30 million to study robot AI",
+   "source": "TECHCRUNCH",
+   "duration": 78.1,
+   "sentences": 13
+  },
   {
    "id": "2026-12-09-pm",
    "date": "2026-12-09",

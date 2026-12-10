@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-10-am",
+ "date": "2026-12-10",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+ "headline": "World Mechanics raises $30 million to study robot AI",
+ "audio": "audio/2026-12-10-am-full.mp3",
+ "duration": 78.1,
+ "wpm": 127.5,
+ "script": "World Mechanics launched with thirty million dollars to look inside the AI that controls robots. Understanding what happens inside a deep learning model is still hard. It gets harder when the model's basic building blocks are not text. Engineers are putting generative AI in control of robots, and they face new problems. They must verify that these machines will behave as intended. Old deterministic algorithms gave clear answers, but end-to-end neural networks do not. World Mechanics is a new research-focused AI company that wants to solve this problem. Its specialty is interpretability, research that explains what a model is thinking. Most interpretability work has focused on large language models, not on physical AI. Physical AI models also use video, laser sensor readings, and touch data. Joseph's team analyzes the structure of the neural network instead. In one model, they found that direction is stored as a sixty-dimensional hypersphere. The company raised a thirty million dollar pre-seed round led by a16z.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "World Mechanics launched with thirty million dollars to look inside the AI that controls robots.",
+   "zh": "World Mechanics 带着三千万美元启动，目标是看清控制机器人的 AI 内部到底在做什么。",
+   "audio": "audio/2026-12-10-am-s1.mp3",
+   "duration": 6.9,
+   "focus": "th in thirty and inside"
+  },
+  {
+   "id": 2,
+   "text": "Understanding what happens inside a deep learning model is still hard.",
+   "zh": "要理解深度学习模型内部发生了什么，至今仍然很难。",
+   "audio": "audio/2026-12-10-am-s2.mp3",
+   "duration": 4.8,
+   "focus": "final -g in learning and understanding"
+  },
+  {
+   "id": 3,
+   "text": "It gets harder when the model's basic building blocks are not text.",
+   "zh": "当模型的基本构成单位不是文字时，这件事就更难了。",
+   "audio": "audio/2026-12-10-am-s3.mp3",
+   "duration": 4.8,
+   "focus": "link gets harder"
+  },
+  {
+   "id": 4,
+   "text": "Engineers are putting generative AI in control of robots, and they face new problems.",
+   "zh": "工程师正让生成式 AI 去控制机器人，也因此遇到新的问题。",
+   "audio": "audio/2026-12-10-am-s4.mp3",
+   "duration": 6.1,
+   "focus": "final -s in robots and problems"
+  },
+  {
+   "id": 5,
+   "text": "They must verify that these machines will behave as intended.",
+   "zh": "他们必须验证这些机器会按预期行动。",
+   "audio": "audio/2026-12-10-am-s5.mp3",
+   "duration": 4.2,
+   "focus": "v in verify and behave"
+  },
+  {
+   "id": 6,
+   "text": "Old deterministic algorithms gave clear answers, but end-to-end neural networks do not.",
+   "zh": "旧的确定性算法能给出明确答案，而端到端神经网络做不到。",
+   "audio": "audio/2026-12-10-am-s6.mp3",
+   "duration": 6.5,
+   "focus": "final -s in algorithms and networks"
+  },
+  {
+   "id": 7,
+   "text": "World Mechanics is a new research-focused AI company that wants to solve this problem.",
+   "zh": "World Mechanics 是一家新的、以研究为核心的 AI 公司，想要解决这个问题。",
+   "audio": "audio/2026-12-10-am-s7.mp3",
+   "duration": 6.2,
+   "focus": "link that wants"
+  },
+  {
+   "id": 8,
+   "text": "Its specialty is interpretability, research that explains what a model is thinking.",
+   "zh": "它的专长是可解释性，也就是解释模型在想什么的研究。",
+   "audio": "audio/2026-12-10-am-s8.mp3",
+   "duration": 6.3,
+   "focus": "th in thinking"
+  },
+  {
+   "id": 9,
+   "text": "Most interpretability work has focused on large language models, not on physical AI.",
+   "zh": "大多数可解释性研究都集中在大语言模型上，而不是物理 AI。",
+   "audio": "audio/2026-12-10-am-s9.mp3",
+   "duration": 6.5,
+   "focus": "final -d in focused"
+  },
+  {
+   "id": 10,
+   "text": "Physical AI models also use video, laser sensor readings, and touch data.",
+   "zh": "物理 AI 模型还会用到视频、激光传感器读数和触觉数据。",
+   "audio": "audio/2026-12-10-am-s10.mp3",
+   "duration": 6.4,
+   "focus": "final -s in readings"
+  },
+  {
+   "id": 11,
+   "text": "Joseph's team analyzes the structure of the neural network instead.",
+   "zh": "约瑟夫的团队则改为分析神经网络的结构。",
+   "audio": "audio/2026-12-10-am-s11.mp3",
+   "duration": 5.0,
+   "focus": "final -s in Joseph's"
+  },
+  {
+   "id": 12,
+   "text": "In one model, they found that direction is stored as a sixty-dimensional hypersphere.",
+   "zh": "在一个模型中，他们发现方向被表示为一个六十维的超球面。",
+   "audio": "audio/2026-12-10-am-s12.mp3",
+   "duration": 5.8,
+   "focus": "th in they and that"
+  },
+  {
+   "id": 13,
+   "text": "The company raised a thirty million dollar pre-seed round led by a16z.",
+   "zh": "该公司完成了一轮由 a16z 领投的三千万美元 pre-seed 融资。",
+   "audio": "audio/2026-12-10-am-s13.mp3",
+   "duration": 6.1,
+   "focus": "final -d in raised and led"
+  }
+ ],
+ "terms": [
+  {
+   "word": "interpretability",
+   "zh": "可解释性",
+   "note": "指研究模型内部如何得出结果，而不只看输入和输出。"
+  },
+  {
+   "word": "neural network",
+   "zh": "神经网络",
+   "note": "模型内部由大量小计算单元连接成的结构。"
+  },
+  {
+   "word": "hypersphere",
+   "zh": "超球面",
+   "note": "三维球面在高维空间里的推广，这里指六十维的方向表示。"
+  },
+  {
+   "word": "pre-seed",
+   "zh": "种子前轮",
+   "note": "公司刚成立、产品还没成形时的第一轮融资。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "不定式表目的 to look inside",
+   "note": "to do 说明启动的目的，中文常说“为了”，容易漏掉 to。"
+  },
+  {
+   "line": 3,
+   "point": "when 引导时间状语从句",
+   "note": "when 从句放句首时主句用一般现在时，中文语序不同，容易把主句也写成将来时。"
+  },
+  {
+   "line": 9,
+   "point": "现在完成时 has focused",
+   "note": "强调到目前为止的研究重点，中文容易只说“集中”而漏掉 has。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does World Mechanics want to do?",
+   "options": [
+    "Build robots for surgery",
+    "Understand what is inside robot AI models",
+    "Sell laser sensors"
+   ],
+   "answer": 1,
+   "explain": "第一句和第七句说明公司要看清控制机器人的 AI 内部。"
+  },
+  {
+   "q": "What did Joseph's team find in one model?",
+   "options": [
+    "Direction is stored as a sixty-dimensional hypersphere",
+    "The model only uses text",
+    "The model has no neural network"
+   ],
+   "answer": 0,
+   "explain": "第十二句给出这个发现。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
