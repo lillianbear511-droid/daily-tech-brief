@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T13:59:17",
+ "updated": "2026-12-11T20:09:41",
  "days": [
+  {
+   "id": "2026-12-11-pm",
+   "date": "2026-12-11",
+   "slot": "pm",
+   "headline": "Instinct launches its own app as WhatsApp removes its AI agent",
+   "source": "TECHCRUNCH",
+   "duration": 77.8,
+   "sentences": 12
+  },
   {
    "id": "2026-12-11-am",
    "date": "2026-12-11",

@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-11-pm",
+ "date": "2026-12-11",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+ "headline": "Instinct launches its own app as WhatsApp removes its AI agent",
+ "audio": "audio/2026-12-11-pm-full.mp3",
+ "duration": 77.8,
+ "wpm": 123.4,
+ "script": "Instinct's personal AI agent will be removed from WhatsApp on December 14. The AI startup's CEO, Noah Shinn, said users will still have other ways to reach the agent. The company launched on RCS in the United States this week. RCS is an upgraded form of text messaging. Instinct has also released an Android app and offers early access to a test version for iPhone. The agent is already available on other messaging platforms, such as Telegram and Signal. Meta is restricting how personal assistants can use WhatsApp starting December 14. Instinct will stay available on WhatsApp in Europe, Brazil, and Turkey, where regulators acted. Another AI agent company, Twin, was also told to remove its agent from the chat platform. Meta wants to expand its own agent, Muse, which has over 35 million downloads. The U.K. competition watchdog opened an investigation into Meta's blocking of other agents. Shinn said Instinct could take a 20 to 30 percent cut of purchases and other transactions.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Instinct's personal AI agent will be removed from WhatsApp on December 14.",
+   "zh": "Instinct的个人智能体将于12月14日从WhatsApp下架。",
+   "audio": "audio/2026-12-11-pm-s1.mp3",
+   "duration": 6.1,
+   "focus": "final -ed in removed"
+  },
+  {
+   "id": 2,
+   "text": "The AI startup's CEO, Noah Shinn, said users will still have other ways to reach the agent.",
+   "zh": "这家AI初创公司的首席执行官诺亚·希恩表示，用户仍有其他途径使用该智能体。",
+   "audio": "audio/2026-12-11-pm-s2.mp3",
+   "duration": 7.1,
+   "focus": "th in Noah"
+  },
+  {
+   "id": 3,
+   "text": "The company launched on RCS in the United States this week.",
+   "zh": "该公司本周在美国上线了RCS服务。",
+   "audio": "audio/2026-12-11-pm-s3.mp3",
+   "duration": 4.5,
+   "focus": "linked launched on"
+  },
+  {
+   "id": 4,
+   "text": "RCS is an upgraded form of text messaging.",
+   "zh": "RCS是一种升级版的短信服务。",
+   "audio": "audio/2026-12-11-pm-s4.mp3",
+   "duration": 3.9,
+   "focus": "final -ed in upgraded"
+  },
+  {
+   "id": 5,
+   "text": "Instinct has also released an Android app and offers early access to a test version for iPhone.",
+   "zh": "Instinct还发布了安卓应用，并提供iPhone测试版的抢先体验。",
+   "audio": "audio/2026-12-11-pm-s5.mp3",
+   "duration": 6.9,
+   "focus": "final -ed in released"
+  },
+  {
+   "id": 6,
+   "text": "The agent is already available on other messaging platforms, such as Telegram and Signal.",
+   "zh": "该智能体已在Telegram和Signal等其他通讯平台上可用。",
+   "audio": "audio/2026-12-11-pm-s6.mp3",
+   "duration": 6.5,
+   "focus": "v in available"
+  },
+  {
+   "id": 7,
+   "text": "Meta is restricting how personal assistants can use WhatsApp starting December 14.",
+   "zh": "从12月14日起，Meta将限制个人助手使用WhatsApp的方式。",
+   "audio": "audio/2026-12-11-pm-s7.mp3",
+   "duration": 6.3,
+   "focus": "final -ing in restricting"
+  },
+  {
+   "id": 8,
+   "text": "Instinct will stay available on WhatsApp in Europe, Brazil, and Turkey, where regulators acted.",
+   "zh": "在欧洲、巴西和土耳其，由于监管机构采取了行动，Instinct仍可在WhatsApp上使用。",
+   "audio": "audio/2026-12-11-pm-s8.mp3",
+   "duration": 7.5,
+   "focus": "final -ed in acted"
+  },
+  {
+   "id": 9,
+   "text": "Another AI agent company, Twin, was also told to remove its agent from the chat platform.",
+   "zh": "另一家AI智能体公司Twin也被要求将其智能体从该聊天平台下架。",
+   "audio": "audio/2026-12-11-pm-s9.mp3",
+   "duration": 6.9,
+   "focus": "final -d in told"
+  },
+  {
+   "id": 10,
+   "text": "Meta wants to expand its own agent, Muse, which has over 35 million downloads.",
+   "zh": "Meta希望扩展自己的智能体Muse，其下载量已超过3500万次。",
+   "audio": "audio/2026-12-11-pm-s10.mp3",
+   "duration": 6.7,
+   "focus": "final -s in downloads"
+  },
+  {
+   "id": 11,
+   "text": "The U.K. competition watchdog opened an investigation into Meta's blocking of other agents.",
+   "zh": "英国竞争监管机构已对Meta封禁其他智能体的行为展开调查。",
+   "audio": "audio/2026-12-11-pm-s11.mp3",
+   "duration": 6.6,
+   "focus": "th in other"
+  },
+  {
+   "id": 12,
+   "text": "Shinn said Instinct could take a 20 to 30 percent cut of purchases and other transactions.",
+   "zh": "希恩表示，Instinct可以从购物和其他交易中抽取20%到30%的分成。",
+   "audio": "audio/2026-12-11-pm-s12.mp3",
+   "duration": 6.4,
+   "focus": "final -s in purchases"
+  }
+ ],
+ "terms": [
+  {
+   "word": "AI agent",
+   "zh": "智能体",
+   "note": "能替用户自主完成任务的AI程序，而不只是聊天。"
+  },
+  {
+   "word": "RCS",
+   "zh": "富通信服务",
+   "note": "一种升级版短信，支持更丰富的内容和功能。"
+  },
+  {
+   "word": "API key",
+   "zh": "API密钥",
+   "note": "一串用于验证身份、让程序接入服务的代码。"
+  },
+  {
+   "word": "competition watchdog",
+   "zh": "竞争监管机构",
+   "note": "负责监督市场公平竞争、防止垄断的政府部门。"
+  },
+  {
+   "word": "daily active users",
+   "zh": "日活跃用户",
+   "note": "每天至少使用一次产品的人数。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "宾语从句 said users will still have",
+   "note": "said后接完整从句，中文常省略主语，这里必须补出users。"
+  },
+  {
+   "line": 7,
+   "point": "how引导的宾语从句",
+   "note": "how personal assistants can use WhatsApp作restricting的宾语，注意语序不倒装。"
+  },
+  {
+   "line": 8,
+   "point": "where引导的非限制性定语从句",
+   "note": "where指代前面的地点，中文习惯拆成独立句子，容易漏掉关系词。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "When will Instinct's agent be removed from WhatsApp?",
+   "options": [
+    "December 10",
+    "December 14",
+    "This week"
+   ],
+   "answer": 1,
+   "explain": "第一句直接给出12月14日这个日期。"
+  },
+  {
+   "q": "Where will Instinct remain available on WhatsApp?",
+   "options": [
+    "The United States",
+    "Europe, Brazil, and Turkey",
+    "Australia and South Korea"
+   ],
+   "answer": 1,
+   "explain": "第八句说明在这些监管机构采取行动的地区仍可使用。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
