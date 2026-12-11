@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T00:49:30",
+ "updated": "2026-12-11T13:59:17",
  "days": [
+  {
+   "id": "2026-12-11-am",
+   "date": "2026-12-11",
+   "slot": "am",
+   "headline": "Nvidia to keep ownership of AI cloud systems to curb chip smuggling",
+   "source": "THE VERGE",
+   "duration": 76.8,
+   "sentences": 12
+  },
   {
    "id": "2026-12-10-pm",
    "date": "2026-12-10",

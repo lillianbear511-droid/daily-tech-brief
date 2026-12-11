@@ -1,0 +1,136 @@
+{
+ "headline": "Nvidia to keep ownership of AI cloud systems to curb chip smuggling",
+ "lines": [
+  {
+   "en": "Nvidia will keep ownership of the computer systems it supplies to regional cloud providers.",
+   "zh": "英伟达将保留其向区域云服务商提供的计算机系统的所有权。",
+   "focus": "keep ownership — link the two words"
+  },
+  {
+   "en": "CEO Jensen Huang announced the new compliance policy to address concerns about chip smuggling.",
+   "zh": "首席执行官黄仁勋宣布了这项新的合规政策，以回应外界对芯片走私的担忧。",
+   "focus": "address — final s sound"
+  },
+  {
+   "en": "He described the plan in remarks prepared for a closed-door hearing before the US House Intelligence Committee.",
+   "zh": "他是在为美国众议院情报委员会闭门听证会准备的发言中介绍这一计划的。",
+   "focus": "closed-door — final d"
+  },
+  {
+   "en": "Under the framework, a cloud provider cannot resell systems it does not own.",
+   "zh": "根据这一框架，云服务商不能转售它并不拥有的系统。",
+   "focus": "cannot — final t"
+  },
+  {
+   "en": "Huang said this model would have addressed the diversion concerns raised about Megaspeed.",
+   "zh": "黄仁勋表示，这一模式本可以解决针对Megaspeed提出的转移担忧。",
+   "focus": "would have — link the two words"
+  },
+  {
+   "en": "The framework will give Nvidia visibility into where every system is and who is using it.",
+   "zh": "该框架将使英伟达能够看清每套系统的位置以及使用者是谁。",
+   "focus": "visibility — final y"
+  },
+  {
+   "en": "It will also include physical inspections of the equipment.",
+   "zh": "它还将包括对设备的实地检查。",
+   "focus": "inspections — final s"
+  },
+  {
+   "en": "Federal prosecutors recently tied Megaspeed to an alleged scheme to funnel Nvidia AI chips to China.",
+   "zh": "联邦检察官最近将Megaspeed与一项涉嫌将英伟达人工智能芯片输送至中国的计划联系起来。",
+   "focus": "alleged — final d"
+  },
+  {
+   "en": "Huang said recent reporting appears to confirm that Nvidia chips have been diverted to China.",
+   "zh": "黄仁勋说，最近的报道似乎证实英伟达芯片已被转移至中国。",
+   "focus": "have been — link the two words"
+  },
+  {
+   "en": "He said the chip supply chain is vast and complex, which explains how diversion happens.",
+   "zh": "他说芯片供应链庞大而复杂，这解释了转移是如何发生的。",
+   "focus": "vast — final t"
+  },
+  {
+   "en": "But he added that complexity does not excuse it.",
+   "zh": "但他补充说，复杂性并不能成为借口。",
+   "focus": "added — final d"
+  },
+  {
+   "en": "He warned that diversion jeopardizes national security and puts advanced technology in the wrong hands.",
+   "zh": "他警告说，转移会危害国家安全，并把先进技术交到错误的人手中。",
+   "focus": "hands — final d"
+  }
+ ],
+ "terms": [
+  {
+   "word": "compliance policy",
+   "zh": "合规政策",
+   "note": "指企业为遵守法律和监管要求而制定的内部规则。"
+  },
+  {
+   "word": "chip smuggling",
+   "zh": "芯片走私",
+   "note": "指违反出口管制，把芯片偷偷运往受限地区。"
+  },
+  {
+   "word": "cloud provider",
+   "zh": "云服务商",
+   "note": "指对外出租算力和数据中心资源的企业。"
+  },
+  {
+   "word": "diversion",
+   "zh": "转移",
+   "note": "指产品偏离原定去向，被转卖或转运到别处。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "省略关系代词的限制性定语从句 it supplies",
+   "note": "修饰 systems 的从句省略了 that，中文习惯把定语放在名词前，容易读漏这层修饰。"
+  },
+  {
+   "line": 5,
+   "point": "虚拟语气 would have addressed",
+   "note": "表示与过去事实相反的假设，中文没有这种动词变化，容易误读成已经发生。"
+  },
+  {
+   "line": 9,
+   "point": "现在完成时的被动 have been diverted",
+   "note": "强调芯片已被转移这一结果，中文常说“已被”而容易漏掉 have been 的结构。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What will Nvidia do under the new policy?",
+   "options": [
+    "Sell its cloud systems to China",
+    "Keep ownership of systems it supplies to cloud providers",
+    "Stop making AI chips"
+   ],
+   "answer": 1,
+   "explain": "答案在第一条，讲英伟达保留所供系统的所有权。"
+  },
+  {
+   "q": "What did federal prosecutors link Megaspeed to?",
+   "options": [
+    "A plan to funnel Nvidia chips to China",
+    "A new cloud data center",
+    "A congressional hearing"
+   ],
+   "answer": 0,
+   "explain": "答案在第八条，讲检察官把Megaspeed与输送芯片的计划联系起来。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Nvidia will keep ownership of the computer systems it supplies to regional cloud providers. CEO Jensen Huang announced the new compliance policy to address concerns about chip smuggling. He described the plan in remarks prepared for a closed-door hearing before the US House Intelligence Committee. Under the framework, a cloud provider cannot resell systems it does not own. Huang said this model would have addressed the diversion concerns raised about Megaspeed. The framework will give Nvidia visibility into where every system is and who is using it. It will also include physical inspections of the equipment. Federal prosecutors recently tied Megaspeed to an alleged scheme to funnel Nvidia AI chips to China. Huang said recent reporting appears to confirm that Nvidia chips have been diverted to China. He said the chip supply chain is vast and complex, which explains how diversion happens. But he added that complexity does not excuse it. He warned that diversion jeopardizes national security and puts advanced technology in the wrong hands.",
+ "source": "THE VERGE",
+ "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+ "date": "2026-12-11",
+ "slot": "am"
+}
