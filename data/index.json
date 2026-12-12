@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-12T13:58:28",
+ "updated": "2026-12-12T20:23:21",
  "days": [
+  {
+   "id": "2026-12-12-pm",
+   "date": "2026-12-12",
+   "slot": "pm",
+   "headline": "Zoox co-founder launches shape-shifting delivery robot",
+   "source": "TECHCRUNCH",
+   "duration": 77.8,
+   "sentences": 13
+  },
   {
    "id": "2026-12-12-am",
    "date": "2026-12-12",

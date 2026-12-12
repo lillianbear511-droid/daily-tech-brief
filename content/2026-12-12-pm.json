@@ -1,0 +1,146 @@
+{
+ "headline": "Zoox co-founder launches shape-shifting delivery robot",
+ "lines": [
+  {
+   "en": "A startup founded by Zoox co-founder Tim Kentley-Klay has unveiled a delivery robot called Roobot.",
+   "zh": "由Zoox联合创始人蒂姆·肯特利-克莱创办的一家初创公司发布了一款名为Roobot的配送机器人。",
+   "focus": "linked: founded by"
+  },
+  {
+   "en": "Hyprlabs spent four years developing the robot, which carries food from restaurants to homes and offices.",
+   "zh": "Hyprlabs花了四年时间研发这款机器人，它能把食物从餐厅送到住宅和办公室。",
+   "focus": "final -s in restaurants"
+  },
+  {
+   "en": "The robot has oversized, sometimes brightly colored tires and looks a bit like a colorful Segway.",
+   "zh": "这款机器人装有超大、有时颜色鲜艳的轮胎，外形有点像彩色的赛格威。",
+   "focus": "th in the"
+  },
+  {
+   "en": "Hyprlabs says customers pay no delivery fee at all.",
+   "zh": "Hyprlabs表示，顾客完全不用支付配送费。",
+   "focus": "linked: pay no"
+  },
+  {
+   "en": "Restaurants pay a flat ten percent platform fee, and tips go to restaurant staff.",
+   "zh": "餐厅支付百分之十的固定平台费，小费则归餐厅员工。",
+   "focus": "final -s in tips"
+  },
+  {
+   "en": "The company says each delivery costs it about twenty cents.",
+   "zh": "该公司称，每单配送成本约为二十美分。",
+   "focus": "final -s in cents"
+  },
+  {
+   "en": "The robot is built for roads, sidewalks and indoor spaces.",
+   "zh": "这款机器人专为道路、人行道和室内空间设计。",
+   "focus": "linked: built for"
+  },
+  {
+   "en": "It can climb curbs, enter buildings to pick up orders, and reach twenty-five miles per hour on the road.",
+   "zh": "它能爬上路缘、进入楼内取餐，在路上时速可达二十五英里。",
+   "focus": "final -s in miles"
+  },
+  {
+   "en": "The bot carries up to twenty-two pounds and runs for up to ten hours.",
+   "zh": "这款机器人最多可承载二十二磅，最长运行十小时。",
+   "focus": "final -s in pounds"
+  },
+  {
+   "en": "It also has ears that let it take spoken commands from human workers.",
+   "zh": "它还长着耳朵，可以接收人类同事的口头指令。",
+   "focus": "th in that"
+  },
+  {
+   "en": "With a spoken command, it folds from an upright position into a big wheel, a setup called compact mode.",
+   "zh": "收到语音指令后，它会从直立状态折叠成一个大轮子，这种形态称为紧凑模式。",
+   "focus": "final -d in called"
+  },
+  {
+   "en": "Kentley-Klay said his experience building Zoox shaped the new project.",
+   "zh": "肯特利-克莱表示，打造Zoox的经历影响了这个新项目。",
+   "focus": "final -d in shaped"
+  },
+  {
+   "en": "He said the company plans to keep its no-delivery-fee model over the long term.",
+   "zh": "他说，公司打算长期保持免配送费的模式。",
+   "focus": "linked: keep its"
+  }
+ ],
+ "terms": [
+  {
+   "word": "delivery robot",
+   "zh": "配送机器人",
+   "note": "指在餐厅和顾客之间自动运送餐食的机器人。"
+  },
+  {
+   "word": "platform fee",
+   "zh": "平台费",
+   "note": "指餐厅为使用配送平台的服务而支付的固定比例费用。"
+  },
+  {
+   "word": "terrain",
+   "zh": "地形",
+   "note": "这里指机器人需要应对的道路、人行道和室内地面等不同路况。"
+  },
+  {
+   "word": "compact mode",
+   "zh": "紧凑模式",
+   "note": "指机器人折叠成一个大轮子、占用更少空间的形态。"
+  },
+  {
+   "word": "last mile",
+   "zh": "最后一公里",
+   "note": "指从配送中心或餐厅到顾客手中的最后一段路程。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "非限制性定语从句 which carries",
+   "note": "which 指代前面的 the robot，补充说明它的用途；中文习惯用“它”另起一句，容易漏掉关系词。"
+  },
+  {
+   "line": 4,
+   "point": "否定词 no 修饰名词 delivery fee",
+   "note": "no 直接放在名词前表示“完全没有”，比 not any 更简洁；中文说“不用付”，容易误写成 not pay any 而漏掉冠词。"
+  },
+  {
+   "line": 11,
+   "point": "过去分词短语 called compact mode",
+   "note": "过去分词短语作后置定语，相当于 which is called；中文常译成“被称为”，容易误用 calling。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does Hyprlabs say customers pay for delivery?",
+   "options": [
+    "A flat ten percent fee",
+    "Nothing at all",
+    "About twenty cents"
+   ],
+   "answer": 1,
+   "explain": "答案在第四句，明确说顾客完全不用支付配送费。"
+  },
+  {
+   "q": "What is compact mode?",
+   "options": [
+    "A faster road speed",
+    "A folding into a big wheel",
+    "A way to carry more weight"
+   ],
+   "answer": 1,
+   "explain": "答案在第十一句，说明机器人折叠成一个大轮子，这种形态叫紧凑模式。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "A startup founded by Zoox co-founder Tim Kentley-Klay has unveiled a delivery robot called Roobot. Hyprlabs spent four years developing the robot, which carries food from restaurants to homes and offices. The robot has oversized, sometimes brightly colored tires and looks a bit like a colorful Segway. Hyprlabs says customers pay no delivery fee at all. Restaurants pay a flat ten percent platform fee, and tips go to restaurant staff. The company says each delivery costs it about twenty cents. The robot is built for roads, sidewalks and indoor spaces. It can climb curbs, enter buildings to pick up orders, and reach twenty-five miles per hour on the road. The bot carries up to twenty-two pounds and runs for up to ten hours. It also has ears that let it take spoken commands from human workers. With a spoken command, it folds from an upright position into a big wheel, a setup called compact mode. Kentley-Klay said his experience building Zoox shaped the new project. He said the company plans to keep its no-delivery-fee model over the long term.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+ "date": "2026-12-12",
+ "slot": "pm"
+}
