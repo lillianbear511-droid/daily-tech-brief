@@ -1,0 +1,146 @@
+{
+ "headline": "SpaceX to build 64-foot wall around data center",
+ "lines": [
+  {
+   "en": "SpaceX plans to build a sixty-four-foot wall around the power plant that feeds its Colossus data centers.",
+   "zh": "SpaceX计划在其Colossus数据中心供电的电厂周围修建一堵六十四英尺高的墙。",
+   "focus": "final -s in plans links into to"
+  },
+  {
+   "en": "The wall is expected to be operational by the end of January.",
+   "zh": "这堵墙预计将在明年一月底前投入使用。",
+   "focus": "final -l in wall, keep the tongue tip up"
+  },
+  {
+   "en": "The mayor of Southaven, Mississippi, says the wall is meant to reduce noise.",
+   "zh": "密西西比州南黑文市市长表示，这堵墙是为了降低噪音。",
+   "focus": "final -t in Mississippi"
+  },
+  {
+   "en": "The company has routinely tried to dismiss neighbors' complaints about the noise.",
+   "zh": "该公司一直试图淡化邻居对噪音的投诉。",
+   "focus": "th sound in the"
+  },
+  {
+   "en": "SpaceX already has a shorter wall along part of the site's border.",
+   "zh": "SpaceX在厂区边界的一部分已经建有一堵较矮的墙。",
+   "focus": "final -r linking in border and part"
+  },
+  {
+   "en": "That wall does not appear to be taller than the exhaust stacks of the gas turbines.",
+   "zh": "那堵墙似乎并不比燃气轮机的排气烟囱高。",
+   "focus": "final -s in stacks"
+  },
+  {
+   "en": "Neighbors have complained about the noise for well over a year.",
+   "zh": "邻居们对噪音的投诉已经持续了一年多。",
+   "focus": "have complained, link the two words"
+  },
+  {
+   "en": "They have also filed a lawsuit against the company.",
+   "zh": "他们还对公司提起了诉讼。",
+   "focus": "final -ed in filed"
+  },
+  {
+   "en": "SpaceX's defense relies on a city noise rule that only lets the police chief enforce the law.",
+   "zh": "SpaceX的辩护依据是该市的一条噪音规定，该规定只允许警察局长来执法。",
+   "focus": "final -f in chief becomes a v sound"
+  },
+  {
+   "en": "Chronic noise pollution can harm health in many ways.",
+   "zh": "长期噪音污染会在多方面损害健康。",
+   "focus": "ch sound in chronic"
+  },
+  {
+   "en": "Just ten decibels of extra noise is linked to sleep problems, depression, anxiety, stroke and higher diabetes risk.",
+   "zh": "仅仅多出十分贝的噪音，就与睡眠问题、抑郁、焦虑、中风以及更高的糖尿病风险相关。",
+   "focus": "final -s in decibels"
+  },
+  {
+   "en": "A wall may soften the noise, but it will do little to contain the air pollution.",
+   "zh": "墙或许能减弱噪音，但对遏制空气污染作用甚微。",
+   "focus": "final -t in but"
+  },
+  {
+   "en": "A recent MIT study found nitrogen oxide emissions near the Colossus 2 data center average eight hundred seventy kilograms per hour.",
+   "zh": "麻省理工学院最近的一项研究发现，Colossus 2数据中心附近的氮氧化物排放平均每小时达八百七十公斤。",
+   "focus": "v in average, bite the lower lip"
+  }
+ ],
+ "terms": [
+  {
+   "word": "data center",
+   "zh": "数据中心",
+   "note": "存放大量服务器、用来处理和存储数据的设施。"
+  },
+  {
+   "word": "gas turbine",
+   "zh": "燃气轮机",
+   "note": "烧天然气发电的机器，这里为数据中心供电。"
+  },
+  {
+   "word": "noise ordinance",
+   "zh": "噪音条例",
+   "note": "城市制定的关于噪音限值和执法的地方法规。"
+  },
+  {
+   "word": "nitrogen oxide",
+   "zh": "氮氧化物",
+   "note": "燃烧产生的一种污染物，会形成雾霾。"
+  },
+  {
+   "word": "decibel",
+   "zh": "分贝",
+   "note": "衡量声音大小的单位。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "定语从句 that feeds its Colossus data centers",
+   "note": "用that引导从句修饰power plant，中文习惯把修饰语放在名词前，容易漏掉从句的谓语动词形式。"
+  },
+  {
+   "line": 7,
+   "point": "现在完成时 have complained",
+   "note": "表示从过去持续到现在的动作，中文常说“已经”，但容易漏掉have。"
+  },
+  {
+   "line": 9,
+   "point": "定语从句 that only lets the police chief enforce the law",
+   "note": "that指代rule并在从句中作主语，注意lets后的第三人称单数，中文没有这种变化。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the wall meant to do?",
+   "options": [
+    "Block air pollution",
+    "Reduce noise",
+    "Hide the turbines"
+   ],
+   "answer": 1,
+   "explain": "第二句之后市长说明墙是为了降低噪音。"
+  },
+  {
+   "q": "What did the MIT study measure?",
+   "options": [
+    "Noise levels near homes",
+    "Nitrogen oxide emissions",
+    "Water use at the site"
+   ],
+   "answer": 1,
+   "explain": "最后一句提到研究测量的是氮氧化物排放。"
+  }
+ ],
+ "recall_prompts": [
+  "What is being built and why?",
+  "How have neighbors responded?",
+  "What does the wall not fix?"
+ ],
+ "script": "SpaceX plans to build a sixty-four-foot wall around the power plant that feeds its Colossus data centers. The wall is expected to be operational by the end of January. The mayor of Southaven, Mississippi, says the wall is meant to reduce noise. The company has routinely tried to dismiss neighbors' complaints about the noise. SpaceX already has a shorter wall along part of the site's border. That wall does not appear to be taller than the exhaust stacks of the gas turbines. Neighbors have complained about the noise for well over a year. They have also filed a lawsuit against the company. SpaceX's defense relies on a city noise rule that only lets the police chief enforce the law. Chronic noise pollution can harm health in many ways. Just ten decibels of extra noise is linked to sleep problems, depression, anxiety, stroke and higher diabetes risk. A wall may soften the noise, but it will do little to contain the air pollution. A recent MIT study found nitrogen oxide emissions near the Colossus 2 data center average eight hundred seventy kilograms per hour.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+ "date": "2026-12-12",
+ "slot": "am"
+}

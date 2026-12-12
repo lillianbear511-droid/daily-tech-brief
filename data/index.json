@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T20:09:41",
+ "updated": "2026-12-12T13:58:28",
  "days": [
+  {
+   "id": "2026-12-12-am",
+   "date": "2026-12-12",
+   "slot": "am",
+   "headline": "SpaceX to build 64-foot wall around data center",
+   "source": "TECHCRUNCH",
+   "duration": 79.4,
+   "sentences": 13
+  },
   {
    "id": "2026-12-11-pm",
    "date": "2026-12-11",
