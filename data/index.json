@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-12T20:23:21",
+ "updated": "2026-12-13T12:41:12",
  "days": [
+  {
+   "id": "2026-12-13-am",
+   "date": "2026-12-13",
+   "slot": "am",
+   "headline": "Rivian's D2 robotaxi tests its adventure brand",
+   "source": "TECHCRUNCH",
+   "duration": 79.4,
+   "sentences": 12
+  },
   {
    "id": "2026-12-12-pm",
    "date": "2026-12-12",

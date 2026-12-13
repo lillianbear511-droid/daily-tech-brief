@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-13-am",
+ "date": "2026-12-13",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+ "headline": "Rivian's D2 robotaxi tests its adventure brand",
+ "audio": "audio/2026-12-13-am-full.mp3",
+ "duration": 79.4,
+ "wpm": 127.7,
+ "script": "Rivian unveiled the D2 this week, a purpose-built autonomous vehicle for Uber's app in 2028. The D2 gives Rivian a foothold in the robotaxi market. But it puts a brand built on adventure and individualism on awkward footing. Technologically and economically, the D2 makes sense. Autonomous vehicles are advancing fast, and automakers that stay on the sidelines risk their future. Rivian seems well positioned, judging by early reviews of its hands-free Point to Point driving feature. But the D2 creates a brand quandary for the young automaker. Rivian has long pitched itself as the automaker for outdoorsy, adventurous, independent drivers. It sells a lifestyle, not just EVs, with details like a carabiner-shaped key fob and a door flashlight. The D2 shares the R2's design but is city-bound, workaday, and communal, the opposite of that identity. Rivian can make the transition, but it must carefully communicate what the brand stands for now. The D2 is full of thoughtful touches, but they serve practicality rather than adventure.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Rivian unveiled the D2 this week, a purpose-built autonomous vehicle for Uber's app in 2028.",
+   "zh": "Rivian本周发布了D2，这是一款专为2028年加入优步应用而设计的自动驾驶汽车。",
+   "audio": "audio/2026-12-13-am-s1.mp3",
+   "duration": 7.7,
+   "focus": "final -ed in unveiled"
+  },
+  {
+   "id": 2,
+   "text": "The D2 gives Rivian a foothold in the robotaxi market.",
+   "zh": "D2让Rivian在自动驾驶出租车市场站稳了脚跟。",
+   "audio": "audio/2026-12-13-am-s2.mp3",
+   "duration": 4.3,
+   "focus": ""
+  },
+  {
+   "id": 3,
+   "text": "But it puts a brand built on adventure and individualism on awkward footing.",
+   "zh": "但这让一个以冒险和个人主义为核心的品牌陷入了尴尬境地。",
+   "audio": "audio/2026-12-13-am-s3.mp3",
+   "duration": 5.0,
+   "focus": ""
+  },
+  {
+   "id": 4,
+   "text": "Technologically and economically, the D2 makes sense.",
+   "zh": "从技术和经济角度看，D2是合理的。",
+   "audio": "audio/2026-12-13-am-s4.mp3",
+   "duration": 4.5,
+   "focus": "final -ly in economically"
+  },
+  {
+   "id": 5,
+   "text": "Autonomous vehicles are advancing fast, and automakers that stay on the sidelines risk their future.",
+   "zh": "自动驾驶汽车发展迅速，袖手旁观的汽车制造商将危及自身未来。",
+   "audio": "audio/2026-12-13-am-s5.mp3",
+   "duration": 7.3,
+   "focus": "v in vehicles"
+  },
+  {
+   "id": 6,
+   "text": "Rivian seems well positioned, judging by early reviews of its hands-free Point to Point driving feature.",
+   "zh": "从对其免手动的Point to Point驾驶功能的早期评测来看，Rivian似乎处于有利位置。",
+   "audio": "audio/2026-12-13-am-s6.mp3",
+   "duration": 7.5,
+   "focus": "link hands-free Point"
+  },
+  {
+   "id": 7,
+   "text": "But the D2 creates a brand quandary for the young automaker.",
+   "zh": "但D2给这家年轻的车企带来了品牌困境。",
+   "audio": "audio/2026-12-13-am-s7.mp3",
+   "duration": 4.3,
+   "focus": "qu in quandary"
+  },
+  {
+   "id": 8,
+   "text": "Rivian has long pitched itself as the automaker for outdoorsy, adventurous, independent drivers.",
+   "zh": "Rivian长期以来一直将自己定位为面向热爱户外、冒险和独立的驾驶者的汽车制造商。",
+   "audio": "audio/2026-12-13-am-s8.mp3",
+   "duration": 7.6,
+   "focus": "final -s in drivers"
+  },
+  {
+   "id": 9,
+   "text": "It sells a lifestyle, not just EVs, with details like a carabiner-shaped key fob and a door flashlight.",
+   "zh": "它卖的不只是电动车，更是一种生活方式，细节包括登山扣形状的钥匙扣和车门手电筒。",
+   "audio": "audio/2026-12-13-am-s9.mp3",
+   "duration": 8.0,
+   "focus": "l in lifestyle"
+  },
+  {
+   "id": 10,
+   "text": "The D2 shares the R2's design but is city-bound, workaday, and communal, the opposite of that identity.",
+   "zh": "D2与R2设计相同，但它是城市导向、日常通勤和共享的，与那种身份截然相反。",
+   "audio": "audio/2026-12-13-am-s10.mp3",
+   "duration": 8.0,
+   "focus": "th in the opposite"
+  },
+  {
+   "id": 11,
+   "text": "Rivian can make the transition, but it must carefully communicate what the brand stands for now.",
+   "zh": "Rivian可以完成转型，但必须仔细传达品牌如今代表什么。",
+   "audio": "audio/2026-12-13-am-s11.mp3",
+   "duration": 6.4,
+   "focus": "v in communicate"
+  },
+  {
+   "id": 12,
+   "text": "The D2 is full of thoughtful touches, but they serve practicality rather than adventure.",
+   "zh": "D2充满贴心的设计，但它们服务于实用性而非冒险。",
+   "audio": "audio/2026-12-13-am-s12.mp3",
+   "duration": 6.3,
+   "focus": "th in thoughtful"
+  }
+ ],
+ "terms": [
+  {
+   "word": "autonomous vehicle",
+   "zh": "自动驾驶汽车",
+   "note": "指能自己感知环境并行驶、无需人操作的汽车。"
+  },
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指无人驾驶、通过应用叫车的出租车服务。"
+  },
+  {
+   "word": "hands-free",
+   "zh": "免手动的",
+   "note": "指驾驶时双手不用碰方向盘，系统自动控制。"
+  },
+  {
+   "word": "key fob",
+   "zh": "钥匙扣",
+   "note": "指遥控开车门的那个小装置。"
+  },
+  {
+   "word": "carabiner",
+   "zh": "登山扣",
+   "note": "指攀岩用的那种金属环扣，这里指钥匙扣的形状。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 5,
+   "point": "现在进行时 are advancing",
+   "note": "表示正在持续发展的趋势，中文常只说“发展迅速”而漏掉“正在”的进行感。"
+  },
+  {
+   "line": 8,
+   "point": "现在完成时 has pitched",
+   "note": "强调从过去持续到现在的定位，中文容易漏掉 has，只说“定位为”。"
+  },
+  {
+   "line": 10,
+   "point": "转折并列 but is",
+   "note": "but 后接与前面 shares 并列的谓语，中文习惯另起一句，容易丢掉主语 it。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "When will the D2 join Uber's app?",
+   "options": [
+    "In 2026",
+    "In 2028",
+    "In 2030"
+   ],
+   "answer": 1,
+   "explain": "答案在第一句，明确提到2028年。"
+  },
+  {
+   "q": "What is the D2's main brand problem for Rivian?",
+   "options": [
+    "It is too expensive",
+    "It lacks off-road ability",
+    "It clashes with Rivian's adventure identity"
+   ],
+   "answer": 2,
+   "explain": "答案在第三句和第十句，指出D2与冒险品牌形象相冲突。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
