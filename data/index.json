@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-13T12:41:12",
+ "updated": "2026-12-14T11:52:45",
  "days": [
+  {
+   "id": "2026-12-14-am",
+   "date": "2026-12-14",
+   "slot": "am",
+   "headline": "Claude users want safer AI, survey finds",
+   "source": "TECHCRUNCH",
+   "duration": 75.5,
+   "sentences": 13
+  },
   {
    "id": "2026-12-13-am",
    "date": "2026-12-13",

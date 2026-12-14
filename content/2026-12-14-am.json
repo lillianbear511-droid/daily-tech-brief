@@ -1,0 +1,146 @@
+{
+ "headline": "Claude users want safer AI, survey finds",
+ "lines": [
+  {
+   "en": "Anthropic surveyed almost half a million Claude users about AI's effect on their lives.",
+   "zh": "Anthropic调查了近五十万名Claude用户，询问人工智能对他们生活的影响。",
+   "focus": "link surveyed almost as one sound"
+  },
+  {
+   "en": "The company called it the largest qualitative study ever conducted.",
+   "zh": "该公司称这是有史以来规模最大的定性研究。",
+   "focus": "final d in conducted"
+  },
+  {
+   "en": "But the answers come only from Anthropic's own users, so they may not represent the public.",
+   "zh": "但答案只来自Anthropic自己的用户，因此可能无法代表公众。",
+   "focus": "th in Anthropic"
+  },
+  {
+   "en": "Users may be more likely to find AI helpful, the company admitted.",
+   "zh": "该公司承认，这些用户可能更倾向于觉得人工智能有用。",
+   "focus": "final d in admitted"
+  },
+  {
+   "en": "People also had to opt in to a fifteen-minute interview, which adds self-selection bias.",
+   "zh": "用户还必须主动选择参加一场十五分钟的访谈，这带来了自选择偏差。",
+   "focus": "link opt in"
+  },
+  {
+   "en": "The most common request was to develop AI more safely, at thirty-two percent.",
+   "zh": "最常见的诉求是更安全地开发人工智能，占百分之三十二。",
+   "focus": "final t in percent"
+  },
+  {
+   "en": "Improving access to AI came next, at twenty-seven percent.",
+   "zh": "其次是改善人工智能的可及性，占百分之二十七。",
+   "focus": "v in improving"
+  },
+  {
+   "en": "Anthropic received answers from one hundred eighty countries.",
+   "zh": "Anthropic收到了来自一百八十个国家的回答。",
+   "focus": "th in hundred"
+  },
+  {
+   "en": "Richer countries wanted safer AI, while poorer countries said AI was too expensive.",
+   "zh": "较富裕的国家希望人工智能更安全，而较贫穷的国家则表示人工智能太贵。",
+   "focus": "final r in poorer"
+  },
+  {
+   "en": "Support for slowing AI was stronger in North America, Western Europe and Oceania.",
+   "zh": "在北美、西欧和大洋洲，支持放缓人工智能的声音更强。",
+   "focus": "final r in stronger"
+  },
+  {
+   "en": "Support for speeding it up was stronger in Central and East Asia.",
+   "zh": "在中亚和东亚，支持加速的声音更强。",
+   "focus": "link speeding it up"
+  },
+  {
+   "en": "Respondents felt positive about AI's effect on themselves but negative about its effect on others.",
+   "zh": "受访者对自己受到的影响持正面看法，但对他人受到的影响持负面看法。",
+   "focus": "v in positive"
+  },
+  {
+   "en": "Media, design and arts workers reported the most negative impact.",
+   "zh": "媒体、设计和艺术从业者报告的负面影响最多。",
+   "focus": "final t in reported"
+  }
+ ],
+ "terms": [
+  {
+   "word": "qualitative study",
+   "zh": "定性研究",
+   "note": "指通过访谈了解人们的想法和感受，而不是统计数字。"
+  },
+  {
+   "word": "self-selection bias",
+   "zh": "自选择偏差",
+   "note": "指愿意参加的人本身就有特点，导致结果不能代表所有人。"
+  },
+  {
+   "word": "opt in",
+   "zh": "主动选择参加",
+   "note": "指用户自己决定加入，而不是被默认纳入。"
+  },
+  {
+   "word": "access",
+   "zh": "可及性",
+   "note": "指人们能否方便地用上人工智能。"
+  },
+  {
+   "word": "frontier",
+   "zh": "前沿",
+   "note": "指最先进的AI模型和技术边界。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "关系从句 so they may not represent",
+   "note": "so引导结果，中文常省略逻辑连接词，这里要听出因果关系。"
+  },
+  {
+   "line": 5,
+   "point": "have to opt in",
+   "note": "have to表示客观必须，中文容易和must混淆，这里强调外部要求。"
+  },
+  {
+   "line": 12,
+   "point": "but negative about its effect",
+   "note": "but连接两个对比分句，注意前后主语一致，中文常重复主语。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What was the most common request from Claude users?",
+   "options": [
+    "Improving access to AI",
+    "Developing AI more safely",
+    "Slowing AI development"
+   ],
+   "answer": 1,
+   "explain": "第六句明确说最常见的诉求是更安全地开发人工智能。"
+  },
+  {
+   "q": "Which group reported the most negative impact from AI?",
+   "options": [
+    "Software and IT professionals",
+    "Manual and service workers",
+    "Media, design and arts workers"
+   ],
+   "answer": 2,
+   "explain": "最后一句说媒体、设计和艺术从业者报告的负面影响最多。"
+  }
+ ],
+ "recall_prompts": [
+  "What did users ask for most?",
+  "Why might the survey be biased?",
+  "How did views differ by country wealth?"
+ ],
+ "script": "Anthropic surveyed almost half a million Claude users about AI's effect on their lives. The company called it the largest qualitative study ever conducted. But the answers come only from Anthropic's own users, so they may not represent the public. Users may be more likely to find AI helpful, the company admitted. People also had to opt in to a fifteen-minute interview, which adds self-selection bias. The most common request was to develop AI more safely, at thirty-two percent. Improving access to AI came next, at twenty-seven percent. Anthropic received answers from one hundred eighty countries. Richer countries wanted safer AI, while poorer countries said AI was too expensive. Support for slowing AI was stronger in North America, Western Europe and Oceania. Support for speeding it up was stronger in Central and East Asia. Respondents felt positive about AI's effect on themselves but negative about its effect on others. Media, design and arts workers reported the most negative impact.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+ "date": "2026-12-14",
+ "slot": "am"
+}
