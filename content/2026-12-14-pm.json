@@ -1,0 +1,141 @@
+{
+ "headline": "Vay expands remote-driven car sharing to Austin",
+ "lines": [
+  {
+   "en": "Vay is expanding its remotely driven car-sharing service to Austin, Texas, its second market.",
+   "zh": "Vay 正将其远程驾驶的共享汽车服务扩展到得克萨斯州奥斯汀，这是它的第二个市场。",
+   "focus": "link 'expanding its' as one sound"
+  },
+  {
+   "en": "The startup employs humans to remotely pilot empty rental cars to customers.",
+   "zh": "这家初创公司雇佣真人远程驾驶空车，把租车送到客户手中。",
+   "focus": "final -s in 'employs' and 'cars'"
+  },
+  {
+   "en": "It will start small with about twenty vehicles and plans to grow in the coming months.",
+   "zh": "它将从小规模起步，先投入约二十辆车，并计划在未来几个月扩大规模。",
+   "focus": "final -s in 'vehicles' and 'plans'"
+  },
+  {
+   "en": "Vay launched in Las Vegas in twenty twenty-four with just two cars.",
+   "zh": "Vay 于2024年在拉斯维加斯上线，当时只有两辆车。",
+   "focus": "link 'just two' smoothly"
+  },
+  {
+   "en": "It now has two hundred vehicles there and has completed more than two hundred thousand customer trips.",
+   "zh": "它现在在拉斯维加斯有两百辆车，已完成超过二十万次客户行程。",
+   "focus": "final -ed in 'completed'"
+  },
+  {
+   "en": "The company says early experience will let it scale faster in Austin and elsewhere.",
+   "zh": "该公司表示，早期经验将让它能在奥斯汀和其他地方更快地扩张。",
+   "focus": ""
+  },
+  {
+   "en": "Unlike robotaxi operators, Vay does not need 3D mapping or a lengthy validation process.",
+   "zh": "与自动驾驶出租车运营商不同，Vay 不需要三维地图或漫长的验证流程。",
+   "focus": "v sound in 'Vay' and 'validation'"
+  },
+  {
+   "en": "Its technology is teleoperations, which lets humans in an office remotely drive retrofitted Kia e-Niro cars.",
+   "zh": "它的技术是远程操作，即让办公室里的人远程驾驶改装过的起亚 e-Niro 汽车。",
+   "focus": ""
+  },
+  {
+   "en": "Once the car arrives, the customer takes over manual control and drives to their destination.",
+   "zh": "车到达后，客户接管手动控制，自己开到目的地。",
+   "focus": "link 'takes over' as one sound"
+  },
+  {
+   "en": "When finished, the remote driver pilots the vehicle back to a designated area.",
+   "zh": "用完后，远程驾驶员把车开回指定区域。",
+   "focus": "final -ed in 'designated'"
+  },
+  {
+   "en": "Remotely driven delivery will run from seven a.m. to eleven p.m. daily in Austin.",
+   "zh": "在奥斯汀，远程驾驶送车服务每天从早上七点运行到晚上十一点。",
+   "focus": "v sound in 'seven' and 'eleven'"
+  },
+  {
+   "en": "Vay says it can cost about half the price of ride-hailing.",
+   "zh": "Vay 表示，费用大约是网约车价格的一半。",
+   "focus": "th sound in 'the' and 'price'"
+  },
+  {
+   "en": "The company targets everyday Americans who use it as an alternative to a second car.",
+   "zh": "该公司瞄准的是普通美国人，他们把这项服务当作家庭第二辆车的替代方案。",
+   "focus": "final -s in 'targets' and 'Americans'"
+  }
+ ],
+ "terms": [
+  {
+   "word": "teleoperations",
+   "zh": "远程操作",
+   "note": "指由人坐在办公室里远程驾驶车辆，而不是车辆完全自动驾驶。"
+  },
+  {
+   "word": "robotaxi",
+   "zh": "自动驾驶出租车",
+   "note": "指没有人类驾驶员、由系统自主载客的出租车服务。"
+  },
+  {
+   "word": "3D mapping",
+   "zh": "三维地图",
+   "note": "指为自动驾驶提前建立的高精度三维环境地图。"
+  },
+  {
+   "word": "ride-hailing",
+   "zh": "网约车",
+   "note": "指通过手机应用叫车、由司机接送的出行服务。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 5,
+   "point": "现在完成时 has completed",
+   "note": "强调到目前为止已完成的累计结果，中文常说“已完成”而容易漏掉 has。"
+  },
+  {
+   "line": 7,
+   "point": "否定句中的并列宾语 does not need A or B",
+   "note": "否定句中并列成分用 or 连接，中文习惯用“和”，容易误用 and。"
+  },
+  {
+   "line": 9,
+   "point": "时间状语从句 Once the car arrives",
+   "note": "once 引导的从句用一般现在时表示将来，中文容易误用 will arrive。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many vehicles will Vay start with in Austin?",
+   "options": [
+    "About twenty",
+    "About two hundred",
+    "About two hundred thousand"
+   ],
+   "answer": 0,
+   "explain": "答案在第三句，提到先投入约二十辆车。"
+  },
+  {
+   "q": "What does the customer do once the Vay car arrives?",
+   "options": [
+    "The remote driver keeps driving",
+    "The customer takes over and drives manually",
+    "The car drives itself to the destination"
+   ],
+   "answer": 1,
+   "explain": "答案在第九句，客户接管手动控制并自己开到目的地。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Vay is expanding its remotely driven car-sharing service to Austin, Texas, its second market. The startup employs humans to remotely pilot empty rental cars to customers. It will start small with about twenty vehicles and plans to grow in the coming months. Vay launched in Las Vegas in twenty twenty-four with just two cars. It now has two hundred vehicles there and has completed more than two hundred thousand customer trips. The company says early experience will let it scale faster in Austin and elsewhere. Unlike robotaxi operators, Vay does not need 3D mapping or a lengthy validation process. Its technology is teleoperations, which lets humans in an office remotely drive retrofitted Kia e-Niro cars. Once the car arrives, the customer takes over manual control and drives to their destination. When finished, the remote driver pilots the vehicle back to a designated area. Remotely driven delivery will run from seven a.m. to eleven p.m. daily in Austin. Vay says it can cost about half the price of ride-hailing. The company targets everyday Americans who use it as an alternative to a second car.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+ "date": "2026-12-14",
+ "slot": "pm"
+}
