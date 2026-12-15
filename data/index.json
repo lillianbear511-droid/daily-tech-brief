@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15T18:11:48",
+ "updated": "2026-12-16T00:53:38",
  "days": [
+  {
+   "id": "2026-12-15-pm",
+   "date": "2026-12-15",
+   "slot": "pm",
+   "headline": "GM promotes Sterling Anderson as president amid AI shift",
+   "source": "TECHCRUNCH",
+   "duration": 81.0,
+   "sentences": 13
+  },
   {
    "id": "2026-12-15-am",
    "date": "2026-12-15",

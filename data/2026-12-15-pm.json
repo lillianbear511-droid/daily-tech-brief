@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-15-pm",
+ "date": "2026-12-15",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+ "headline": "GM promotes Sterling Anderson as president amid AI shift",
+ "audio": "audio/2026-12-15-pm-full.mp3",
+ "duration": 81.0,
+ "wpm": 121.5,
+ "script": "General Motors has promoted Sterling Anderson to president, a move that fuels speculation he could eventually replace CEO Mary Barra. Anderson is a newcomer to GM and its chief product officer. He is a self-driving tech pioneer. Mark Reuss, president for nearly eight years, becomes vice chair. Both start on January eleventh and report directly to Barra. Barra said the changes reflect the industry's shift toward software. She said GM has invested one hundred billion dollars since twenty twenty in people, products, and technology. Anderson was hired in May twenty twenty-five to oversee GM's entire product line. That line covers gas-powered and electric vehicles. He will keep leading product development and will add planning, design, quality, and supply chain. GM is rebuilding the electrical and computing systems in future vehicles to deliver faster software and automated driving. The company believes AI will help cut vehicle development time. Anderson co-founded Aurora in twenty seventeen and was director of Tesla's Autopilot program.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "General Motors has promoted Sterling Anderson to president, a move that fuels speculation he could eventually replace CEO Mary Barra.",
+   "zh": "通用汽车已将斯特林·安德森提升为总裁，此举引发外界猜测他最终可能接替首席执行官玛丽·博拉。",
+   "audio": "audio/2026-12-15-pm-s1.mp3",
+   "duration": 9.9,
+   "focus": "promoted to: link the final d to to"
+  },
+  {
+   "id": 2,
+   "text": "Anderson is a newcomer to GM and its chief product officer.",
+   "zh": "安德森是通用汽车的新人，担任首席产品官。",
+   "audio": "audio/2026-12-15-pm-s2.mp3",
+   "duration": 4.9,
+   "focus": "chief product: final f and p link"
+  },
+  {
+   "id": 3,
+   "text": "He is a self-driving tech pioneer.",
+   "zh": "他是自动驾驶技术领域的先驱。",
+   "audio": "audio/2026-12-15-pm-s3.mp3",
+   "duration": 2.8,
+   "focus": "self-driving: hold the final f"
+  },
+  {
+   "id": 4,
+   "text": "Mark Reuss, president for nearly eight years, becomes vice chair.",
+   "zh": "担任总裁近八年的马克·罗伊斯将出任副董事长。",
+   "audio": "audio/2026-12-15-pm-s4.mp3",
+   "duration": 5.1,
+   "focus": "years becomes: link the s to b"
+  },
+  {
+   "id": 5,
+   "text": "Both start on January eleventh and report directly to Barra.",
+   "zh": "两人将于1月11日上任，并直接向博拉汇报。",
+   "audio": "audio/2026-12-15-pm-s5.mp3",
+   "duration": 4.7,
+   "focus": "start on: link the t to on"
+  },
+  {
+   "id": 6,
+   "text": "Barra said the changes reflect the industry's shift toward software.",
+   "zh": "博拉表示，这些变动反映出行业正转向软件。",
+   "audio": "audio/2026-12-15-pm-s6.mp3",
+   "duration": 4.6,
+   "focus": "reflect: say the final t"
+  },
+  {
+   "id": 7,
+   "text": "She said GM has invested one hundred billion dollars since twenty twenty in people, products, and technology.",
+   "zh": "她说，通用汽车自2020年以来已在人员、产品和技术上投入一千亿美元。",
+   "audio": "audio/2026-12-15-pm-s7.mp3",
+   "duration": 8.2,
+   "focus": "invested: say the final d"
+  },
+  {
+   "id": 8,
+   "text": "Anderson was hired in May twenty twenty-five to oversee GM's entire product line.",
+   "zh": "安德森于2025年5月受聘，负责通用汽车的全部产品线。",
+   "audio": "audio/2026-12-15-pm-s8.mp3",
+   "duration": 6.1,
+   "focus": "hired in: link the d to in"
+  },
+  {
+   "id": 9,
+   "text": "That line covers gas-powered and electric vehicles.",
+   "zh": "这条产品线涵盖燃油车和电动车。",
+   "audio": "audio/2026-12-15-pm-s9.mp3",
+   "duration": 3.9,
+   "focus": "gas-powered: hold the final d"
+  },
+  {
+   "id": 10,
+   "text": "He will keep leading product development and will add planning, design, quality, and supply chain.",
+   "zh": "他将继续领导产品开发，并新增负责规划、设计、质量和供应链。",
+   "audio": "audio/2026-12-15-pm-s10.mp3",
+   "duration": 7.5,
+   "focus": "and will: link the d to w"
+  },
+  {
+   "id": 11,
+   "text": "GM is rebuilding the electrical and computing systems in future vehicles to deliver faster software and automated driving.",
+   "zh": "通用汽车正在重建未来车辆的电气和计算系统，以提供更快的软件和自动驾驶功能。",
+   "audio": "audio/2026-12-15-pm-s11.mp3",
+   "duration": 9.0,
+   "focus": "systems in: link the s to in"
+  },
+  {
+   "id": 12,
+   "text": "The company believes AI will help cut vehicle development time.",
+   "zh": "该公司相信人工智能将有助于缩短车辆开发时间。",
+   "audio": "audio/2026-12-15-pm-s12.mp3",
+   "duration": 4.5,
+   "focus": "help cut: link the p to c"
+  },
+  {
+   "id": 13,
+   "text": "Anderson co-founded Aurora in twenty seventeen and was director of Tesla's Autopilot program.",
+   "zh": "安德森于2017年联合创办了Aurora，并曾任特斯拉Autopilot项目总监。",
+   "audio": "audio/2026-12-15-pm-s13.mp3",
+   "duration": 7.2,
+   "focus": "co-founded: say the final d"
+  }
+ ],
+ "terms": [
+  {
+   "word": "autonomy",
+   "zh": "自动驾驶",
+   "note": "这里指车辆无需人工操作即可行驶的能力。"
+  },
+  {
+   "word": "chief product officer",
+   "zh": "首席产品官",
+   "note": "负责公司全部产品线的高管职位。"
+  },
+  {
+   "word": "product line",
+   "zh": "产品线",
+   "note": "指公司某一类产品的整体系列，这里包括燃油车和电动车。"
+  },
+  {
+   "word": "supply chain",
+   "zh": "供应链",
+   "note": "指从零部件采购到整车交付的整个流程。"
+  },
+  {
+   "word": "Autopilot",
+   "zh": "Autopilot（特斯拉辅助驾驶系统）",
+   "note": "特斯拉的驾驶辅助系统名称，安德森曾负责该项目。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has promoted",
+   "note": "强调晋升这一动作已经完成并对现在产生影响，中文常说“已”，容易漏掉 has。"
+  },
+  {
+   "line": 4,
+   "point": "同位语 president for nearly eight years",
+   "note": "用名词短语补充说明 Mark Reuss 的身份，中文习惯加“担任”，英文直接放在名字后。"
+  },
+  {
+   "line": 11,
+   "point": "不定式表目的 to deliver",
+   "note": "说明重建系统的目的，中文用“以”或“为了”，英文用 to 加动词原形。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Who will report directly to Mary Barra?",
+   "options": [
+    "Only Sterling Anderson",
+    "Only Mark Reuss",
+    "Both Anderson and Reuss"
+   ],
+   "answer": 2,
+   "explain": "答案在第五句，两人都直接向博拉汇报。"
+  },
+  {
+   "q": "What does GM believe AI will help do?",
+   "options": [
+    "Cut vehicle development time",
+    "Replace the CEO",
+    "Build gas-powered vehicles"
+   ],
+   "answer": 0,
+   "explain": "答案在第十二句，公司认为人工智能有助于缩短车辆开发时间。"
+  }
+ ],
+ "recall_prompts": [
+  "Who was promoted, and to what role?",
+  "What does GM believe AI will change?",
+  "What experience does Anderson bring?"
+ ]
+}
