@@ -1,0 +1,146 @@
+{
+ "headline": "AI can plan robot tasks, but robots still must learn to move",
+ "lines": [
+  {
+   "en": "Frontier AI models can tell a robot what to do, but carrying out those instructions must be learned on the robot's own body.",
+   "zh": "前沿人工智能模型可以告诉机器人该做什么，但执行这些指令必须靠机器人自己的身体去学习。",
+   "focus": "link \"models can\" smoothly"
+  },
+  {
+   "en": "Today's robots are great at planning, but they fail to execute plans reliably or fast enough.",
+   "zh": "如今的机器人很擅长规划，但执行计划时不够可靠，也不够快。",
+   "focus": "final -s in \"robots\" and \"plans\""
+  },
+  {
+   "en": "No amount of semantic understanding, internet data, or videos of people doing tasks will solve that.",
+   "zh": "再多的语义理解、互联网数据，或者人们做任务的视频，都解决不了这个问题。",
+   "focus": "th sound in \"that\""
+  },
+  {
+   "en": "Each job has to be practiced on the robot's own body.",
+   "zh": "每一项工作都必须在机器人自己的身体上练习。",
+   "focus": "link \"practiced on\""
+  },
+  {
+   "en": "Psychologist Daniel Kahneman described two types of thinking: System 2 is slow and thoughtful, while System 1 is fast and reactive.",
+   "zh": "心理学家丹尼尔·卡尼曼描述了两种思维：系统2缓慢而深思熟虑，系统1则快速而反应灵敏。",
+   "focus": "v sound in \"reactive\""
+  },
+  {
+   "en": "Planning a dinner table is System 2, but catching a falling glass is System 1.",
+   "zh": "规划餐桌摆设属于系统2，而接住快要掉落的杯子属于系统1。",
+   "focus": "link \"catching a\""
+  },
+  {
+   "en": "Robotics works the same way: a planner decides the sequence of actions, and a controller executes that plan.",
+   "zh": "机器人技术也是如此：规划器决定动作顺序，控制器执行这个计划。",
+   "focus": "final -s in \"works\""
+  },
+  {
+   "en": "Planning improves with every new frontier model, so most of the field has turned to imitation for execution.",
+   "zh": "规划能力随着每一个新的前沿模型而提升，因此该领域的大部分工作已转向用模仿来改进执行。",
+   "focus": "link \"turned to\""
+  },
+  {
+   "en": "That means learning from a person, often in a teleoperation rig, who steers the robot through a task for hundreds or thousands of hours.",
+   "zh": "这意味着向一个人学习，通常是在远程操作装置中，由这个人引导机器人完成任务，持续数百甚至数千小时。",
+   "focus": "th sound in \"through\""
+  },
+  {
+   "en": "The company I cofounded, Eka Robotics, bets that imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
+   "zh": "我联合创办的Eka Robotics公司认为，模仿既教不会真实工作所需的速度，也教不会从失败中恢复的能力。",
+   "focus": "link \"neither the\""
+  },
+  {
+   "en": "Vision can tell the robot roughly where an object is, but then it needs to operate by feel.",
+   "zh": "视觉可以大致告诉机器人物体在哪里，但之后它需要靠触觉来操作。",
+   "focus": "v versus w in \"vision\""
+  },
+  {
+   "en": "A video cannot convey touch, and a force sensor on one human hand records the wrong force for a heavier, stiffer robot hand.",
+   "zh": "视频无法传递触觉，而装在一只人手上的力传感器记录到的力，对更重、更硬的机器人手来说是不对的。",
+   "focus": "final -s in \"records\""
+  },
+  {
+   "en": "The right data comes from practice, meaning reinforcement learning in simulation, where thousands of copies can try and fail safely.",
+   "zh": "正确的数据来自练习，也就是在模拟环境中进行强化学习，在那里成千上万个副本可以安全地尝试和失败。",
+   "focus": "link \"try and\""
+  }
+ ],
+ "terms": [
+  {
+   "word": "planner",
+   "zh": "规划器",
+   "note": "负责决定机器人完成任务需要采取哪些动作顺序的模块。"
+  },
+  {
+   "word": "controller",
+   "zh": "控制器",
+   "note": "负责把规划器定下的计划真正执行出来的模块。"
+  },
+  {
+   "word": "teleoperation",
+   "zh": "远程操作",
+   "note": "由人通过操作装置远程引导机器人完成动作。"
+  },
+  {
+   "word": "reinforcement learning",
+   "zh": "强化学习",
+   "note": "通过反复试错、直到表现变好的一种学习方法。"
+  },
+  {
+   "word": "simulation",
+   "zh": "模拟",
+   "note": "在计算机的物理引擎里复制机器人，让它在虚拟环境中练习。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "fail to do 结构",
+   "note": "fail to execute 表示“没能执行”，中文常说“执行不了”，容易漏掉 to 后面的动词原形。"
+  },
+  {
+   "line": 9,
+   "point": "who 引导的定语从句",
+   "note": "who 指代前面的 a person，从句被插入语隔开，中文读者容易误以为 who 指 rig。"
+  },
+  {
+   "line": 10,
+   "point": "neither ... nor ... 并列",
+   "note": "neither 和 nor 后面接并列成分，这里两个宾语都由 the 引导，中文习惯只说“既不……也不……”，容易漏掉第二个 the。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What are today's robots good at, according to the script?",
+   "options": [
+    "Executing plans quickly",
+    "Planning tasks",
+    "Recovering from failure"
+   ],
+   "answer": 1,
+   "explain": "答案在第二句，讲的是机器人擅长规划但执行不可靠。"
+  },
+  {
+   "q": "Where does the script say the right training data comes from?",
+   "options": [
+    "Videos of people at work",
+    "Force sensors on human hands",
+    "Reinforcement learning in simulation"
+   ],
+   "answer": 2,
+   "explain": "答案在最后一句，指出正确的数据来自模拟中的强化学习。"
+  }
+ ],
+ "recall_prompts": [
+  "What can AI models already do for robots?",
+  "Why is imitation not enough?",
+  "Where does the right training data come from?"
+ ],
+ "script": "Frontier AI models can tell a robot what to do, but carrying out those instructions must be learned on the robot's own body. Today's robots are great at planning, but they fail to execute plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that. Each job has to be practiced on the robot's own body. Psychologist Daniel Kahneman described two types of thinking: System 2 is slow and thoughtful, while System 1 is fast and reactive. Planning a dinner table is System 2, but catching a falling glass is System 1. Robotics works the same way: a planner decides the sequence of actions, and a controller executes that plan. Planning improves with every new frontier model, so most of the field has turned to imitation for execution. That means learning from a person, often in a teleoperation rig, who steers the robot through a task for hundreds or thousands of hours. The company I cofounded, Eka Robotics, bets that imitation teaches neither the speed nor the ability to recover from failure that real work requires. Vision can tell the robot roughly where an object is, but then it needs to operate by feel. A video cannot convey touch, and a force sensor on one human hand records the wrong force for a heavier, stiffer robot hand. The right data comes from practice, meaning reinforcement learning in simulation, where thousands of copies can try and fail safely.",
+ "source": "MIT TECH REVIEW",
+ "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+ "date": "2026-12-15",
+ "slot": "am"
+}

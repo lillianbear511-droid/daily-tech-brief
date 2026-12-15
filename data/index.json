@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15T01:18:47",
+ "updated": "2026-12-15T18:11:48",
  "days": [
+  {
+   "id": "2026-12-15-am",
+   "date": "2026-12-15",
+   "slot": "am",
+   "headline": "AI can plan robot tasks, but robots still must learn to move",
+   "source": "MIT TECH REVIEW",
+   "duration": 107.4,
+   "sentences": 13
+  },
   {
    "id": "2026-12-14-pm",
    "date": "2026-12-14",
