@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-16-pm",
+ "date": "2026-12-16",
+ "slot": "pm",
+ "source": "MIT TECH REVIEW",
+ "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+ "headline": "Data tokenization turns security into an AI advantage",
+ "audio": "audio/2026-12-16-pm-full.mp3",
+ "duration": 78.0,
+ "wpm": 116.9,
+ "script": "Nearly seventy percent of enterprise data goes unused, partly because of security concerns. That finding comes from research by Seagate Technology. Artificial intelligence promises to help enterprises extract new value from their data. But organizations now face a fundamental challenge. They must make more data accessible without raising the risk of exposing sensitive information. Post-quantum cryptography mandates are also looming. One approach is data tokenization. Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for analytics and AI. Capital One was among the first large enterprises to move to the public cloud. That transition raised two questions about federated access and strict security at scale. That experience led Capital One to build an in-house tokenization solution, later sold as Databolt. Enterprises now need governed, high-quality, trustworthy data as a foundation. The goal is to make security a proactive part of innovation, not a barrier.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Nearly seventy percent of enterprise data goes unused, partly because of security concerns.",
+   "zh": "近七成的企业数据没有被使用，部分原因是安全方面的顾虑。",
+   "audio": "audio/2026-12-16-pm-s1.mp3",
+   "duration": 6.9,
+   "focus": "Link 'percent of' — per-sen-tov."
+  },
+  {
+   "id": 2,
+   "text": "That finding comes from research by Seagate Technology.",
+   "zh": "这一发现来自希捷科技的研究。",
+   "audio": "audio/2026-12-16-pm-s2.mp3",
+   "duration": 4.1,
+   "focus": "Final -y in 'Technology' — keep it short."
+  },
+  {
+   "id": 3,
+   "text": "Artificial intelligence promises to help enterprises extract new value from their data.",
+   "zh": "人工智能有望帮助企业从数据中挖掘新的价值。",
+   "audio": "audio/2026-12-16-pm-s3.mp3",
+   "duration": 6.3,
+   "focus": "The 'th' in 'their' — tongue between teeth."
+  },
+  {
+   "id": 4,
+   "text": "But organizations now face a fundamental challenge.",
+   "zh": "但企业现在面临一个根本性的挑战。",
+   "audio": "audio/2026-12-16-pm-s4.mp3",
+   "duration": 4.0,
+   "focus": "Final -s in 'organizations' — don't drop it."
+  },
+  {
+   "id": 5,
+   "text": "They must make more data accessible without raising the risk of exposing sensitive information.",
+   "zh": "它们必须让更多数据可用，同时不增加敏感信息泄露的风险。",
+   "audio": "audio/2026-12-16-pm-s5.mp3",
+   "duration": 6.5,
+   "focus": "Link 'risk of' — ris-kov."
+  },
+  {
+   "id": 6,
+   "text": "Post-quantum cryptography mandates are also looming.",
+   "zh": "后量子密码的强制要求也正在逼近。",
+   "audio": "audio/2026-12-16-pm-s6.mp3",
+   "duration": 3.8,
+   "focus": "Final -s in 'mandates' — say it clearly."
+  },
+  {
+   "id": 7,
+   "text": "One approach is data tokenization.",
+   "zh": "一种方法是数据令牌化。",
+   "audio": "audio/2026-12-16-pm-s7.mp3",
+   "duration": 2.8,
+   "focus": ""
+  },
+  {
+   "id": 8,
+   "text": "Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for analytics and AI.",
+   "zh": "传统的掩码处理会去掉数据的某些属性，而令牌化则能为分析和人工智能保留这些属性。",
+   "audio": "audio/2026-12-16-pm-s8.mp3",
+   "duration": 9.7,
+   "focus": "The 'th' in 'those' — tongue between teeth."
+  },
+  {
+   "id": 9,
+   "text": "Capital One was among the first large enterprises to move to the public cloud.",
+   "zh": "Capital One是最早迁移到公有云的大型企业之一。",
+   "audio": "audio/2026-12-16-pm-s9.mp3",
+   "duration": 5.5,
+   "focus": "Link 'move to' — moo-vtoo."
+  },
+  {
+   "id": 10,
+   "text": "That transition raised two questions about federated access and strict security at scale.",
+   "zh": "这次转型带来了两个问题：如何实现跨业务线的联合访问，以及如何在大规模下保持严格的安全。",
+   "audio": "audio/2026-12-16-pm-s10.mp3",
+   "duration": 6.4,
+   "focus": "Final -ed in 'raised' — say the d sound."
+  },
+  {
+   "id": 11,
+   "text": "That experience led Capital One to build an in-house tokenization solution, later sold as Databolt.",
+   "zh": "这段经历促使Capital One开发了一套内部令牌化方案，后来以Databolt的名义对外销售。",
+   "audio": "audio/2026-12-16-pm-s11.mp3",
+   "duration": 7.3,
+   "focus": "Final -ed in 'led' — say the d sound."
+  },
+  {
+   "id": 12,
+   "text": "Enterprises now need governed, high-quality, trustworthy data as a foundation.",
+   "zh": "企业现在需要以受治理的、高质量的、可信的数据作为基础。",
+   "audio": "audio/2026-12-16-pm-s12.mp3",
+   "duration": 6.2,
+   "focus": "Final -ed in 'governed' — say the d sound."
+  },
+  {
+   "id": 13,
+   "text": "The goal is to make security a proactive part of innovation, not a barrier.",
+   "zh": "目标是把安全变成创新的主动组成部分，而不是障碍。",
+   "audio": "audio/2026-12-16-pm-s13.mp3",
+   "duration": 5.7,
+   "focus": ""
+  }
+ ],
+ "terms": [
+  {
+   "word": "data tokenization",
+   "zh": "数据令牌化",
+   "note": "用无意义的令牌替换敏感数据，同时保留其可分析的结构。"
+  },
+  {
+   "word": "masking",
+   "zh": "掩码处理",
+   "note": "通过遮盖或删除数据的某些属性来隐藏敏感信息。"
+  },
+  {
+   "word": "post-quantum cryptography",
+   "zh": "后量子密码",
+   "note": "为抵御未来量子计算机攻击而设计的新一代加密方法。"
+  },
+  {
+   "word": "federated access",
+   "zh": "联合访问",
+   "note": "让不同业务线在统一管理下访问数据，而不必都经过中央IT。"
+  },
+  {
+   "word": "public cloud",
+   "zh": "公有云",
+   "note": "由第三方云服务商运营、多个客户共享的基础设施。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 8,
+   "point": "非限制性定语从句 which removes",
+   "note": "which引导的从句补充说明masking，中文习惯用“会去掉……”直接接在后面，容易漏掉which。"
+  },
+  {
+   "line": 9,
+   "point": "among the first ... to do",
+   "note": "不定式to move作后置定语修饰enterprises，中文说“最早……的企业之一”，容易误用moving。"
+  },
+  {
+   "line": 11,
+   "point": "过去分词短语 later sold as",
+   "note": "sold是过去分词作后置定语，表示被动，中文说“后来以……名义销售”，容易写成was sold。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What percentage of enterprise data goes unused?",
+   "options": [
+    "About thirty percent",
+    "Nearly seventy percent",
+    "About fifty percent"
+   ],
+   "answer": 1,
+   "explain": "The answer is in the first sentence, which states nearly seventy percent."
+  },
+  {
+   "q": "What does tokenization do that masking does not?",
+   "options": [
+    "It deletes all sensitive data",
+    "It removes certain data properties",
+    "It preserves properties for analytics and AI"
+   ],
+   "answer": 2,
+   "explain": "The answer is in sentence eight, which contrasts tokenization with masking."
+  }
+ ],
+ "recall_prompts": [
+  "What share of enterprise data goes unused?",
+  "How does tokenization differ from masking?",
+  "What two questions did the cloud move raise?"
+ ]
+}
