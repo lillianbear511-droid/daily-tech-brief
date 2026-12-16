@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-16-am",
+ "date": "2026-12-16",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+ "headline": "Cute robot Voxel aims to win homes before it can clean them",
+ "audio": "audio/2026-12-16-am-full.mp3",
+ "duration": 80.7,
+ "wpm": 141.3,
+ "script": "Tuesday Labs has built a small humanoid robot named Voxel that it wants to sell as a home assistant. Its first job will be tidying your home, doing pick-and-place work like robotic arms in warehouses. The catch is that Voxel is not ready to do that kind of work yet. What it can do now is charm people by showing emotions, such as dancing or offering fist bumps. Tuesday Labs hired a Pixar animator to design the robot's movements. Outside San Francisco's Ferry Building, passersby showed more interest than at similar demos. People wanted to touch it, fist-bump it, and take pictures with it. In New York City, other companies ask Tuesday Labs to bring the robot to holiday parties. The CEO learned at Boston Dynamics that people will always relate to robots. So she decided to lean into that reality instead of fighting it. Still, home robots are not very capable yet, and success rates remain low. Figure AI's robot made a bed correctly only sixty-seven percent of the time. Tuesday Labs is betting that better software from frontier labs will make its robot useful.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Tuesday Labs has built a small humanoid robot named Voxel that it wants to sell as a home assistant.",
+   "zh": "周二实验室造了一款名叫Voxel的小型人形机器人，打算把它作为家用助手来卖。",
+   "audio": "audio/2026-12-16-am-s1.mp3",
+   "duration": 7.1,
+   "focus": "link built a: buil-ta"
+  },
+  {
+   "id": 2,
+   "text": "Its first job will be tidying your home, doing pick-and-place work like robotic arms in warehouses.",
+   "zh": "它的第一份工作是整理你的家，做类似仓库机械臂那样的抓取和放置工作。",
+   "audio": "audio/2026-12-16-am-s2.mp3",
+   "duration": 7.0,
+   "focus": "final d in and: an-d"
+  },
+  {
+   "id": 3,
+   "text": "The catch is that Voxel is not ready to do that kind of work yet.",
+   "zh": "问题在于，Voxel目前还做不了这类工作。",
+   "audio": "audio/2026-12-16-am-s3.mp3",
+   "duration": 4.5,
+   "focus": "th in that: tongue between teeth"
+  },
+  {
+   "id": 4,
+   "text": "What it can do now is charm people by showing emotions, such as dancing or offering fist bumps.",
+   "zh": "它现在能做的是靠表达情绪来讨人喜欢，比如跳舞或者碰拳。",
+   "audio": "audio/2026-12-16-am-s4.mp3",
+   "duration": 7.0,
+   "focus": "final s in bumps: bump-s"
+  },
+  {
+   "id": 5,
+   "text": "Tuesday Labs hired a Pixar animator to design the robot's movements.",
+   "zh": "周二实验室请了一位皮克斯动画师来设计机器人的动作。",
+   "audio": "audio/2026-12-16-am-s5.mp3",
+   "duration": 5.3,
+   "focus": "link hired a: hire-da"
+  },
+  {
+   "id": 6,
+   "text": "Outside San Francisco's Ferry Building, passersby showed more interest than at similar demos.",
+   "zh": "在旧金山渡轮大厦外，路人对它的兴趣比在类似演示活动上更高。",
+   "audio": "audio/2026-12-16-am-s6.mp3",
+   "duration": 7.3,
+   "focus": "v in Voxel: top teeth on lip"
+  },
+  {
+   "id": 7,
+   "text": "People wanted to touch it, fist-bump it, and take pictures with it.",
+   "zh": "人们想摸它、跟它碰拳，还想和它合影。",
+   "audio": "audio/2026-12-16-am-s7.mp3",
+   "duration": 4.7,
+   "focus": "final t in it: hold the t"
+  },
+  {
+   "id": 8,
+   "text": "In New York City, other companies ask Tuesday Labs to bring the robot to holiday parties.",
+   "zh": "在纽约市，其他公司会请周二实验室把机器人带到节日派对上。",
+   "audio": "audio/2026-12-16-am-s8.mp3",
+   "duration": 6.5,
+   "focus": "link ask Tuesday: ask-tuesday"
+  },
+  {
+   "id": 9,
+   "text": "The CEO learned at Boston Dynamics that people will always relate to robots.",
+   "zh": "这位首席执行官在波士顿动力工作时明白，人们总会对机器人产生情感联结。",
+   "audio": "audio/2026-12-16-am-s9.mp3",
+   "duration": 6.0,
+   "focus": "th in that: tongue between teeth"
+  },
+  {
+   "id": 10,
+   "text": "So she decided to lean into that reality instead of fighting it.",
+   "zh": "所以她决定顺应这一现实，而不是去对抗它。",
+   "audio": "audio/2026-12-16-am-s10.mp3",
+   "duration": 4.4,
+   "focus": "link into that: in-to-that"
+  },
+  {
+   "id": 11,
+   "text": "Still, home robots are not very capable yet, and success rates remain low.",
+   "zh": "不过，家用机器人目前能力还很有限，成功率依然很低。",
+   "audio": "audio/2026-12-16-am-s11.mp3",
+   "duration": 6.3,
+   "focus": "final t in yet: hold the t"
+  },
+  {
+   "id": 12,
+   "text": "Figure AI's robot made a bed correctly only sixty-seven percent of the time.",
+   "zh": "Figure AI的机器人铺床的正确率只有百分之六十七。",
+   "audio": "audio/2026-12-16-am-s12.mp3",
+   "duration": 5.8,
+   "focus": "v in Figure: top teeth on lip"
+  },
+  {
+   "id": 13,
+   "text": "Tuesday Labs is betting that better software from frontier labs will make its robot useful.",
+   "zh": "周二实验室押注，前沿实验室更好的软件会让它的机器人变得实用。",
+   "audio": "audio/2026-12-16-am-s13.mp3",
+   "duration": 6.3,
+   "focus": "link will make: wil-make"
+  }
+ ],
+ "terms": [
+  {
+   "word": "humanoid",
+   "zh": "人形机器人",
+   "note": "指外形像人的机器人，有头、躯干和四肢。"
+  },
+  {
+   "word": "pick-and-place",
+   "zh": "抓取放置",
+   "note": "指机器人抓起一个物体再放到另一个位置的基本动作。"
+  },
+  {
+   "word": "teleoperated",
+   "zh": "远程操控的",
+   "note": "指由人在远处操作，而不是机器人自己行动。"
+  },
+  {
+   "word": "anthropomorphizing",
+   "zh": "拟人化",
+   "note": "指把人的情感和性格投射到机器人等非人对象上。"
+  },
+  {
+   "word": "frontier labs",
+   "zh": "前沿实验室",
+   "note": "指开发最先进人工智能模型的研究机构。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "将来时 will be doing",
+   "note": "用将来进行时说明计划中要持续做的事，中文常只说“会做”，容易漏掉be。"
+  },
+  {
+   "line": 4,
+   "point": "what引导的主语从句 What it can do",
+   "note": "what在从句中作do的宾语，整个从句作主语，中文习惯说“它能做的”，不要加that。"
+  },
+  {
+   "line": 9,
+   "point": "宾语从句 that people will always relate to robots",
+   "note": "that引导宾语从句，口语中常省略，但书面听力里要能听出从句边界。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is Voxel's first planned job?",
+   "options": [
+    "Tidying a home",
+    "Working in a warehouse",
+    "Dancing at parties"
+   ],
+   "answer": 0,
+   "explain": "答案在第二句，讲它的第一份工作是整理家。"
+  },
+  {
+   "q": "How often did Figure AI's robot make a bed correctly?",
+   "options": [
+    "About twenty percent of the time",
+    "About sixty-seven percent of the time",
+    "Almost every time"
+   ],
+   "answer": 1,
+   "explain": "答案在第十二句，提到百分之六十七。"
+  }
+ ],
+ "recall_prompts": [
+  "What can Voxel do now?",
+  "Why did the CEO lean into people's feelings about robots?",
+  "What is still missing for home robots?"
+ ]
+}

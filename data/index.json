@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T00:53:38",
+ "updated": "2026-12-16T14:00:54",
  "days": [
+  {
+   "id": "2026-12-16-am",
+   "date": "2026-12-16",
+   "slot": "am",
+   "headline": "Cute robot Voxel aims to win homes before it can clean them",
+   "source": "TECHCRUNCH",
+   "duration": 80.7,
+   "sentences": 13
+  },
   {
    "id": "2026-12-15-pm",
    "date": "2026-12-15",
