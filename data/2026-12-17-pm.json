@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-17-pm",
+ "date": "2026-12-17",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+ "headline": "Suno launches Spin, a remix tool that skips prompts",
+ "audio": "audio/2026-12-17-pm-full.mp3",
+ "duration": 96.4,
+ "wpm": 141.9,
+ "script": "Suno has launched a new feature called Spin that lets users remix AI music without writing prompts. The AI music company is best known for its prompt-based song creation platform. Spin moves away from that approach and lets users adjust instruments, musical style, and lyrics. Users can start with a preset mood, then add instruments, change the tempo, and tweak lyrics. They can make these changes with a slider, which controls intensity, or a quadrant, which changes style. Users can also remix a song they already created, then add it to their playlists. Under the hood, the feature uses Suno's v6 models, which generate a song from a prompt built from the user's choices. Prompting is not the main way to create in Spin, but users can still add an element that way. Suno's chief product officer says Spin solves the blank canvas problem for users who do not know where to start. He says Spin gives near-real-time feedback as users tweak a sound, unlike GarageBand and earlier tools. The feature also helps people who lack the words to describe a sound, which could put them off prompting. Suno plans a new label that separates tracks with more human involvement from tracks made entirely by AI. Spin will be available on Android and iOS to all users, with an allowance separate from song generation credits.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Suno has launched a new feature called Spin that lets users remix AI music without writing prompts.",
+   "zh": "Suno 推出了一项名为 Spin 的新功能，让用户不用写提示词就能重新混编 AI 音乐。",
+   "audio": "audio/2026-12-17-pm-s1.mp3",
+   "duration": 7.6,
+   "focus": "link \"launched a\" — say it as one sound"
+  },
+  {
+   "id": 2,
+   "text": "The AI music company is best known for its prompt-based song creation platform.",
+   "zh": "这家 AI 音乐公司最出名的是靠提示词生成歌曲的平台。",
+   "audio": "audio/2026-12-17-pm-s2.mp3",
+   "duration": 5.7,
+   "focus": "say the th in \"The\" and \"its\""
+  },
+  {
+   "id": 3,
+   "text": "Spin moves away from that approach and lets users adjust instruments, musical style, and lyrics.",
+   "zh": "Spin 不再走这条路，而是让用户调整乐器、音乐风格和歌词。",
+   "audio": "audio/2026-12-17-pm-s3.mp3",
+   "duration": 6.9,
+   "focus": "keep the final s in \"instruments\""
+  },
+  {
+   "id": 4,
+   "text": "Users can start with a preset mood, then add instruments, change the tempo, and tweak lyrics.",
+   "zh": "用户可以先选一个预设情绪，然后加乐器、改速度、调歌词。",
+   "audio": "audio/2026-12-17-pm-s4.mp3",
+   "duration": 6.9,
+   "focus": "keep the final d in \"mood\" and \"add\""
+  },
+  {
+   "id": 5,
+   "text": "They can make these changes with a slider, which controls intensity, or a quadrant, which changes style.",
+   "zh": "这些调整可以用控制强弱的滑块，也可以用改变风格的象限来完成。",
+   "audio": "audio/2026-12-17-pm-s5.mp3",
+   "duration": 7.4,
+   "focus": "keep the final r in \"slider\""
+  },
+  {
+   "id": 6,
+   "text": "Users can also remix a song they already created, then add it to their playlists.",
+   "zh": "用户还可以重新混编自己已经做好的歌，然后把它加进播放列表。",
+   "audio": "audio/2026-12-17-pm-s6.mp3",
+   "duration": 5.8,
+   "focus": "link \"add it\" — say it as one sound"
+  },
+  {
+   "id": 7,
+   "text": "Under the hood, the feature uses Suno's v6 models, which generate a song from a prompt built from the user's choices.",
+   "zh": "在底层，这项功能用的是 Suno 的 v6 模型，模型会根据用户的选择生成提示词，再据此生成歌曲。",
+   "audio": "audio/2026-12-17-pm-s7.mp3",
+   "duration": 8.8,
+   "focus": "say the v in \"v6\" with your teeth on your lip"
+  },
+  {
+   "id": 8,
+   "text": "Prompting is not the main way to create in Spin, but users can still add an element that way.",
+   "zh": "在 Spin 里，提示词不是主要的创作方式，但用户仍然可以用它添加某个元素。",
+   "audio": "audio/2026-12-17-pm-s8.mp3",
+   "duration": 6.3,
+   "focus": "keep the final t in \"element\""
+  },
+  {
+   "id": 9,
+   "text": "Suno's chief product officer says Spin solves the blank canvas problem for users who do not know where to start.",
+   "zh": "Suno 的首席产品官说，Spin 解决了“空白画布”问题，帮那些不知道从哪开始的用户起步。",
+   "audio": "audio/2026-12-17-pm-s9.mp3",
+   "duration": 7.8,
+   "focus": ""
+  },
+  {
+   "id": 10,
+   "text": "He says Spin gives near-real-time feedback as users tweak a sound, unlike GarageBand and earlier tools.",
+   "zh": "他说，用户在调整声音时，Spin 能给出近乎实时的反馈，这一点和 GarageBand 等早期工具不同。",
+   "audio": "audio/2026-12-17-pm-s10.mp3",
+   "duration": 7.9,
+   "focus": "keep the final d in \"sound\""
+  },
+  {
+   "id": 11,
+   "text": "The feature also helps people who lack the words to describe a sound, which could put them off prompting.",
+   "zh": "这项功能也帮到了那些说不出该怎么形容声音的人，他们原本可能因此不愿用提示词。",
+   "audio": "audio/2026-12-17-pm-s11.mp3",
+   "duration": 6.9,
+   "focus": "keep the final s in \"words\""
+  },
+  {
+   "id": 12,
+   "text": "Suno plans a new label that separates tracks with more human involvement from tracks made entirely by AI.",
+   "zh": "Suno 计划推出一个新标签，把人工参与更多的曲目和完全由 AI 生成的曲目区分开。",
+   "audio": "audio/2026-12-17-pm-s12.mp3",
+   "duration": 7.6,
+   "focus": "say the th in \"that\" and \"with\""
+  },
+  {
+   "id": 13,
+   "text": "Spin will be available on Android and iOS to all users, with an allowance separate from song generation credits.",
+   "zh": "Spin 将在 Android 和 iOS 上向所有用户开放，其额度与歌曲生成点数分开计算。",
+   "audio": "audio/2026-12-17-pm-s13.mp3",
+   "duration": 8.1,
+   "focus": "keep the final s in \"credits\""
+  }
+ ],
+ "terms": [
+  {
+   "word": "prompt",
+   "zh": "提示词",
+   "note": "用户写给 AI 的一段文字指令，用来描述想要的歌曲。"
+  },
+  {
+   "word": "remix",
+   "zh": "重新混编",
+   "note": "在已有歌曲的基础上改动乐器、风格或歌词，做出新版本。"
+  },
+  {
+   "word": "preset",
+   "zh": "预设",
+   "note": "软件提前配好的一组参数，用户直接选用，不用从零设置。"
+  },
+  {
+   "word": "slider",
+   "zh": "滑块",
+   "note": "界面上可以左右拖动、用来调强弱的控件。"
+  },
+  {
+   "word": "credits",
+   "zh": "点数",
+   "note": "账户里用来兑换生成次数的额度，用完需要再买或再等。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has launched",
+   "note": "新闻标题式说法，强调发布这件事已经完成、现在有效；中文常说“推出了”，容易漏掉 has。"
+  },
+  {
+   "line": 5,
+   "point": "非限制性定语从句 which controls intensity",
+   "note": "which 指代前面的 slider，补充说明它的作用；中文习惯另起一句，容易把 which 误当成指整句。"
+  },
+  {
+   "line": 11,
+   "point": "介词短语作后置定语 who lack the words",
+   "note": "who 引导的从句修饰 people，说明是哪一类人；中文要把定语放到名词前面，顺序正好相反。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the main change Spin brings?",
+   "options": [
+    "Users remix music by adjusting controls instead of writing prompts",
+    "Users can only generate songs from text prompts",
+    "Users must pay extra to use the feature"
+   ],
+   "answer": 0,
+   "explain": "答案在第一句和第三句，Spin 让用户通过调整乐器、风格和歌词来混编，而不是写提示词。"
+  },
+  {
+   "q": "How is the Spin allowance handled?",
+   "options": [
+    "It is the same as song generation credits",
+    "It is only given to paying subscribers",
+    "It is separate from song generation credits and depends on the plan"
+   ],
+   "answer": 2,
+   "explain": "答案在最后一句，额度与歌曲生成点数分开，并按订阅方案分配。"
+  }
+ ],
+ "recall_prompts": [
+  "What is Spin and how does it differ from prompt-based creation?",
+  "What problem does Suno say Spin solves?",
+  "How will users get Spin access and allowance?"
+ ]
+}
