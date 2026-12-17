@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-17-am",
+ "date": "2026-12-17",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+ "headline": "Apple quietly lets Vision Pro fade, retail staff say",
+ "audio": "audio/2026-12-17-am-full.mp3",
+ "duration": 74.0,
+ "wpm": 130.5,
+ "script": "Apple is quietly letting its Vision Pro headset fade away. The device was once supposed to be the next iPhone. Bloomberg store checks found only three of Apple's 269 US stores let customers order it online for pickup. Even those locations will not have any units until February. One retail employee said it honestly feels like a dead product. Bloomberg also reports that Apple has largely stopped developing new Vision Pro hardware. Engineers have been moved to smart glasses and Siri instead. The headset launched at Apple's developer conference in 2023, after about eight years of work. Its battery pack weighs nearly one pound and hangs off the head. The market has been kinder to smart glasses that look like ordinary glasses. Meta sold more than seven million Ray-Ban and Oakley AI frames last year. Snap's Specs, priced at two thousand one hundred ninety-five dollars, got a rough reception at launch. Its CEO has been coy about how preorders are going.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Apple is quietly letting its Vision Pro headset fade away.",
+   "zh": "苹果正在悄悄让Vision Pro头显淡出市场。",
+   "audio": "audio/2026-12-17-am-s1.mp3",
+   "duration": 4.3,
+   "focus": ""
+  },
+  {
+   "id": 2,
+   "text": "The device was once supposed to be the next iPhone.",
+   "zh": "这款设备曾被寄予厚望，要成为下一款iPhone。",
+   "audio": "audio/2026-12-17-am-s2.mp3",
+   "duration": 3.6,
+   "focus": "link the next: the next"
+  },
+  {
+   "id": 3,
+   "text": "Bloomberg store checks found only three of Apple's 269 US stores let customers order it online for pickup.",
+   "zh": "彭博社的门店调查发现，苹果在美国的269家门店中，只有三家允许顾客线上下单到店取货。",
+   "audio": "audio/2026-12-17-am-s3.mp3",
+   "duration": 9.1,
+   "focus": "final s in stores"
+  },
+  {
+   "id": 4,
+   "text": "Even those locations will not have any units until February.",
+   "zh": "就连这几家门店也要到二月才有货。",
+   "audio": "audio/2026-12-17-am-s4.mp3",
+   "duration": 4.8,
+   "focus": "final t in not"
+  },
+  {
+   "id": 5,
+   "text": "One retail employee said it honestly feels like a dead product.",
+   "zh": "一名零售员工说，这 honestly 感觉就像一款已经死掉的产品。",
+   "audio": "audio/2026-12-17-am-s5.mp3",
+   "duration": 4.5,
+   "focus": ""
+  },
+  {
+   "id": 6,
+   "text": "Bloomberg also reports that Apple has largely stopped developing new Vision Pro hardware.",
+   "zh": "彭博社还报道称，苹果已基本停止开发新的Vision Pro硬件。",
+   "audio": "audio/2026-12-17-am-s6.mp3",
+   "duration": 6.5,
+   "focus": "final d in stopped"
+  },
+  {
+   "id": 7,
+   "text": "Engineers have been moved to smart glasses and Siri instead.",
+   "zh": "工程师们则被调去做智能眼镜和Siri。",
+   "audio": "audio/2026-12-17-am-s7.mp3",
+   "duration": 4.5,
+   "focus": "link moved to: move-to"
+  },
+  {
+   "id": 8,
+   "text": "The headset launched at Apple's developer conference in 2023, after about eight years of work.",
+   "zh": "这款头显于2023年在苹果开发者大会上发布，此前研发了大约八年。",
+   "audio": "audio/2026-12-17-am-s8.mp3",
+   "duration": 7.1,
+   "focus": "final d in launched"
+  },
+  {
+   "id": 9,
+   "text": "Its battery pack weighs nearly one pound and hangs off the head.",
+   "zh": "它的电池组重近一磅，挂在头部外面。",
+   "audio": "audio/2026-12-17-am-s9.mp3",
+   "duration": 4.6,
+   "focus": "final d in pound"
+  },
+  {
+   "id": 10,
+   "text": "The market has been kinder to smart glasses that look like ordinary glasses.",
+   "zh": "市场对看起来像普通眼镜的智能眼镜要友好得多。",
+   "audio": "audio/2026-12-17-am-s10.mp3",
+   "duration": 5.3,
+   "focus": "the th in that"
+  },
+  {
+   "id": 11,
+   "text": "Meta sold more than seven million Ray-Ban and Oakley AI frames last year.",
+   "zh": "Meta去年售出了七百多万副雷朋和欧克利AI眼镜。",
+   "audio": "audio/2026-12-17-am-s11.mp3",
+   "duration": 5.4,
+   "focus": "final d in sold"
+  },
+  {
+   "id": 12,
+   "text": "Snap's Specs, priced at two thousand one hundred ninety-five dollars, got a rough reception at launch.",
+   "zh": "Snap定价两千一百九十五美元的Specs在发布时反响不佳。",
+   "audio": "audio/2026-12-17-am-s12.mp3",
+   "duration": 7.4,
+   "focus": "final t in got"
+  },
+  {
+   "id": 13,
+   "text": "Its CEO has been coy about how preorders are going.",
+   "zh": "该公司CEO对预订情况一直含糊其辞。",
+   "audio": "audio/2026-12-17-am-s13.mp3",
+   "duration": 4.3,
+   "focus": "link how preorders: how-preorders"
+  }
+ ],
+ "terms": [
+  {
+   "word": "headset",
+   "zh": "头显",
+   "note": "戴在头上、把画面直接送到眼前的设备。"
+  },
+  {
+   "word": "hardware",
+   "zh": "硬件",
+   "note": "指设备本身的实体部件，而不是里面的软件。"
+  },
+  {
+   "word": "smart glasses",
+   "zh": "智能眼镜",
+   "note": "外形像普通眼镜、但能显示信息或运行AI的眼镜。"
+  },
+  {
+   "word": "preorder",
+   "zh": "预订",
+   "note": "产品正式开卖前先下单，之后才发货。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 6,
+   "point": "现在完成时 has stopped",
+   "note": "强调到现在为止已经停止，中文常说“已经停了”而容易漏掉has。"
+  },
+  {
+   "line": 7,
+   "point": "现在完成时被动 have been moved",
+   "note": "工程师是被调走的，中文容易写成主动语态，漏掉been。"
+  },
+  {
+   "line": 10,
+   "point": "现在完成时 has been kinder",
+   "note": "表示从过去到现在的整体态度，中文习惯用“一直”而不用have。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many Apple US stores let customers order the Vision Pro online for pickup?",
+   "options": [
+    "Three",
+    "Twenty-nine",
+    "Two hundred sixty-nine"
+   ],
+   "answer": 0,
+   "explain": "答案在第三句，彭博社的门店调查给出了这个数字。"
+  },
+  {
+   "q": "Where have Apple's engineers been moved?",
+   "options": [
+    "To the Vision Pro team",
+    "To smart glasses and Siri",
+    "To retail stores"
+   ],
+   "answer": 1,
+   "explain": "答案在第七句，说明工程师被调去做智能眼镜和Siri。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
