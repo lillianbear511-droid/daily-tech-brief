@@ -1,0 +1,136 @@
+{
+ "headline": "AdvancedMD takes healthcare software offline over security concern",
+ "lines": [
+  {
+   "en": "AdvancedMD has taken its healthcare software offline for a second day over a security concern.",
+   "zh": "由于存在安全隐患，AdvancedMD已将旗下医疗软件下线，目前已进入第二天。",
+   "focus": "link 'taken its' — say takenits"
+  },
+  {
+   "en": "The cloud-based company serves about sixty-five thousand practitioners across more than fourteen thousand US medical practices.",
+   "zh": "这家云端公司为美国一万四千多家医疗机构的大约六万五千名执业医生提供服务。",
+   "focus": "final -s in practices"
+  },
+  {
+   "en": "Its electronic health records software, or EHR, stores patient medical histories and is now unavailable.",
+   "zh": "它的电子健康记录软件（EHR）用于存储病人的病历，目前无法使用。",
+   "focus": "th sound in health"
+  },
+  {
+   "en": "The company's e-prescribing, telehealth, patient portals, and scheduling services are also down.",
+   "zh": "该公司的电子处方、远程医疗、患者门户和预约排班服务也全部中断。",
+   "focus": "final -s in portals"
+  },
+  {
+   "en": "The company began investigating errors on Wednesday, December sixteenth, when users ran reports.",
+   "zh": "公司于12月16日星期三开始调查用户运行报表时出现的错误。",
+   "focus": "th sound in sixteenth"
+  },
+  {
+   "en": "The next day, it said its systems were temporarily offline while the team looked into a security concern.",
+   "zh": "第二天，公司表示系统暂时下线，团队正在调查一起安全隐患。",
+   "focus": "link 'looked into' — say lookedinto"
+  },
+  {
+   "en": "Sign-ins are paused as a precaution, and there is no restoration time yet.",
+   "zh": "登录已作为预防措施暂停，目前还没有恢复时间。",
+   "focus": "final -s in systems"
+  },
+  {
+   "en": "The company later said it expected systems to stay offline until at least the end of business on December eighteenth.",
+   "zh": "公司随后表示，预计系统至少要下线到12月18日营业结束。",
+   "focus": "th sound in eighteenth"
+  },
+  {
+   "en": "On Reddit, affected clinicians are sharing tips for managing their practices.",
+   "zh": "在Reddit上，受影响的临床医生正在分享维持诊所运转的办法。",
+   "focus": "final -s in tips"
+  },
+  {
+   "en": "Suggestions include printing schedules, using Google Docs for documentation, and switching to temporary billing and prescribing alternatives.",
+   "zh": "建议包括打印排班表、用谷歌文档记录病历，以及改用临时的计费和处方替代方案。",
+   "focus": "final -s in alternatives"
+  },
+  {
+   "en": "Redox, a healthcare data integration platform, has disabled its connections to AdvancedMD as a precaution.",
+   "zh": "医疗数据整合平台Redox已作为预防措施切断了与AdvancedMD的连接。",
+   "focus": "v versus w in Redox"
+  },
+  {
+   "en": "That means some third-party integrations could stay unavailable even after AdvancedMD restores its systems.",
+   "zh": "这意味着即使AdvancedMD恢复系统，部分第三方集成服务仍可能无法使用。",
+   "focus": "th sound in third"
+  }
+ ],
+ "terms": [
+  {
+   "word": "electronic health records (EHR)",
+   "zh": "电子健康记录",
+   "note": "指医生在电脑里保存的病人病历和诊疗信息，这里指AdvancedMD的这套软件。"
+  },
+  {
+   "word": "telehealth",
+   "zh": "远程医疗",
+   "note": "指医生通过视频或网络给病人看诊，而不是面对面。"
+  },
+  {
+   "word": "patient portal",
+   "zh": "患者门户",
+   "note": "指病人登录后查看预约、检验结果和病历的在线入口。"
+  },
+  {
+   "word": "third-party integration",
+   "zh": "第三方集成",
+   "note": "指其他公司的软件接入AdvancedMD系统、互相交换数据的功能。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has taken ... offline",
+   "note": "用现在完成时强调下线这件事从过去持续到现在，中文说“已经下线”时容易漏掉has。"
+  },
+  {
+   "line": 6,
+   "point": "过去进行时 were temporarily offline",
+   "note": "描述当时正在发生的状态，中文常直接说“暂时下线”，容易丢掉were。"
+  },
+  {
+   "line": 12,
+   "point": "even after 引导的时间状语从句",
+   "note": "even after后面接完整句子，表示“即使……之后”，中文习惯说“即使恢复后”，容易漏掉even。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many practitioners use AdvancedMD's software?",
+   "options": [
+    "About six thousand five hundred",
+    "About sixty-five thousand",
+    "About fourteen thousand"
+   ],
+   "answer": 1,
+   "explain": "答案在第二句，提到大约六万五千名执业医生。"
+  },
+  {
+   "q": "What did Redox do as a precaution?",
+   "options": [
+    "It printed out schedules",
+    "It switched to temporary billing",
+    "It disabled its connections to AdvancedMD"
+   ],
+   "answer": 2,
+   "explain": "答案在第十一句，Redox切断了与AdvancedMD的连接。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "AdvancedMD has taken its healthcare software offline for a second day over a security concern. The cloud-based company serves about sixty-five thousand practitioners across more than fourteen thousand US medical practices. Its electronic health records software, or EHR, stores patient medical histories and is now unavailable. The company's e-prescribing, telehealth, patient portals, and scheduling services are also down. The company began investigating errors on Wednesday, December sixteenth, when users ran reports. The next day, it said its systems were temporarily offline while the team looked into a security concern. Sign-ins are paused as a precaution, and there is no restoration time yet. The company later said it expected systems to stay offline until at least the end of business on December eighteenth. On Reddit, affected clinicians are sharing tips for managing their practices. Suggestions include printing schedules, using Google Docs for documentation, and switching to temporary billing and prescribing alternatives. Redox, a healthcare data integration platform, has disabled its connections to AdvancedMD as a precaution. That means some third-party integrations could stay unavailable even after AdvancedMD restores its systems.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+ "date": "2026-12-18",
+ "slot": "pm"
+}
