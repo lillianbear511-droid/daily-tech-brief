@@ -1,0 +1,146 @@
+{
+ "headline": "Lutnick plans rule to disable chips smuggled into China",
+ "lines": [
+  {
+   "en": "Commerce Secretary Howard Lutnick says he will require chip makers to disable export-restricted chips that reach China.",
+   "zh": "商务部长霍华德·卢特尼克表示，他将要求芯片制造商让进入中国的出口受限芯片停止工作。",
+   "focus": "final s in says"
+  },
+  {
+   "en": "He made the plan public during a contentious Senate hearing on Thursday.",
+   "zh": "他在周四一场气氛紧张的参议院听证会上公开了这一计划。",
+   "focus": "th in Thursday"
+  },
+  {
+   "en": "The hearing focused on how Nvidia's most powerful restricted AI chips ended up in China.",
+   "zh": "听证会的焦点是英伟达最强大的受限人工智能芯片如何流入了中国。",
+   "focus": "link ended up"
+  },
+  {
+   "en": "Lutnick said his department would soon require all chip makers to track the physical locations of restricted chips.",
+   "zh": "卢特尼克说，他的部门很快将要求所有芯片制造商追踪受限芯片的实际位置。",
+   "focus": "final d in would"
+  },
+  {
+   "en": "If those chips enter China, the system would make them stop functioning.",
+   "zh": "如果这些芯片进入中国，系统就会让它们停止运行。",
+   "focus": "link enter China"
+  },
+  {
+   "en": "He described a rule requiring chip companies to add software like a GPS tracker.",
+   "zh": "他描述了一项规定，要求芯片公司在产品中加入类似GPS定位器的软件。",
+   "focus": "v in software"
+  },
+  {
+   "en": "When a chip goes to China, it bricks and shuts down, he said.",
+   "zh": "他说，芯片一旦运往中国，就会被锁死并关机。",
+   "focus": "final s in bricks"
+  },
+  {
+   "en": "He expects the rule to appear over the next month.",
+   "zh": "他预计这项规定会在下个月内出台。",
+   "focus": "link next month"
+  },
+  {
+   "en": "Hours later, he named Nvidia as one company that should deliver this technology.",
+   "zh": "几小时后，他点名英伟达，认为该公司应当提供这项技术。",
+   "focus": "final d in named"
+  },
+  {
+   "en": "He said smuggling is happening and the department has limited resources to stop it.",
+   "zh": "他说，走私确实在发生，而商务部资源有限，无法全部阻止。",
+   "focus": "link has limited"
+  },
+  {
+   "en": "Nvidia already requires non-US neocloud providers to include its Fleet Intelligence software.",
+   "zh": "英伟达已经要求非美国的云服务商安装其Fleet Intelligence软件。",
+   "focus": "final s in providers"
+  },
+  {
+   "en": "That software can track Nvidia hardware during a government audit, but audits need government staff.",
+   "zh": "该软件可以在政府审计时追踪英伟达硬件，但审计需要政府人员来做。",
+   "focus": "link need government"
+  },
+  {
+   "en": "Lutnick's plan would use automatic technology instead, and it would cover chip companies at large.",
+   "zh": "卢特尼克的计划则会改用自动技术，而且将适用于所有芯片公司。",
+   "focus": "link at large"
+  }
+ ],
+ "terms": [
+  {
+   "word": "brick",
+   "zh": "锁死",
+   "note": "指通过软件让设备彻底无法使用，像一块砖头一样。"
+  },
+  {
+   "word": "export-restricted",
+   "zh": "出口受限",
+   "note": "指美国政府不允许自由出口到某些国家的芯片。"
+  },
+  {
+   "word": "neocloud",
+   "zh": "新型云服务商",
+   "note": "指专门提供GPU算力的新兴云服务公司。"
+  },
+  {
+   "word": "audit",
+   "zh": "审计",
+   "note": "指政府检查企业设备实际在什么位置。"
+  },
+  {
+   "word": "false positive",
+   "zh": "误报",
+   "note": "指系统错误地判断芯片进入了受限地区。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "how 引导的宾语从句",
+   "note": "介词 on 后面接 how 从句说明焦点内容，中文习惯直接说“焦点是……”，容易漏掉 how。"
+  },
+  {
+   "line": 5,
+   "point": "if 条件句加 would",
+   "note": "这里用 would 表示假设性的结果，不是过去时；中文说“就会”，不需要时态标记。"
+  },
+  {
+   "line": 11,
+   "point": "require sb to do",
+   "note": "require 后接宾语加不定式，中文说“要求某人做某事”，容易误写成 require sb doing。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What would happen to a restricted chip that enters China under the proposed rule?",
+   "options": [
+    "It would be reported to Congress",
+    "It would stop working",
+    "It would be sold at a lower price"
+   ],
+   "answer": 1,
+   "explain": "答案在第六、七句，芯片进入中国就会被锁死并关机。"
+  },
+  {
+   "q": "What is the main difference between Nvidia's current software and Lutnick's plan?",
+   "options": [
+    "Nvidia's software is optional for all buyers",
+    "Lutnick's plan relies on government audits",
+    "Lutnick's plan uses automatic technology instead of government enforcement"
+   ],
+   "answer": 2,
+   "explain": "答案在第十二、十三句，现有软件要靠政府审计，而新计划用自动技术代替政府执法。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "Commerce Secretary Howard Lutnick says he will require chip makers to disable export-restricted chips that reach China. He made the plan public during a contentious Senate hearing on Thursday. The hearing focused on how Nvidia's most powerful restricted AI chips ended up in China. Lutnick said his department would soon require all chip makers to track the physical locations of restricted chips. If those chips enter China, the system would make them stop functioning. He described a rule requiring chip companies to add software like a GPS tracker. When a chip goes to China, it bricks and shuts down, he said. He expects the rule to appear over the next month. Hours later, he named Nvidia as one company that should deliver this technology. He said smuggling is happening and the department has limited resources to stop it. Nvidia already requires non-US neocloud providers to include its Fleet Intelligence software. That software can track Nvidia hardware during a government audit, but audits need government staff. Lutnick's plan would use automatic technology instead, and it would cover chip companies at large.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+ "date": "2026-12-18",
+ "slot": "am"
+}
