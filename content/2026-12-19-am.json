@@ -1,0 +1,146 @@
+{
+ "headline": "Investor says AI security risk is low",
+ "lines": [
+  {
+   "en": "AI security risk is low, says Andreessen Horowitz investor Martin Casado.",
+   "zh": "安德森·霍洛维茨的投资人马丁·卡萨多表示，AI安全风险很低。",
+   "focus": ""
+  },
+  {
+   "en": "He says anyone can now be the world's best hacker, but anyone can also be the best defender.",
+   "zh": "他说，现在任何人都能成为世界上最好的黑客，但任何人也能成为最好的防御者。",
+   "focus": "link \"best hacker\" smoothly"
+  },
+  {
+   "en": "The industry, he says, is well equipped to handle this.",
+   "zh": "他说，这个行业完全有能力应对这个问题。",
+   "focus": ""
+  },
+  {
+   "en": "Casado is well placed to judge, because his background is in cybersecurity.",
+   "zh": "卡萨多很有资格判断，因为他的背景就是网络安全。",
+   "focus": "final d in \"placed\" and \"judge\""
+  },
+  {
+   "en": "Before becoming a venture capitalist, he worked on distributed computing systems for the Department of Defense.",
+   "zh": "在成为风险投资人之前，他在美国国防部从事分布式计算系统的工作。",
+   "focus": ""
+  },
+  {
+   "en": "Distributed computing means many machines share one job.",
+   "zh": "分布式计算是指多台机器共同完成一项任务。",
+   "focus": "final d in \"Distributed\""
+  },
+  {
+   "en": "He also invented software-defined networking, a way to control networks with software.",
+   "zh": "他还发明了软件定义网络，也就是用软件来管理网络的一种方式。",
+   "focus": ""
+  },
+  {
+   "en": "He points to the early internet for comparison.",
+   "zh": "他拿早期的互联网作对比。",
+   "focus": "link \"points to\""
+  },
+  {
+   "en": "Back then, tens of billions of dollars of damage had already been done.",
+   "zh": "当时，已经造成了数百亿美元的损失。",
+   "focus": "link \"been done\""
+  },
+  {
+   "en": "The internet made every sociopath your neighbor, but it did not make every defender your neighbor.",
+   "zh": "互联网让每个反社会者都成了你的邻居，却没有让每个防御者成为你的邻居。",
+   "focus": ""
+  },
+  {
+   "en": "He cites the Morris Worm in nineteen eighty-eight, which took down universities and hospitals.",
+   "zh": "他举了一九八八年的莫里斯蠕虫为例，它让大学和医院瘫痪。",
+   "focus": "link \"Worm in\""
+  },
+  {
+   "en": "He compares today's attacks to the Y2K problem, when patching systems caused downtime.",
+   "zh": "他把今天的攻击比作千年虫问题，当时修补系统造成了停机。",
+   "focus": ""
+  },
+  {
+   "en": "He warns that he is not an expert on other risks, such as AI-powered bioweapons.",
+   "zh": "他提醒说，自己并不是其他风险的专家，比如AI驱动的生物武器。",
+   "focus": "link \"not an expert\""
+  }
+ ],
+ "terms": [
+  {
+   "word": "cybersecurity",
+   "zh": "网络安全",
+   "note": "指保护计算机系统和网络免受攻击。"
+  },
+  {
+   "word": "distributed computing",
+   "zh": "分布式计算",
+   "note": "指多台计算机分工协作完成同一项计算任务。"
+  },
+  {
+   "word": "software-defined networking",
+   "zh": "软件定义网络",
+   "note": "指用软件而不是专用硬件来管理和控制网络。"
+  },
+  {
+   "word": "Morris Worm",
+   "zh": "莫里斯蠕虫",
+   "note": "一九八八年的一种计算机蠕虫病毒，曾导致大量系统瘫痪。"
+  },
+  {
+   "word": "bioweapons",
+   "zh": "生物武器",
+   "note": "指利用病原体等生物手段制造的武器。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 4,
+   "point": "be well placed to do",
+   "note": "表示“很有条件做某事”，中文常说“有资格”，容易漏掉 be 动词。"
+  },
+  {
+   "line": 8,
+   "point": "现在完成时 had already been done",
+   "note": "过去完成时的被动语态，表示在过去某个时间点之前已经完成，中文容易漏掉 had 和 been。"
+  },
+  {
+   "line": 11,
+   "point": "非限制性定语从句 which took down",
+   "note": "which 指代前面的莫里斯蠕虫，中文习惯另起一句，容易漏掉 which。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does Casado say about AI and hacking?",
+   "options": [
+    "Only experts can be top hackers.",
+    "Anyone can be a top hacker or a top defender.",
+    "AI has made hacking impossible."
+   ],
+   "answer": 1,
+   "explain": "答案在第二句，他说任何人都能成为最好的黑客，也能成为最好的防御者。"
+  },
+  {
+   "q": "What does Casado compare today's AI attacks to?",
+   "options": [
+    "The Morris Worm",
+    "The early internet",
+    "The Y2K problem"
+   ],
+   "answer": 2,
+   "explain": "答案在第十二句，他把今天的攻击比作千年虫问题。"
+  }
+ ],
+ "recall_prompts": [
+  "What is Casado's main claim about AI security?",
+  "Why is he qualified to judge?",
+  "What caveat does he add?"
+ ],
+ "script": "AI security risk is low, says Andreessen Horowitz investor Martin Casado. He says anyone can now be the world's best hacker, but anyone can also be the best defender. The industry, he says, is well equipped to handle this. Casado is well placed to judge, because his background is in cybersecurity. Before becoming a venture capitalist, he worked on distributed computing systems for the Department of Defense. Distributed computing means many machines share one job. He also invented software-defined networking, a way to control networks with software. He points to the early internet for comparison. Back then, tens of billions of dollars of damage had already been done. The internet made every sociopath your neighbor, but it did not make every defender your neighbor. He cites the Morris Worm in nineteen eighty-eight, which took down universities and hospitals. He compares today's attacks to the Y2K problem, when patching systems caused downtime. He warns that he is not an expert on other risks, such as AI-powered bioweapons.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+ "date": "2026-12-19",
+ "slot": "am"
+}

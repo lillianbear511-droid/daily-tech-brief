@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T01:46:31",
+ "updated": "2026-12-19T10:20:20",
  "days": [
+  {
+   "id": "2026-12-19-am",
+   "date": "2026-12-19",
+   "slot": "am",
+   "headline": "Investor says AI security risk is low",
+   "source": "TECHCRUNCH",
+   "duration": 76.9,
+   "sentences": 13
+  },
   {
    "id": "2026-12-18-pm",
    "date": "2026-12-18",
