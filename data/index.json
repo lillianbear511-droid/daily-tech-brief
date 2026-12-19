@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T10:20:20",
+ "updated": "2026-12-20T01:56:37",
  "days": [
+  {
+   "id": "2026-12-19-pm",
+   "date": "2026-12-19",
+   "slot": "pm",
+   "headline": "EFF urges Google to let all users turn off AI in Search",
+   "source": "TECHCRUNCH",
+   "duration": 76.9,
+   "sentences": 13
+  },
   {
    "id": "2026-12-19-am",
    "date": "2026-12-19",

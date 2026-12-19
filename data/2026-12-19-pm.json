@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-19-pm",
+ "date": "2026-12-19",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+ "headline": "EFF urges Google to let all users turn off AI in Search",
+ "audio": "audio/2026-12-19-pm-full.mp3",
+ "duration": 76.9,
+ "wpm": 133.4,
+ "script": "The Electronic Frontier Foundation is asking Google to let every user turn off AI in Search. The group also released a browser extension that removes AI overviews from Google and Bing. An AI overview is a summary that Google writes at the top of results. The extension is called Just the Links and works in Chrome, Safari, Firefox, and Edge. It also works on mobile in Firefox and Safari. The EFF says the extension blocks the summaries and does not collect user data. The group calls this a stopgap, because only frustrated users will install it. Built-in browser settings would reach far more people. Google previously said AI and Search were too deeply integrated to separate. But the EFF says Google's settlement with the FTC undercuts that claim. In that one billion dollar settlement, Google agreed to let schools disable AI features. The EFF wants a similar setting for everyone, with no install and no login. It also says Google is using Search to lock users into its own ecosystem.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "The Electronic Frontier Foundation is asking Google to let every user turn off AI in Search.",
+   "zh": "电子前哨基金会正在要求谷歌允许所有用户关闭搜索中的AI功能。",
+   "audio": "audio/2026-12-19-pm-s1.mp3",
+   "duration": 7.1,
+   "focus": "Link \"turn off\" as one phrase."
+  },
+  {
+   "id": 2,
+   "text": "The group also released a browser extension that removes AI overviews from Google and Bing.",
+   "zh": "该组织还发布了一款浏览器扩展程序，可以移除谷歌和必应中的AI摘要。",
+   "audio": "audio/2026-12-19-pm-s2.mp3",
+   "duration": 6.6,
+   "focus": "Final -s in \"removes\" and \"overviews\"."
+  },
+  {
+   "id": 3,
+   "text": "An AI overview is a summary that Google writes at the top of results.",
+   "zh": "AI摘要就是谷歌写在搜索结果顶部的一段概述。",
+   "audio": "audio/2026-12-19-pm-s3.mp3",
+   "duration": 5.3,
+   "focus": "The th sound in \"the\" and \"that\"."
+  },
+  {
+   "id": 4,
+   "text": "The extension is called Just the Links and works in Chrome, Safari, Firefox, and Edge.",
+   "zh": "这款扩展名为Just the Links，可在Chrome、Safari、Firefox和Edge中使用。",
+   "audio": "audio/2026-12-19-pm-s4.mp3",
+   "duration": 7.1,
+   "focus": "Final -s in \"Links\" and \"works\"."
+  },
+  {
+   "id": 5,
+   "text": "It also works on mobile in Firefox and Safari.",
+   "zh": "它在移动端的Firefox和Safari上也能使用。",
+   "audio": "audio/2026-12-19-pm-s5.mp3",
+   "duration": 3.9,
+   "focus": "Link \"works on\" smoothly."
+  },
+  {
+   "id": 6,
+   "text": "The EFF says the extension blocks the summaries and does not collect user data.",
+   "zh": "电子前哨基金会表示，该扩展会屏蔽这些摘要，并且不会收集用户数据。",
+   "audio": "audio/2026-12-19-pm-s6.mp3",
+   "duration": 5.8,
+   "focus": ""
+  },
+  {
+   "id": 7,
+   "text": "The group calls this a stopgap, because only frustrated users will install it.",
+   "zh": "该组织称这只是权宜之计，因为只有感到不满的用户才会去安装。",
+   "audio": "audio/2026-12-19-pm-s7.mp3",
+   "duration": 5.7,
+   "focus": "Final -p in \"stopgap\"."
+  },
+  {
+   "id": 8,
+   "text": "Built-in browser settings would reach far more people.",
+   "zh": "浏览器内置的设置能覆盖到更多人。",
+   "audio": "audio/2026-12-19-pm-s8.mp3",
+   "duration": 3.6,
+   "focus": "Final -d in \"Built-in\" and \"would\"."
+  },
+  {
+   "id": 9,
+   "text": "Google previously said AI and Search were too deeply integrated to separate.",
+   "zh": "谷歌此前表示，AI和搜索结合得太深，无法分开。",
+   "audio": "audio/2026-12-19-pm-s9.mp3",
+   "duration": 5.9,
+   "focus": "The -ed ending in \"integrated\"."
+  },
+  {
+   "id": 10,
+   "text": "But the EFF says Google's settlement with the FTC undercuts that claim.",
+   "zh": "但电子前哨基金会称，谷歌与联邦贸易委员会的协议削弱了这一说法。",
+   "audio": "audio/2026-12-19-pm-s10.mp3",
+   "duration": 5.3,
+   "focus": "Final -s in \"says\" and \"undercuts\"."
+  },
+  {
+   "id": 11,
+   "text": "In that one billion dollar settlement, Google agreed to let schools disable AI features.",
+   "zh": "在这项十亿美元的和解中，谷歌同意让学校关闭AI功能。",
+   "audio": "audio/2026-12-19-pm-s11.mp3",
+   "duration": 6.6,
+   "focus": "Link \"one billion\" as one unit."
+  },
+  {
+   "id": 12,
+   "text": "The EFF wants a similar setting for everyone, with no install and no login.",
+   "zh": "电子前哨基金会希望为所有人提供类似设置，无需安装，也无需登录。",
+   "audio": "audio/2026-12-19-pm-s12.mp3",
+   "duration": 5.8,
+   "focus": "Final -l in \"install\" and \"login\"."
+  },
+  {
+   "id": 13,
+   "text": "It also says Google is using Search to lock users into its own ecosystem.",
+   "zh": "该组织还表示，谷歌正利用搜索把用户锁定在自己的生态系统中。",
+   "audio": "audio/2026-12-19-pm-s13.mp3",
+   "duration": 5.6,
+   "focus": "Final -s in \"says\" and \"users\"."
+  }
+ ],
+ "terms": [
+  {
+   "word": "AI overview",
+   "zh": "AI摘要",
+   "note": "谷歌在搜索结果顶部自动生成的概述，用户不必点进网站就能看到答案。"
+  },
+  {
+   "word": "browser extension",
+   "zh": "浏览器扩展程序",
+   "note": "装在浏览器里的小插件，可以改变网页的显示方式。"
+  },
+  {
+   "word": "stopgap",
+   "zh": "权宜之计",
+   "note": "临时顶用的办法，不能从根本上解决问题。"
+  },
+  {
+   "word": "settlement",
+   "zh": "和解协议",
+   "note": "企业同意支付罚款并接受某些条件，以结束监管机构的调查。"
+  },
+  {
+   "word": "ecosystem",
+   "zh": "生态系统",
+   "note": "一家公司围绕自己的产品和服务形成的一整套体系，用户一旦进入就很难离开。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "定语从句 that removes AI overviews",
+   "note": "that引导的从句修饰前面的extension，中文习惯把修饰成分放在名词前面，容易把从句拆成独立句子。"
+  },
+  {
+   "line": 9,
+   "point": "too...to... 结构",
+   "note": "too deeply integrated to separate 表示“结合得太深以至于无法分开”，中文学习者容易漏掉to后面的否定含义。"
+  },
+  {
+   "line": 11,
+   "point": "agree to do 与 agree with",
+   "note": "agree to 表示同意做某事，agree with 表示同意某人或某观点；这里用to是因为后面接的是动作let。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does the Just the Links extension do?",
+   "options": [
+    "It blocks AI overviews and does not collect user data.",
+    "It replaces Google Search with DuckDuckGo.",
+    "It requires users to log in before searching."
+   ],
+   "answer": 0,
+   "explain": "答案在第六句，该句说明扩展屏蔽摘要且不收集用户数据。"
+  },
+  {
+   "q": "Why does the EFF say Google's FTC settlement undercuts Google's claim?",
+   "options": [
+    "Because the settlement forces Google to shut down Search.",
+    "Because the settlement lets schools turn off AI while keeping Search.",
+    "Because the settlement bans browser extensions."
+   ],
+   "answer": 1,
+   "explain": "答案在第十句和第十一句，和解协议允许学校关闭AI功能而保留搜索。"
+  }
+ ],
+ "recall_prompts": [
+  "What did the EFF release?",
+  "Why does the EFF call the extension a stopgap?",
+  "What did Google's FTC settlement allow schools to do?"
+ ]
+}
