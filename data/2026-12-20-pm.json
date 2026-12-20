@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-20-pm",
+ "date": "2026-12-20",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+ "headline": "Chalamet closes SNL with a plea for AI guardrails",
+ "audio": "audio/2026-12-20-pm-full.mp3",
+ "duration": 72.5,
+ "wpm": 154.8,
+ "script": "Timothée Chalamet ended his fourth time hosting Saturday Night Live with a plea to the AI industry. His warning came at the very end of the show, as he said goodnight to the cast and audience. It was not part of a sketch, and it appeared to be unscripted. He said he was not trying to dampen the mood, but this is a big platform. He admitted he is no expert and has no moral high ground on this subject. But he said the people who are experts on artificial intelligence are saying we need guardrails. Guardrails here means safety limits on how AI systems are built and used. He then added a blunt line about not wanting everyone to die. The audience sounded uncertain about how to respond, apart from a few scattered cheers. His comments show how strongly he seems to feel about the subject. They also show that the AI safety debate has moved beyond Silicon Valley. Chalamet was on the show to promote the third and final Dune movie. His castmates Anya Taylor-Joy and Jason Momoa watched respectfully as he spoke.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Timothée Chalamet ended his fourth time hosting Saturday Night Live with a plea to the AI industry.",
+   "zh": "提莫西·查拉梅第四次主持《周六夜现场》，在节目结尾向人工智能行业发出呼吁。",
+   "audio": "audio/2026-12-20-pm-s1.mp3",
+   "duration": 6.7,
+   "focus": "ended his — link the d to his"
+  },
+  {
+   "id": 2,
+   "text": "His warning came at the very end of the show, as he said goodnight to the cast and audience.",
+   "zh": "他的警告出现在节目最后，当时他正向演员和观众道晚安。",
+   "audio": "audio/2026-12-20-pm-s2.mp3",
+   "duration": 5.9,
+   "focus": "cast and — link the t to and"
+  },
+  {
+   "id": 3,
+   "text": "It was not part of a sketch, and it appeared to be unscripted.",
+   "zh": "这段话不属于任何小品，看起来也没有事先准备。",
+   "audio": "audio/2026-12-20-pm-s3.mp3",
+   "duration": 4.2,
+   "focus": "not part — hold the final t"
+  },
+  {
+   "id": 4,
+   "text": "He said he was not trying to dampen the mood, but this is a big platform.",
+   "zh": "他说自己不是想扫大家的兴，但这是一个很大的平台。",
+   "audio": "audio/2026-12-20-pm-s4.mp3",
+   "duration": 5.1,
+   "focus": "mood — hold the final d"
+  },
+  {
+   "id": 5,
+   "text": "He admitted he is no expert and has no moral high ground on this subject.",
+   "zh": "他承认自己不是专家，在这个问题上也没有什么道德优势。",
+   "audio": "audio/2026-12-20-pm-s5.mp3",
+   "duration": 5.5,
+   "focus": "admitted — say the -ed ending"
+  },
+  {
+   "id": 6,
+   "text": "But he said the people who are experts on artificial intelligence are saying we need guardrails.",
+   "zh": "但他说，真正懂人工智能的专家都在讲，我们需要护栏。",
+   "audio": "audio/2026-12-20-pm-s6.mp3",
+   "duration": 6.2,
+   "focus": "experts on — link the s to on"
+  },
+  {
+   "id": 7,
+   "text": "Guardrails here means safety limits on how AI systems are built and used.",
+   "zh": "这里的“护栏”指的是对人工智能系统如何开发和使用的安全限制。",
+   "audio": "audio/2026-12-20-pm-s7.mp3",
+   "duration": 5.2,
+   "focus": "systems are — link the s to are"
+  },
+  {
+   "id": 8,
+   "text": "He then added a blunt line about not wanting everyone to die.",
+   "zh": "接着他又直白地说，大家并不都想死。",
+   "audio": "audio/2026-12-20-pm-s8.mp3",
+   "duration": 4.0,
+   "focus": "blunt line — hold the final t"
+  },
+  {
+   "id": 9,
+   "text": "The audience sounded uncertain about how to respond, apart from a few scattered cheers.",
+   "zh": "除了零星几声欢呼，观众似乎不知道该如何回应。",
+   "audio": "audio/2026-12-20-pm-s9.mp3",
+   "duration": 6.2,
+   "focus": "apart from — link the t to from"
+  },
+  {
+   "id": 10,
+   "text": "His comments show how strongly he seems to feel about the subject.",
+   "zh": "他的这番话表明，他似乎对这个话题感触很深。",
+   "audio": "audio/2026-12-20-pm-s10.mp3",
+   "duration": 4.7,
+   "focus": "comments show — link the s to show"
+  },
+  {
+   "id": 11,
+   "text": "They also show that the AI safety debate has moved beyond Silicon Valley.",
+   "zh": "这也说明，人工智能安全辩论已经走出了硅谷。",
+   "audio": "audio/2026-12-20-pm-s11.mp3",
+   "duration": 5.4,
+   "focus": "moved beyond — say the -ed ending"
+  },
+  {
+   "id": 12,
+   "text": "Chalamet was on the show to promote the third and final Dune movie.",
+   "zh": "查拉梅上节目是为了宣传《沙丘》系列的第三部，也是最后一部。",
+   "audio": "audio/2026-12-20-pm-s12.mp3",
+   "duration": 4.7,
+   "focus": "promote — hold the final t"
+  },
+  {
+   "id": 13,
+   "text": "His castmates Anya Taylor-Joy and Jason Momoa watched respectfully as he spoke.",
+   "zh": "他的搭档安雅·泰勒-乔伊和杰森·莫玛在他讲话时礼貌地在一旁观看。",
+   "audio": "audio/2026-12-20-pm-s13.mp3",
+   "duration": 6.1,
+   "focus": "watched — say the -ed ending"
+  }
+ ],
+ "terms": [
+  {
+   "word": "guardrails",
+   "zh": "护栏",
+   "note": "指给人工智能系统设的安全限制，防止它被滥用或造成伤害。"
+  },
+  {
+   "word": "sketch",
+   "zh": "小品",
+   "note": "《周六夜现场》里常见的短喜剧表演片段。"
+  },
+  {
+   "word": "unscripted",
+   "zh": "即兴的、没有稿子的",
+   "note": "指没有提前写好台词，临场说出来的话。"
+  },
+  {
+   "word": "AI safety",
+   "zh": "人工智能安全",
+   "note": "指研究如何让人工智能系统不伤害人、不失控的领域。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "序数词 + 名词 + 现在分词短语 (fourth time hosting)",
+   "note": "用现在分词说明“第几次做某事”，中文常说“第四次主持”，容易误用 to host。"
+  },
+  {
+   "line": 6,
+   "point": "定语从句 the people who are experts on AI",
+   "note": "who 引导的从句修饰 people，中文习惯把修饰成分放在名词前，容易漏掉 who。"
+  },
+  {
+   "line": 11,
+   "point": "现在完成时 has moved",
+   "note": "表示从过去持续到现在的变化，中文说“已经走出”，容易漏掉 has。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Where in the show did Chalamet make his warning?",
+   "options": [
+    "In the middle of a sketch",
+    "At the very end, during goodnights",
+    "At the start of the monologue"
+   ],
+   "answer": 1,
+   "explain": "答案在第二句：他说晚安时，也就是节目最后。"
+  },
+  {
+   "q": "How did the audience react to his call to action?",
+   "options": [
+    "They cheered loudly",
+    "They sounded uncertain, with only a few cheers",
+    "They laughed at a joke"
+   ],
+   "answer": 1,
+   "explain": "答案在第九句：除了零星欢呼，观众似乎不知道如何回应。"
+  }
+ ],
+ "recall_prompts": [
+  "What did Chalamet ask the AI industry to do?",
+  "Why did he say he was not an expert?",
+  "How did the audience react?"
+ ]
+}
