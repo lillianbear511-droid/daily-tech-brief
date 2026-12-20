@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-20-am",
+ "date": "2026-12-20",
+ "slot": "am",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+ "headline": "FAA whistleblower: AI rollout confuses air traffic controllers",
+ "audio": "audio/2026-12-20-am-full.mp3",
+ "duration": 78.7,
+ "wpm": 124.3,
+ "script": "An FAA air traffic controller says the hasty rollout of an AI tool called SMART has left colleagues confused and frustrated. Michael Rejent made his complaints public in a whistleblower disclosure to Congress. The disclosure describes several incidents this fall where SMART recommendations contradicted local experts. Rejent's lawyers wrote that he does not dispute the system could be potentially beneficial. But he alleges it was hastily implemented in a way that causes more confusion and extra work for controllers in the field. That extra work, he says, increases risk to the flying public. Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for AI to take on some control duties. Those duties could include supervising aircraft at high altitudes. Last month, the FAA imposed a nationwide ground stop that canceled and delayed thousands of flights. Officials blamed routine maintenance for the stoppage. Bedford said there was zero evidence of anything nefarious and zero evidence of anything AI-related.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "An FAA air traffic controller says the hasty rollout of an AI tool called SMART has left colleagues confused and frustrated.",
+   "zh": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART的人工智能工具仓促上线，让同事们感到困惑和沮丧。",
+   "audio": "audio/2026-12-20-am-s1.mp3",
+   "duration": 9.6,
+   "focus": "link says the: sayz-thuh"
+  },
+  {
+   "id": 2,
+   "text": "Michael Rejent made his complaints public in a whistleblower disclosure to Congress.",
+   "zh": "迈克尔·雷金特通过向国会提交的举报披露公开了他的投诉。",
+   "audio": "audio/2026-12-20-am-s2.mp3",
+   "duration": 5.5,
+   "focus": "final t in Rejent"
+  },
+  {
+   "id": 3,
+   "text": "The disclosure describes several incidents this fall where SMART recommendations contradicted local experts.",
+   "zh": "披露文件描述了今年秋天发生的数起事件，其中SMART的建议与当地专家的意见相矛盾。",
+   "audio": "audio/2026-12-20-am-s3.mp3",
+   "duration": 7.8,
+   "focus": "final s in incidents"
+  },
+  {
+   "id": 4,
+   "text": "Rejent's lawyers wrote that he does not dispute the system could be potentially beneficial.",
+   "zh": "雷金特的律师写道，他并不否认该系统可能有益。",
+   "audio": "audio/2026-12-20-am-s4.mp3",
+   "duration": 6.2,
+   "focus": "link could be: coo-be"
+  },
+  {
+   "id": 5,
+   "text": "But he alleges it was hastily implemented in a way that causes more confusion and extra work for controllers in the field.",
+   "zh": "但他指称，该系统仓促实施，给一线管制员带来了更多困惑和额外工作。",
+   "audio": "audio/2026-12-20-am-s5.mp3",
+   "duration": 8.2,
+   "focus": "final d in field"
+  },
+  {
+   "id": 6,
+   "text": "That extra work, he says, increases risk to the flying public.",
+   "zh": "他说，这些额外工作增加了公众乘机出行的风险。",
+   "audio": "audio/2026-12-20-am-s6.mp3",
+   "duration": 5.2,
+   "focus": "final s in increases"
+  },
+  {
+   "id": 7,
+   "text": "Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for AI to take on some control duties.",
+   "zh": "与此同时，《纽约时报》报道称，美国联邦航空管理局局长布莱恩·贝德福德一直在推动让人工智能承担部分管制职责。",
+   "audio": "audio/2026-12-20-am-s7.mp3",
+   "duration": 9.7,
+   "focus": "th in Times"
+  },
+  {
+   "id": 8,
+   "text": "Those duties could include supervising aircraft at high altitudes.",
+   "zh": "这些职责可能包括监督高空飞行的飞机。",
+   "audio": "audio/2026-12-20-am-s8.mp3",
+   "duration": 5.1,
+   "focus": "final t in aircraft"
+  },
+  {
+   "id": 9,
+   "text": "Last month, the FAA imposed a nationwide ground stop that canceled and delayed thousands of flights.",
+   "zh": "上个月，美国联邦航空管理局实施了全国范围的停飞，导致数千架航班取消或延误。",
+   "audio": "audio/2026-12-20-am-s9.mp3",
+   "duration": 7.6,
+   "focus": "link ground stop: groun-stop"
+  },
+  {
+   "id": 10,
+   "text": "Officials blamed routine maintenance for the stoppage.",
+   "zh": "官员们将此次停飞归咎于例行维护。",
+   "audio": "audio/2026-12-20-am-s10.mp3",
+   "duration": 3.7,
+   "focus": "final e in maintenance"
+  },
+  {
+   "id": 11,
+   "text": "Bedford said there was zero evidence of anything nefarious and zero evidence of anything AI-related.",
+   "zh": "贝德福德表示，没有任何证据表明存在任何恶意行为，也没有任何证据表明此事与人工智能有关。",
+   "audio": "audio/2026-12-20-am-s11.mp3",
+   "duration": 7.9,
+   "focus": "v in evidence"
+  }
+ ],
+ "terms": [
+  {
+   "word": "whistleblower disclosure",
+   "zh": "举报披露",
+   "note": "指内部人员把问题正式提交给国会等机构的公开文件。"
+  },
+  {
+   "word": "ground stop",
+   "zh": "全国停飞",
+   "note": "指航空管理部门下令全国航班暂停起飞的措施。"
+  },
+  {
+   "word": "AI-related",
+   "zh": "与人工智能有关的",
+   "note": "指某件事的原因或影响与人工智能系统有关。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 1,
+   "point": "现在完成时 has left",
+   "note": "强调仓促上线到现在造成的结果，中文常说“已经”，容易漏掉 has。"
+  },
+  {
+   "line": 5,
+   "point": "定语从句 in a way that causes",
+   "note": "that 引导从句修饰 way，中文习惯把修饰成分放在前面，容易漏掉 that。"
+  },
+  {
+   "line": 9,
+   "point": "过去时 imposed 与 that 从句",
+   "note": "叙述上个月已发生的事用过去时，that 从句紧跟 ground stop，中文容易把从句拆开。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did the whistleblower disclosure describe?",
+   "options": [
+    "Several incidents where SMART recommendations contradicted local experts",
+    "A nationwide ground stop caused by AI",
+    "A new FAA rule on high-altitude flights"
+   ],
+   "answer": 0,
+   "explain": "答案在第三句，披露文件描述了数起SMART建议与当地专家意见相矛盾的事件。"
+  },
+  {
+   "q": "What did officials blame for last month's ground stop?",
+   "options": [
+    "AI-related failures",
+    "Nefarious activity",
+    "Routine maintenance"
+   ],
+   "answer": 2,
+   "explain": "答案在第十句，官员将停飞归咎于例行维护。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}

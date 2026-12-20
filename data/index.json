@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-20T01:56:37",
+ "updated": "2026-12-20T10:00:58",
  "days": [
+  {
+   "id": "2026-12-20-am",
+   "date": "2026-12-20",
+   "slot": "am",
+   "headline": "FAA whistleblower: AI rollout confuses air traffic controllers",
+   "source": "TECHCRUNCH",
+   "duration": 78.7,
+   "sentences": 11
+  },
   {
    "id": "2026-12-19-pm",
    "date": "2026-12-19",
