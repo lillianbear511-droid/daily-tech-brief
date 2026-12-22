@@ -1,0 +1,141 @@
+{
+ "headline": "OpenAI relaxes cybersecurity model restrictions",
+ "lines": [
+  {
+   "en": "OpenAI on Monday released an updated cybersecurity model called GPT-6.2 Cyber for vetted security teams.",
+   "zh": "OpenAI周一发布了更新版的网络安全模型GPT-6.2 Cyber，供经过审核的安全团队使用。",
+   "focus": "final d in released"
+  },
+  {
+   "en": "The company is also relaxing guardrails that had kept security professionals from using its existing models effectively.",
+   "zh": "该公司还在放宽一些限制措施，这些限制此前让安全专业人员无法有效使用其现有模型。",
+   "focus": "link kept it"
+  },
+  {
+   "en": "In OpenAI's own evaluation, the new model scored higher than GPT-6.3 Astra, Gemini Titanium, and Claude Mythos 5.2.",
+   "zh": "在OpenAI自己的评估中，新模型的得分高于GPT-6.3 Astra、Gemini Titanium和Claude Mythos 5.2。",
+   "focus": "th in than"
+  },
+  {
+   "en": "The test, ExploitBench Plus, checks whether a model can turn a known software flaw into a working attack on Chrome.",
+   "zh": "这项名为ExploitBench Plus的测试，检验模型能否把已知的软件漏洞变成针对Chrome的有效攻击。",
+   "focus": "link turn a"
+  },
+  {
+   "en": "OpenAI said the model can operate with very little human direction.",
+   "zh": "OpenAI表示，该模型只需极少的人工指导就能运行。",
+   "focus": ""
+  },
+  {
+   "en": "An early version uncovered multiple vulnerabilities in a major mobile operating system.",
+   "zh": "一个早期版本在某个主流移动操作系统中发现了多个漏洞。",
+   "focus": "final s in vulnerabilities"
+  },
+  {
+   "en": "GPT-6.2 Cyber and GPT-6.3 Astra each found Windows kernel vulnerabilities worth over one million dollars in estimated bounties.",
+   "zh": "GPT-6.2 Cyber和GPT-6.3 Astra各自发现了Windows内核漏洞，估计赏金超过一百万美元。",
+   "focus": "v in vulnerabilities"
+  },
+  {
+   "en": "The kernel is the core of an operating system.",
+   "zh": "内核是操作系统的核心。",
+   "focus": "th in the"
+  },
+  {
+   "en": "The release comes as security professionals face strain from a flood of new exploit attempts enabled by large language models.",
+   "zh": "此次发布之际，安全专业人员正承受着大语言模型带来的大量新攻击尝试的压力。",
+   "focus": "link comes as"
+  },
+  {
+   "en": "OpenAI did not say how much GPT-6.2 Cyber will cost, though it used twice as many tokens as GPT-6.3 Astra in the test.",
+   "zh": "OpenAI没有说明GPT-6.2 Cyber的收费，不过在测试中它使用的词元数量是GPT-6.3 Astra的两倍。",
+   "focus": "link cost though"
+  },
+  {
+   "en": "In September, OpenAI pledged one billion dollars in subsidized Daybreak access for under-resourced defenders.",
+   "zh": "今年九月，OpenAI承诺提供十亿美元的补贴，让资源不足的防御方使用Daybreak。",
+   "focus": "final d in pledged"
+  },
+  {
+   "en": "It also plans to add more organizations to Daybreak Blue and to launch a pilot for cryptography researchers.",
+   "zh": "该公司还计划让更多机构加入Daybreak Blue，并为密码学研究人员启动一个试点项目。",
+   "focus": "link add more"
+  }
+ ],
+ "terms": [
+  {
+   "word": "guardrails",
+   "zh": "防护限制",
+   "note": "指模型内置的安全限制，会阻止它执行某些敏感操作。"
+  },
+  {
+   "word": "vulnerability",
+   "zh": "漏洞",
+   "note": "指软件中可被攻击者利用的缺陷。"
+  },
+  {
+   "word": "kernel",
+   "zh": "内核",
+   "note": "操作系统的核心部分，直接管理硬件和内存。"
+  },
+  {
+   "word": "tokens",
+   "zh": "词元",
+   "note": "模型处理文本的基本单位，用量越多通常成本越高。"
+  },
+  {
+   "word": "cryptography",
+   "zh": "密码学",
+   "note": "研究如何加密和保护信息的学科。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 2,
+   "point": "过去完成时 had kept",
+   "note": "表示限制在放宽之前一直存在，中文常只说“此前限制”，容易漏掉 had。"
+  },
+  {
+   "line": 9,
+   "point": "as 引导的时间状语从句 comes as",
+   "note": "as 在这里表示“正值……之际”，不是“因为”，中文读者容易译错。"
+  },
+  {
+   "line": 10,
+   "point": "twice as many ... as 比较结构",
+   "note": "表示数量是另一方的两倍，注意 as many 后接可数名词 tokens。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did OpenAI do on Monday?",
+   "options": [
+    "Released an updated cybersecurity model",
+    "Raised the price of its models",
+    "Shut down the Daybreak program"
+   ],
+   "answer": 0,
+   "explain": "答案在第一句，OpenAI周一发布了更新版的网络安全模型。"
+  },
+  {
+   "q": "How much did GPT-6.2 Cyber use compared with GPT-6.3 Astra in the test?",
+   "options": [
+    "Half as many tokens",
+    "The same number of tokens",
+    "Twice as many tokens"
+   ],
+   "answer": 2,
+   "explain": "答案在第十句，测试中它使用的词元数量是GPT-6.3 Astra的两倍。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ],
+ "script": "OpenAI on Monday released an updated cybersecurity model called GPT-6.2 Cyber for vetted security teams. The company is also relaxing guardrails that had kept security professionals from using its existing models effectively. In OpenAI's own evaluation, the new model scored higher than GPT-6.3 Astra, Gemini Titanium, and Claude Mythos 5.2. The test, ExploitBench Plus, checks whether a model can turn a known software flaw into a working attack on Chrome. OpenAI said the model can operate with very little human direction. An early version uncovered multiple vulnerabilities in a major mobile operating system. GPT-6.2 Cyber and GPT-6.3 Astra each found Windows kernel vulnerabilities worth over one million dollars in estimated bounties. The kernel is the core of an operating system. The release comes as security professionals face strain from a flood of new exploit attempts enabled by large language models. OpenAI did not say how much GPT-6.2 Cyber will cost, though it used twice as many tokens as GPT-6.3 Astra in the test. In September, OpenAI pledged one billion dollars in subsidized Daybreak access for under-resourced defenders. It also plans to add more organizations to Daybreak Blue and to launch a pilot for cryptography researchers.",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+ "date": "2026-12-22",
+ "slot": "am"
+}
