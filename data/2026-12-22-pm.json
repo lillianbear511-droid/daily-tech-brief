@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-22-pm",
+ "date": "2026-12-22",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+ "headline": "Cognition brings AI coding agent Devin to iPhone and iPad",
+ "audio": "audio/2026-12-22-pm-full.mp3",
+ "duration": 71.8,
+ "wpm": 141.2,
+ "script": "Cognition is bringing its AI coding agent Devin to the iPhone and iPad. The company is an applied AI lab now valued at seventy-eight billion dollars. Developers can now start a coding session from their phone. They get pinged when Devin needs their attention. Then they can review and merge the pull request, a proposed code change, without opening a computer. This launch shows how AI coding agents are changing software development. Much of the coding itself is now automated, with humans supervising. Cognition noted that one of Devin's bots built the company's Android app. That app is in open testing on Google Play alongside the iOS release. The iOS version had been in a waitlisted beta since September twenty-eighth. Devin runs in the cloud and keeps working even when developers close the app. When a session needs input, the app sends a push notification to the phone or tablet. The app is free to download, with in-app purchases for the Devin Pro and Max plans.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Cognition is bringing its AI coding agent Devin to the iPhone and iPad.",
+   "zh": "Cognition 正把其人工智能编程智能体 Devin 带到 iPhone 和 iPad 上。",
+   "audio": "audio/2026-12-22-pm-s1.mp3",
+   "duration": 5.6,
+   "focus": "link 'bringing its' — no pause between them"
+  },
+  {
+   "id": 2,
+   "text": "The company is an applied AI lab now valued at seventy-eight billion dollars.",
+   "zh": "这家公司是一家应用人工智能实验室，目前估值七百八十亿美元。",
+   "audio": "audio/2026-12-22-pm-s2.mp3",
+   "duration": 5.9,
+   "focus": "th in 'the' and 'billion' — tongue between teeth"
+  },
+  {
+   "id": 3,
+   "text": "Developers can now start a coding session from their phone.",
+   "zh": "开发者现在可以直接用手机开启一次编程会话。",
+   "audio": "audio/2026-12-22-pm-s3.mp3",
+   "duration": 4.0,
+   "focus": "final -s in 'Developers' and 'now' links to 'start'"
+  },
+  {
+   "id": 4,
+   "text": "They get pinged when Devin needs their attention.",
+   "zh": "当 Devin 需要他们处理时，他们会收到提醒。",
+   "audio": "audio/2026-12-22-pm-s4.mp3",
+   "duration": 3.1,
+   "focus": "final -ed in 'pinged' — say the /d/"
+  },
+  {
+   "id": 5,
+   "text": "Then they can review and merge the pull request, a proposed code change, without opening a computer.",
+   "zh": "然后他们无需打开电脑，就能审核并合并拉取请求，也就是一份拟议的代码改动。",
+   "audio": "audio/2026-12-22-pm-s5.mp3",
+   "duration": 7.3,
+   "focus": "link 'merge the' and 'without opening'"
+  },
+  {
+   "id": 6,
+   "text": "This launch shows how AI coding agents are changing software development.",
+   "zh": "这次发布显示出人工智能编程智能体正在如何改变软件开发。",
+   "audio": "audio/2026-12-22-pm-s6.mp3",
+   "duration": 5.0,
+   "focus": "th in 'This' and 'changing'"
+  },
+  {
+   "id": 7,
+   "text": "Much of the coding itself is now automated, with humans supervising.",
+   "zh": "大部分编码工作本身现在已经自动化，由人来监督。",
+   "audio": "audio/2026-12-22-pm-s7.mp3",
+   "duration": 5.1,
+   "focus": "final -ed in 'automated' — say the /d/"
+  },
+  {
+   "id": 8,
+   "text": "Cognition noted that one of Devin's bots built the company's Android app.",
+   "zh": "Cognition 指出，Devin 的一个机器人构建了该公司的安卓应用。",
+   "audio": "audio/2026-12-22-pm-s8.mp3",
+   "duration": 4.8,
+   "focus": "final -t in 'built' and 'noted'"
+  },
+  {
+   "id": 9,
+   "text": "That app is in open testing on Google Play alongside the iOS release.",
+   "zh": "这款应用正在 Google Play 上公开测试，与 iOS 版本同步推出。",
+   "audio": "audio/2026-12-22-pm-s9.mp3",
+   "duration": 5.3,
+   "focus": "link 'alongside the'"
+  },
+  {
+   "id": 10,
+   "text": "The iOS version had been in a waitlisted beta since September twenty-eighth.",
+   "zh": "iOS 版本自九月二十八日起一直处于候补测试阶段。",
+   "audio": "audio/2026-12-22-pm-s10.mp3",
+   "duration": 5.2,
+   "focus": "final -d in 'had' and 'waitlisted'"
+  },
+  {
+   "id": 11,
+   "text": "Devin runs in the cloud and keeps working even when developers close the app.",
+   "zh": "Devin 在云端运行，即使开发者关闭应用也会继续工作。",
+   "audio": "audio/2026-12-22-pm-s11.mp3",
+   "duration": 5.3,
+   "focus": "v in 'Devin' and 'even' — not a w"
+  },
+  {
+   "id": 12,
+   "text": "When a session needs input, the app sends a push notification to the phone or tablet.",
+   "zh": "当会话需要输入时，应用会向手机或平板发送推送通知。",
+   "audio": "audio/2026-12-22-pm-s12.mp3",
+   "duration": 6.2,
+   "focus": "final -s in 'sends' and 'needs'"
+  },
+  {
+   "id": 13,
+   "text": "The app is free to download, with in-app purchases for the Devin Pro and Max plans.",
+   "zh": "这款应用可以免费下载，Devin Pro 和 Max 套餐通过应用内购买订阅。",
+   "audio": "audio/2026-12-22-pm-s13.mp3",
+   "duration": 6.2,
+   "focus": "link 'free to' and 'in-app'"
+  }
+ ],
+ "terms": [
+  {
+   "word": "AI coding agent",
+   "zh": "人工智能编程智能体",
+   "note": "指能自己写代码、跑任务并等待人确认的软件助手。"
+  },
+  {
+   "word": "pull request",
+   "zh": "拉取请求",
+   "note": "指开发者提交的一份代码改动，等待他人审核后合并进主代码。"
+  },
+  {
+   "word": "beta",
+   "zh": "测试版",
+   "note": "指正式上线前开放给部分用户试用的版本。"
+  },
+  {
+   "word": "push notification",
+   "zh": "推送通知",
+   "note": "指应用主动发到手机屏幕上的提醒消息。"
+  },
+  {
+   "word": "in-app purchases",
+   "zh": "应用内购买",
+   "note": "指在应用里付费订阅或购买功能，而不是在官网下单。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 5,
+   "point": "同位语 a proposed code change",
+   "note": "用逗号后接名词短语解释前面的术语，中文常译成“也就是……”，学习者容易漏掉这层解释关系。"
+  },
+  {
+   "line": 10,
+   "point": "过去完成时 had been",
+   "note": "表示从九月二十八日持续到发布前的状态，中文只说“一直处于”，容易漏掉 had been 体现的时间层次。"
+  },
+  {
+   "line": 11,
+   "point": "even when 引导让步状语从句",
+   "note": "表示“即使……也……”，中文习惯把“即使”放句首，英文则常放在主句之后，注意别丢掉 even。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What can developers do from their phone after this launch?",
+   "options": [
+    "Write and merge code without a computer",
+    "Buy a new iPhone",
+    "Test Android apps only"
+   ],
+   "answer": 0,
+   "explain": "答案在第三到第五句，讲手机开启会话、审核并合并拉取请求。"
+  },
+  {
+   "q": "Why does Devin keep working after the app is closed?",
+   "options": [
+    "Because the phone stays on",
+    "Because it runs in the cloud",
+    "Because it uses a push notification"
+   ],
+   "answer": 1,
+   "explain": "答案在第十一句，说明 Devin 在云端运行。"
+  }
+ ],
+ "recall_prompts": [
+  "What changed?",
+  "Why does it matter?",
+  "Who is affected?"
+ ]
+}
