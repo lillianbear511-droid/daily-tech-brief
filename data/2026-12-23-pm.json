@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-23-pm",
+ "date": "2026-12-23",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+ "headline": "Palo Alto Networks to buy Terra Security for AI defense",
+ "audio": "audio/2026-12-23-pm-full.mp3",
+ "duration": 83.7,
+ "wpm": 129.7,
+ "script": "Palo Alto Networks will buy the Israeli startup Terra Security for an undisclosed sum. The tech outlet Calcalist reported the price was five hundred fifty million dollars. Terra Security makes cybersecurity products that let companies stress-test their networks and web apps. These products use AI agents and humans to simulate cyberattacks aimed at finding security weaknesses. An AI agent is a software program that can act on its own to complete a task. The idea is that a company patches the flaw before a malicious attacker can exploit it. The purchase aims to strengthen Palo Alto's defense against cyberattacks that are increasingly driven by AI. Such attacks have risen in recent months because open-source hacking tools have been released and spread widely. Open-source means the tool's code is public and anyone can use or modify it. Palo Alto sells cybersecurity products to large companies. It says it plans to integrate Terra's software into its own suite of products. Its CEO, Nikesh Arora, said Terra will help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Palo Alto Networks will buy the Israeli startup Terra Security for an undisclosed sum.",
+   "zh": "帕洛阿尔托网络公司将收购以色列初创公司Terra Security，交易金额未披露。",
+   "audio": "audio/2026-12-23-pm-s1.mp3",
+   "duration": 6.3,
+   "focus": "link buy the: buy-the"
+  },
+  {
+   "id": 2,
+   "text": "The tech outlet Calcalist reported the price was five hundred fifty million dollars.",
+   "zh": "科技媒体Calcalist报道称，收购价为五亿五千万美元。",
+   "audio": "audio/2026-12-23-pm-s2.mp3",
+   "duration": 5.9,
+   "focus": "final d in reported"
+  },
+  {
+   "id": 3,
+   "text": "Terra Security makes cybersecurity products that let companies stress-test their networks and web apps.",
+   "zh": "Terra Security生产网络安全产品，让企业能对自身网络和网页应用进行压力测试。",
+   "audio": "audio/2026-12-23-pm-s3.mp3",
+   "duration": 7.2,
+   "focus": "link stress-test: stress-test"
+  },
+  {
+   "id": 4,
+   "text": "These products use AI agents and humans to simulate cyberattacks aimed at finding security weaknesses.",
+   "zh": "这些产品利用人工智能智能体和人工来模拟网络攻击，目的是找出安全漏洞。",
+   "audio": "audio/2026-12-23-pm-s4.mp3",
+   "duration": 7.8,
+   "focus": "final s in agents"
+  },
+  {
+   "id": 5,
+   "text": "An AI agent is a software program that can act on its own to complete a task.",
+   "zh": "智能体是一种能自主行动以完成任务的软件程序。",
+   "audio": "audio/2026-12-23-pm-s5.mp3",
+   "duration": 5.9,
+   "focus": "th in that"
+  },
+  {
+   "id": 6,
+   "text": "The idea is that a company patches the flaw before a malicious attacker can exploit it.",
+   "zh": "其思路是让企业在恶意攻击者利用漏洞之前先打好补丁。",
+   "audio": "audio/2026-12-23-pm-s6.mp3",
+   "duration": 6.2,
+   "focus": "final t in patches"
+  },
+  {
+   "id": 7,
+   "text": "The purchase aims to strengthen Palo Alto's defense against cyberattacks that are increasingly driven by AI.",
+   "zh": "此次收购旨在加强帕洛阿尔托网络公司对日益由人工智能驱动的网络攻击的防御。",
+   "audio": "audio/2026-12-23-pm-s7.mp3",
+   "duration": 7.8,
+   "focus": "link against a: against-a"
+  },
+  {
+   "id": 8,
+   "text": "Such attacks have risen in recent months because open-source hacking tools have been released and spread widely.",
+   "zh": "近几个月来，由于开源黑客工具被发布并广泛传播，这类攻击有所增加。",
+   "audio": "audio/2026-12-23-pm-s8.mp3",
+   "duration": 7.2,
+   "focus": "v in have"
+  },
+  {
+   "id": 9,
+   "text": "Open-source means the tool's code is public and anyone can use or modify it.",
+   "zh": "开源是指工具的代码公开，任何人都可以使用或修改。",
+   "audio": "audio/2026-12-23-pm-s9.mp3",
+   "duration": 5.5,
+   "focus": "final s in means"
+  },
+  {
+   "id": 10,
+   "text": "Palo Alto sells cybersecurity products to large companies.",
+   "zh": "帕洛阿尔托网络公司向大型企业销售网络安全产品。",
+   "audio": "audio/2026-12-23-pm-s10.mp3",
+   "duration": 4.9,
+   "focus": "final s in sells"
+  },
+  {
+   "id": 11,
+   "text": "It says it plans to integrate Terra's software into its own suite of products.",
+   "zh": "该公司表示，计划将Terra的软件整合进自己的产品套件中。",
+   "audio": "audio/2026-12-23-pm-s11.mp3",
+   "duration": 5.5,
+   "focus": "link plans to: plan-sto"
+  },
+  {
+   "id": 12,
+   "text": "Its CEO, Nikesh Arora, said Terra will help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.",
+   "zh": "其首席执行官尼凯什·阿罗拉表示，Terra将帮助各机构在人工智能攻击者将这些漏洞武器化之前，发现并修复可被利用的漏洞。",
+   "audio": "audio/2026-12-23-pm-s12.mp3",
+   "duration": 11.0,
+   "focus": "v in vulnerabilities"
+  }
+ ],
+ "terms": [
+  {
+   "word": "AI agent",
+   "zh": "人工智能智能体",
+   "note": "指能自主行动、自己完成任务的软件程序，而不是只能被动回答的聊天机器人。"
+  },
+  {
+   "word": "stress-test",
+   "zh": "压力测试",
+   "note": "这里指模拟攻击来检验网络和网页应用是否扛得住。"
+  },
+  {
+   "word": "open-source",
+   "zh": "开源",
+   "note": "指代码公开，任何人都可以查看、使用或修改。"
+  },
+  {
+   "word": "vulnerability",
+   "zh": "漏洞",
+   "note": "指系统里可被攻击者利用的安全弱点。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "定语从句 that let companies stress-test",
+   "note": "that 引导的从句修饰 products，说明这些产品能做什么；中文习惯把修饰成分放在名词前，容易漏掉 that 或把从句拆成两句。"
+  },
+  {
+   "line": 8,
+   "point": "现在完成时 have risen / have been released",
+   "note": "表示从过去持续到现在的变化和结果，中文常说“有所增加”“已被发布”，容易漏掉 have。"
+  },
+  {
+   "line": 11,
+   "point": "plan to do 接不定式",
+   "note": "plan 后面接 to 加动词原形，表示计划做某事；中文说“计划把……整合”，容易误用 plan doing 或漏掉 to。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does Terra Security's software do?",
+   "options": [
+    "It sells cybersecurity products to large companies.",
+    "It simulates cyberattacks to find security weaknesses.",
+    "It releases open-source hacking tools."
+   ],
+   "answer": 1,
+   "explain": "答案在第四句，讲这些产品用智能体和人工模拟网络攻击来找出安全漏洞。"
+  },
+  {
+   "q": "Why have AI-driven cyberattacks increased recently?",
+   "options": [
+    "Because Palo Alto raised its prices.",
+    "Because Terra Security was acquired.",
+    "Because open-source hacking tools have been released and spread."
+   ],
+   "answer": 2,
+   "explain": "答案在第八句，说明开源黑客工具被发布并广泛传播导致这类攻击增加。"
+  }
+ ],
+ "recall_prompts": [
+  "What is Palo Alto buying, and for how much?",
+  "How does Terra's software find weaknesses?",
+  "Why are AI-driven attacks rising?"
+ ]
+}

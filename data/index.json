@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23T11:24:51",
+ "updated": "2026-12-24T03:44:49",
  "days": [
+  {
+   "id": "2026-12-23-pm",
+   "date": "2026-12-23",
+   "slot": "pm",
+   "headline": "Palo Alto Networks to buy Terra Security for AI defense",
+   "source": "TECHCRUNCH",
+   "duration": 83.7,
+   "sentences": 12
+  },
   {
    "id": "2026-12-23-am",
    "date": "2026-12-23",
