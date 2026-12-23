@@ -1,0 +1,141 @@
+{
+ "headline": "Helicopters and robots both trim railway trees",
+ "lines": [
+  {
+   "en": "Helicopters with circular saws and Japanese railway robots with chainsaws are two new ways to trim trees.",
+   "zh": "用圆锯的直升机和日本带链锯的铁路机器人，是修剪树木的两种新方式。",
+   "focus": "link saws and: saw-zand"
+  },
+  {
+   "en": "The helicopter method is already a commercially viable option.",
+   "zh": "直升机方式已经是一种商业上可行的选择。",
+   "focus": "final v in viable"
+  },
+  {
+   "en": "Helicopters have trimmed trees with suspended saw blades for more than forty years.",
+   "zh": "直升机用悬挂的锯片修剪树木已经四十多年了。",
+   "focus": "th in more than"
+  },
+  {
+   "en": "Utility and rail companies commonly use this service near power lines and tracks.",
+   "zh": "电力和铁路公司常在电线与铁轨附近使用这种服务。",
+   "focus": "final s in lines"
+  },
+  {
+   "en": "Japan's railway maintenance robots only began trimming overhanging trees in twenty twenty-four.",
+   "zh": "日本的铁路维护机器人直到2024年才开始修剪伸出的树枝。",
+   "focus": "final s in robots"
+  },
+  {
+   "en": "The two methods could be complementary because each has its own strengths.",
+   "zh": "这两种方式可能互为补充，因为各有长处。",
+   "focus": "link could be: could-be"
+  },
+  {
+   "en": "Neither method is always the best solution in every scenario.",
+   "zh": "没有哪种方式在所有情况下都是最佳方案。",
+   "focus": "th in method"
+  },
+  {
+   "en": "Both still rely on human operators and ground crews to clean up fallen branches.",
+   "zh": "两者仍依赖人工操作员和地面人员清理掉落的树枝。",
+   "focus": "final s in crews"
+  },
+  {
+   "en": "New York's MTA hired certified pilots to cut branches near Metro-North tracks.",
+   "zh": "纽约大都会运输署聘用了持证飞行员，在Metro-North铁轨附近修剪树枝。",
+   "focus": "final d in hired"
+  },
+  {
+   "en": "Each helicopter uses eight circular saw blades, and each blade is two feet wide.",
+   "zh": "每架直升机使用八片圆锯片，每片宽两英尺。",
+   "focus": "final t in eight"
+  },
+  {
+   "en": "The MTA says the helicopter trimmed about twenty-eight miles of tree line in ten days.",
+   "zh": "大都会运输署说，直升机在十天内修剪了约二十八英里的树线。",
+   "focus": "link miles of: mile-zov"
+  },
+  {
+   "en": "That work would have taken two hundred eighty days with manual methods.",
+   "zh": "用人工方式做这项工作需要二百八十天。",
+   "focus": "final d in hundred"
+  },
+  {
+   "en": "Preliminary results show costs can fall by nearly half per mile, though terrain matters.",
+   "zh": "初步结果显示，每英里成本可降低近一半，不过地形也有影响。",
+   "focus": "th in though"
+  }
+ ],
+ "terms": [
+  {
+   "word": "circular saw blades",
+   "zh": "圆锯片",
+   "note": "指装在直升机下方、用来切割树枝的圆形锯片。"
+  },
+  {
+   "word": "railway maintenance robots",
+   "zh": "铁路维护机器人",
+   "note": "指日本铁路公司用来修剪铁轨旁树枝的遥控机器人。"
+  },
+  {
+   "word": "ground crews",
+   "zh": "地面人员",
+   "note": "指在地面清理掉落的树枝、配合空中作业的工作人员。"
+  },
+  {
+   "word": "right-of-way",
+   "zh": "铁路用地",
+   "note": "指铁路公司拥有或管理、供铁轨通过的那条土地。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "现在完成时 have trimmed",
+   "note": "表示从过去持续到现在的经验，中文常说“已经”，容易漏掉 have。"
+  },
+  {
+   "line": 7,
+   "point": "Neither ... is",
+   "note": "neither 作主语时谓语用单数，中文没有这种单复数变化。"
+  },
+  {
+   "line": 12,
+   "point": "虚拟语气 would have taken",
+   "note": "表示与事实相反的假设，中文用“本来会”，容易写成 would take。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How long have helicopters been trimming trees with suspended saw blades?",
+   "options": [
+    "About ten years",
+    "More than forty years",
+    "Since twenty twenty-four"
+   ],
+   "answer": 1,
+   "explain": "答案在第三句，提到 more than forty years。"
+  },
+  {
+   "q": "What did the MTA say about the helicopter work on the Harlem Line?",
+   "options": [
+    "It trimmed about twenty-eight miles in ten days",
+    "It cost twice as much as manual work",
+    "It replaced all ground crews"
+   ],
+   "answer": 0,
+   "explain": "答案在第十一句，提到 twenty-eight miles in ten days。"
+  }
+ ],
+ "recall_prompts": [
+  "What are the two tree-trimming methods?",
+  "How long has each method been used?",
+  "What did the MTA pilot show about cost and speed?"
+ ],
+ "script": "Helicopters with circular saws and Japanese railway robots with chainsaws are two new ways to trim trees. The helicopter method is already a commercially viable option. Helicopters have trimmed trees with suspended saw blades for more than forty years. Utility and rail companies commonly use this service near power lines and tracks. Japan's railway maintenance robots only began trimming overhanging trees in twenty twenty-four. The two methods could be complementary because each has its own strengths. Neither method is always the best solution in every scenario. Both still rely on human operators and ground crews to clean up fallen branches. New York's MTA hired certified pilots to cut branches near Metro-North tracks. Each helicopter uses eight circular saw blades, and each blade is two feet wide. The MTA says the helicopter trimmed about twenty-eight miles of tree line in ten days. That work would have taken two hundred eighty days with manual methods. Preliminary results show costs can fall by nearly half per mile, though terrain matters.",
+ "source": "ARS TECHNICA",
+ "source_url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+ "date": "2026-12-23",
+ "slot": "am"
+}
