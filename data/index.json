@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T14:49:27",
+ "updated": "2026-12-25T02:58:33",
  "days": [
+  {
+   "id": "2026-12-24-pm",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "headline": "OpenAI resumes testing EIM-1 after internal security incident",
+   "source": "THE VERGE",
+   "duration": 71.4,
+   "sentences": 13
+  },
   {
    "id": "2026-12-24-am",
    "date": "2026-12-24",
