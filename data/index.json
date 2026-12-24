@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T03:44:49",
+ "updated": "2026-12-24T14:49:27",
  "days": [
+  {
+   "id": "2026-12-24-am",
+   "date": "2026-12-24",
+   "slot": "am",
+   "headline": "Anthropic's AI agents outnumber staff, safety review finds",
+   "source": "TECHCRUNCH",
+   "duration": 85.6,
+   "sentences": 13
+  },
   {
    "id": "2026-12-23-pm",
    "date": "2026-12-23",
