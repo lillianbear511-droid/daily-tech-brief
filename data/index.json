@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25T11:15:02",
+ "updated": "2026-12-26T02:53:07",
  "days": [
+  {
+   "id": "2026-12-25-pm",
+   "date": "2026-12-25",
+   "slot": "pm",
+   "headline": "Maven Pet collar sensor tracks pets' vitals with AI",
+   "source": "TECHCRUNCH",
+   "duration": 86.1,
+   "sentences": 13
+  },
   {
    "id": "2026-12-25-am",
    "date": "2026-12-25",

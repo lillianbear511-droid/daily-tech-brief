@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-25-pm",
+ "date": "2026-12-25",
+ "slot": "pm",
+ "source": "TECHCRUNCH",
+ "source_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+ "headline": "Maven Pet collar sensor tracks pets' vitals with AI",
+ "audio": "audio/2026-12-25-pm-full.mp3",
+ "duration": 86.1,
+ "wpm": 132.4,
+ "script": "Maven Pet sells a small sensor that sits under your dog or cat's collar and records health data. It tracks heart rate, breathing, drinking, licking, physical activity, and other vitals. Pets cannot tell you how they feel, so their caretakers are left guessing. The tracker first builds a seven-day baseline of your pet's usual day. After that, it flags any deviation from that baseline. An app shows vitals, a timeline of activity, and charts of breathing and heart rate trends. Health alerts come as an AI-generated explanation, which the reviewer found quite generic. You can also log vet visits, medications, symptoms, and significant events yourself. The app can generate a report covering three months of health data. The subscription costs one hundred sixty-eight dollars a year, or twenty-five dollars a month. The sensor holds its charge for about a week and uploads data over WiFi, not to your phone directly. There is no GPS, so you cannot track your pet when it is out and about. After a week of data, the dashboard opens, with tabs for sleep, respiration, heart rate, drinking, scratching, and head shaking.",
+ "sentences": [
+  {
+   "id": 1,
+   "text": "Maven Pet sells a small sensor that sits under your dog or cat's collar and records health data.",
+   "zh": "Maven Pet 推出一款小型传感器，可以挂在狗或猫的项圈下面，记录健康数据。",
+   "audio": "audio/2026-12-25-pm-s1.mp3",
+   "duration": 6.8,
+   "focus": "link sits under, say sit-sunder"
+  },
+  {
+   "id": 2,
+   "text": "It tracks heart rate, breathing, drinking, licking, physical activity, and other vitals.",
+   "zh": "它能追踪心率、呼吸、饮水、舔舐、身体活动等各项生命体征。",
+   "audio": "audio/2026-12-25-pm-s2.mp3",
+   "duration": 7.5,
+   "focus": "final d in heart rate and track"
+  },
+  {
+   "id": 3,
+   "text": "Pets cannot tell you how they feel, so their caretakers are left guessing.",
+   "zh": "宠物没法告诉你它哪里不舒服，所以主人只能靠猜。",
+   "audio": "audio/2026-12-25-pm-s3.mp3",
+   "duration": 4.8,
+   "focus": "th sound in they and their"
+  },
+  {
+   "id": 4,
+   "text": "The tracker first builds a seven-day baseline of your pet's usual day.",
+   "zh": "这款追踪器会先建立一份七天基线，记录宠物平常一天的状态。",
+   "audio": "audio/2026-12-25-pm-s4.mp3",
+   "duration": 4.8,
+   "focus": "link seven-day, say seven-nay"
+  },
+  {
+   "id": 5,
+   "text": "After that, it flags any deviation from that baseline.",
+   "zh": "之后，只要出现偏离基线的变化，它就会发出提示。",
+   "audio": "audio/2026-12-25-pm-s5.mp3",
+   "duration": 4.6,
+   "focus": "final v in deviation"
+  },
+  {
+   "id": 6,
+   "text": "An app shows vitals, a timeline of activity, and charts of breathing and heart rate trends.",
+   "zh": "配套应用会显示生命体征、活动时间线，以及呼吸和心率趋势图表。",
+   "audio": "audio/2026-12-25-pm-s6.mp3",
+   "duration": 7.0,
+   "focus": "final s in vitals and charts"
+  },
+  {
+   "id": 7,
+   "text": "Health alerts come as an AI-generated explanation, which the reviewer found quite generic.",
+   "zh": "健康提醒会附带一段人工智能生成的解释，但评测者觉得内容比较笼统。",
+   "audio": "audio/2026-12-25-pm-s7.mp3",
+   "duration": 6.4,
+   "focus": "final d in found, say foun"
+  },
+  {
+   "id": 8,
+   "text": "You can also log vet visits, medications, symptoms, and significant events yourself.",
+   "zh": "你也可以自己记录就诊、用药、症状和重要事件。",
+   "audio": "audio/2026-12-25-pm-s8.mp3",
+   "duration": 7.0,
+   "focus": "final s in visits and symptoms"
+  },
+  {
+   "id": 9,
+   "text": "The app can generate a report covering three months of health data.",
+   "zh": "应用还能生成一份涵盖三个月健康数据的报告。",
+   "audio": "audio/2026-12-25-pm-s9.mp3",
+   "duration": 4.5,
+   "focus": "final t in report"
+  },
+  {
+   "id": 10,
+   "text": "The subscription costs one hundred sixty-eight dollars a year, or twenty-five dollars a month.",
+   "zh": "订阅费用是每年一百六十八美元，或者每月二十五美元。",
+   "audio": "audio/2026-12-25-pm-s10.mp3",
+   "duration": 6.8,
+   "focus": "link costs one, say cost-sone"
+  },
+  {
+   "id": 11,
+   "text": "The sensor holds its charge for about a week and uploads data over WiFi, not to your phone directly.",
+   "zh": "传感器充一次电大约能用一周，数据通过 WiFi 上传，而不是直接传到手机上。",
+   "audio": "audio/2026-12-25-pm-s11.mp3",
+   "duration": 7.4,
+   "focus": "v versus w in over WiFi"
+  },
+  {
+   "id": 12,
+   "text": "There is no GPS, so you cannot track your pet when it is out and about.",
+   "zh": "它没有 GPS，所以宠物在外面活动时你无法定位。",
+   "audio": "audio/2026-12-25-pm-s12.mp3",
+   "duration": 5.2,
+   "focus": "link out and about"
+  },
+  {
+   "id": 13,
+   "text": "After a week of data, the dashboard opens, with tabs for sleep, respiration, heart rate, drinking, scratching, and head shaking.",
+   "zh": "收集满一周数据后，仪表盘就会开放，里面有睡眠、呼吸、心率、饮水、抓挠和甩头等标签页。",
+   "audio": "audio/2026-12-25-pm-s13.mp3",
+   "duration": 10.6,
+   "focus": "final g in shaking"
+  }
+ ],
+ "terms": [
+  {
+   "word": "vitals",
+   "zh": "生命体征",
+   "note": "指心率、呼吸等能反映身体状况的基本指标。"
+  },
+  {
+   "word": "baseline",
+   "zh": "基线",
+   "note": "指宠物平时正常状态下的数据水平，用来对比之后的变化。"
+  },
+  {
+   "word": "deviation",
+   "zh": "偏离",
+   "note": "指某项数据偏离了平时基线的情况。"
+  },
+  {
+   "word": "dashboard",
+   "zh": "仪表盘",
+   "note": "指应用里集中展示各项数据和图表的页面。"
+  }
+ ],
+ "grammar": [
+  {
+   "line": 3,
+   "point": "被动语态 are left guessing",
+   "note": "leave someone doing 表示“让某人一直处于某种状态”，这里用被动说明主人只能干猜；中文常漏掉 are。"
+  },
+  {
+   "line": 7,
+   "point": "非限制性定语从句 which the reviewer found quite generic",
+   "note": "which 指代前面整段解释，中文习惯另起一句说“但评测者觉得”，容易丢掉 which 的连接作用。"
+  },
+  {
+   "line": 13,
+   "point": "介词短语 with tabs for...",
+   "note": "with 引出附带信息，后面 for 表示用途；中文说“里面有……”，容易把 with 和 for 都省掉。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does the tracker do first after you set it up?",
+   "options": [
+    "It sends you a health alert",
+    "It builds a seven-day baseline",
+    "It generates a three-month report"
+   ],
+   "answer": 1,
+   "explain": "答案在第四句，追踪器先建立七天基线。"
+  },
+  {
+   "q": "Why can't you locate your pet outdoors?",
+   "options": [
+    "The sensor has no GPS",
+    "The battery dies too fast",
+    "The app only works on WiFi"
+   ],
+   "answer": 0,
+   "explain": "答案在第十二句，传感器没有 GPS。"
+  }
+ ],
+ "recall_prompts": [
+  "What does the sensor record?",
+  "Why is a baseline needed?",
+  "What are the limits of the sensor?"
+ ]
+}
