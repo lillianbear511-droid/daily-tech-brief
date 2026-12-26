@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T02:53:07",
+ "updated": "2026-12-26T11:12:16",
  "days": [
+  {
+   "id": "2026-12-26-am",
+   "date": "2026-12-26",
+   "slot": "am",
+   "headline": "AI pace-quitting: researchers leave labs over safety",
+   "source": "TECHCRUNCH",
+   "duration": 88.7,
+   "sentences": 13
+  },
   {
    "id": "2026-12-25-pm",
    "date": "2026-12-25",
